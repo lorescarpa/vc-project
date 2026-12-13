@@ -14,7 +14,7 @@ Ogni voce riporta stato, scelta e motivo. Una decisione superata non si cancella
 
 - **Stato:** accettata, 2026-12-13
 - **Scelta:** tutto il sito è in due lingue, con un selettore sempre visibile nella testata.
-- **Da decidere:** la tecnica (vedi "Decisioni aperte").
+- **Tecnica:** vedi la decisione 008.
 
 ## 003 – Tailwind CSS per gli stili
 
@@ -48,9 +48,29 @@ Ogni voce riporta stato, scelta e motivo. Una decisione superata non si cancella
 - **Motivo:** la landing resta breve; ogni camera ha un indirizzo che si può condividere, indicizzare e
   raggiungere con il tasto Indietro. Una finestra sopra la landing non lo permetterebbe.
 
+## 008 – Lingue con il sistema integrato di Angular
+
+- **Stato:** accettata, 2026-12-14
+- **Scelta:** i18n di Angular con `@angular/localize`. Italiano su `/`, inglese su `/en/` (camere su
+  `/camere/iris` e `/en/rooms/iris`). L'italiano è la lingua dei sorgenti, le traduzioni stanno in
+  `src/locale/messages.en.xlf`.
+- **Motivo:** ogni lingua ha un indirizzo proprio, utile per i motori di ricerca, e il browser scarica
+  solo la sua. Se manca una traduzione la build si ferma.
+
+## 009 – Foto ottimizzate con sharp
+
+- **Stato:** accettata, 2026-12-14
+- **Scelta:** uno script con `sharp`, usato solo in sviluppo e in build, crea da `resources/` versioni
+  WebP larghe 640, 1024, 1600 e 2560px in `public/photos/`. I file generati non vanno in git.
+- **Motivo:** gli originali superano anche 1 MB; così il telefono scarica solo la misura che gli serve.
+
+## 010 – Sito statico
+
+- **Stato:** accettata, 2026-12-14
+- **Scelta:** tutte le pagine sono prerenderizzate in fase di build. Non c'è un server applicativo.
+- **Motivo:** il sito non ha dati che cambiano (decisione 001). Si rivedrà con il gestionale.
+
 ## Decisioni aperte
 
-- **Tecnica per le due lingue.** Proposta: i18n integrato di Angular, con pagine prerenderizzate,
-  italiano su `/` e inglese su `/en/` (camere su `/camere/iris` e `/en/rooms/iris`). Ogni lingua ha
-  un indirizzo proprio, utile per i motori di ricerca. Richiede il pacchetto `@angular/localize`.
-- **Riduzione delle foto.** Serve uno strumento che generi le versioni AVIF o WebP dagli originali.
+- **Dominio e hosting.** Servono per gli indirizzi assoluti richiesti dai motori di ricerca
+  (`canonical`, `hreflang`, anteprime social) e per configurare la pagina non trovata.

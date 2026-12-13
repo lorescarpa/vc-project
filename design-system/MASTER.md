@@ -2,7 +2,7 @@
 
 I valori esatti stanno in `src/styles/global.css` (`@theme`). I colori delle camere stanno in `src/data/camere.ts`. Finché questi file non esistono, valgono le tabelle qui sotto.
 
-Riferimento per tutte le schermate. I token sono in `@theme` di [src/styles/global.css](../src/styles.css). Una pagina con esigenze particolari può avere regole proprie in `design-system/pages/<pagina>.md`, che prevalgono su questo file.
+Riferimento per tutte le schermate. I token sono in `@theme` di [src/styles/global.css](../src/styles/global.css). Una pagina con esigenze particolari può avere regole proprie in `design-system/pages/<pagina>.md`, che prevalgono su questo file.
 
 ## Idea
 
