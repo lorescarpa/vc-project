@@ -1,0 +1,174 @@
+# Home
+
+Landing del sito, in italiano e in inglese. Prevale su [MASTER.md](../MASTER.md) dove diverge.
+Ogni camera ha una pagina propria: vedi [camera.md](camera.md).
+
+## Obiettivo
+
+Chi visita deve capire com'è la villa, scegliere una camera e scrivere su WhatsApp o telefonare.
+La prenotazione online non fa parte di questa versione.
+
+## Struttura
+
+| #   | Sezione    | Ancora (IT / EN)              | Contenuto                                          | Foto                         |
+| --- | ---------- | ----------------------------- | -------------------------------------------------- | ---------------------------- |
+| 1   | Testata    | –                             | logo, menu (da `lg:`), lingua, WhatsApp (da `lg:`) | `Icona.png`                  |
+| 2   | Hero       | –                             | nome, cosa e dove, WhatsApp e telefono             | `front.jpg`                  |
+| 3   | Benvenuti  | `#benvenuti` / `#welcome`     | testo di presentazione                             | `Sala-colazioni3-scaled.jpg` |
+| 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
+| 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
+| 6   | Colazione  | `#colazione` / `#breakfast`   | prodotti locali, in giardino o in sala             | `Sala-colazioni-scaled.jpg`  |
+| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | il giardino                                        | `Agrumeto-scaled.jpg`        |
+| 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, come arrivare, link alla mappa          | –                            |
+| 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
+| 10  | Footer     | –                             | menu, lingua, dati legali e codice CIN             | `Logo-colored.png`           |
+
+Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nella card è un `h3`.
+
+## Testata
+
+- Fissa in alto, fondo `canvas`, bordo inferiore `divider`. Alta 64px, 80px da `lg:`.
+- **Telefono:** icona e "Villa Clori" in Federo 24px a sinistra, "IT" ed "EN" a destra. Nessun menu
+  a scomparsa: la pagina si scorre e il menu è ripetuto nel footer.
+- **Da `lg:`** si aggiungono Camere, Comfort, Colazione, Dove siamo e il pulsante WhatsApp.
+- Il selettore porta alla stessa pagina nell'altra lingua.
+
+## Hero
+
+```text
+Telefono                      Da lg:
++----------------------+      +------------------+------------------+
+| Icona VILLA CLORI  IT EN    | VILLA CLORI      |                  |
++----------------------+      | Bed & breakfast  |                  |
+| facciata, a tutta    |      | a Salice…        |   facciata 1:1   |
+| larghezza, 4:3       |      |                  |   fino al bordo  |
++----------------------+      | [WhatsApp] [Tel] |   destro         |
+| VILLA CLORI          |      | Scopri le camere |                  |
+| Bed & breakfast      |      +------------------+------------------+
+| a Salice Salentino…  |
+| [ WhatsApp         ] |
+| [ Chiama           ] |
+| Scopri le camere     |
++----------------------+
+```
+
+- WhatsApp deve essere visibile senza scorrere su 375 × 667.
+- "Scopri le camere" è un link alla sezione 4.
+
+## Benvenuti
+
+Testo della struttura. Il primo paragrafo è in stile Introduzione, gli altri in stile Testo.
+
+> Benvenuti a Villa Clori, il tuo b&b di charme situato nel Salento, a Salice Salentino. Qui potrai
+> vivere un'esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti
+> i comfort di una struttura moderna e accogliente.
+>
+> Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria
+> condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per coppie o
+> viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi di amici, le
+> Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche.
+>
+> Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel
+> giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio privato e
+> la piscina.
+>
+> Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare, arte,
+> cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno!
+
+L'ultima frase tornerà a invitare alla prenotazione quando sarà possibile farla dal sito.
+
+## Camere
+
+```text
+Telefono                 Da lg:
++-------------------+    +-----------+-----------+-----------+
+| foto 3:2          |    | foto      | foto      | foto      |
+| GIRASOLE        → |    | GIRASOLE →| GLICINE… →| IRIS     →|
+| tipologia         |    +--------+--+-----+-----+--+--------+
+| una riga          |    | foto   | foto   | foto   | foto   |
++-------------------+    | MARG… →| MIMOSA→| PEONIA→| ZAGARA→|
+| (altre sei)       |    +--------+--------+--------+--------+
++-------------------+
+```
+
+- Card camera di MASTER.md: ognuna sul colore della propria parete, tutta cliccabile.
+- Una colonna su telefono; due da `sm:`, con la prima card a tutta larghezza; 3 + 4 da `lg:`.
+- La freccia accanto al nome indica che la card si apre; è decorativa.
+- Le foto si caricano quando stanno per entrare nello schermo. Se una non si carica resta il
+  riquadro `surface-muted` con il testo alternativo.
+
+La riga dice di che camera si tratta: "Camera matrimoniale." (Girasole, Iris, Margherita, Mimosa,
+Peonia), "Camera tripla." (Zagara), "Due ambienti, per stare insieme con più spazio." (Glicine e
+Papavero). I testi completi, in italiano e in inglese, sono in [content.js](../preview/content.js).
+
+## Comfort
+
+Griglia 5 × 2 da `lg:`, due colonne da `sm:`. Su telefono elenco, con l'icona a sinistra del testo.
+
+| Icona Lucide        | Titolo                       | Testo                                                                          |
+| ------------------- | ---------------------------- | ------------------------------------------------------------------------------ |
+| `lucideBedDouble`   | Letti matrimoniali e singoli | Disponiamo di letti matrimoniali e singoli con riassetto camera periodico.     |
+| `lucideBath`        | Bagno privato                | Con prodotti da bagno, accappatoio, bidet, WC, doccia e asciugamani.           |
+| `lucideAirVent`     | Aria condizionata            | Aria condizionata autonoma freddo/caldo.                                       |
+| `lucideTv`          | Arredamento e TV             | Ogni stanza dispone di TV, armadio e scrivania.                                |
+| `lucideWifi`        | WiFi                         | Per tutti i nostri ospiti è disponibile il WiFi gratuito.                      |
+| `lucidePawPrint`    | Pet friendly                 | Nella nostra struttura gli animali domestici sono i benvenuti.                 |
+| `lucideCoffee`      | Colazione                    | La colazione è sempre inclusa.                                                 |
+| `lucideWavesLadder` | Piscina                      | Piscina comune riservata ai nostri ospiti.                                     |
+| `lucideTrees`       | Giardino                     | Giardino comune dove passare momenti di relax.                                 |
+| `lucideCircleParking` | Parcheggio                 | Parcheggio privato a disposizione degli ospiti.                                |
+
+I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non starebbero in cinque colonne.
+
+## Benvenuti, colazione, agrumeto: disposizione
+
+- Telefono: foto, titolo, testo. Da `lg:` foto e testo affiancati, con la foto a sinistra per
+  Benvenuti, a destra per Colazione.
+- Agrumeto: foto a tutta larghezza, testo sotto.
+
+## Dove siamo
+
+- Indirizzo come testo selezionabile e link "Apri in Google Maps".
+- Nessuna mappa incorporata: caricherebbe servizi esterni e richiederebbe il consenso ai cookie.
+
+## Contatti
+
+- WhatsApp (principale), telefono (secondario), email come link. Numero ed email sempre scritti
+  per intero, perché da computer spesso si copiano.
+
+## Barra contatti (solo sotto `lg:`)
+
+- "WhatsApp" e "Chiama" affiancati, fissi in basso, con margine per l'area sicura
+  (`env(safe-area-inset-bottom)`).
+- Compare quando i pulsanti della hero escono dallo schermo; sparisce quando si vede la sezione Contatti.
+- Quando è nascosta non riceve il focus. La pagina ha spazio in fondo e `scroll-padding-bottom` pari alla sua altezza.
+
+## Testi dell'interfaccia
+
+| Elemento           | Italiano                                                       | Inglese                                                        |
+| ------------------ | -------------------------------------------------------------- | -------------------------------------------------------------- |
+| Sottotitolo hero   | Bed & breakfast a Salice Salentino, nel Salento                | Bed & breakfast in Salice Salentino, Puglia                    |
+| Azione principale  | Scrivici su WhatsApp                                           | Message us on WhatsApp                                         |
+| Azione secondaria  | Chiama                                                         | Call us                                                        |
+| Link alle camere   | Scopri le camere                                               | See the rooms                                                  |
+| Messaggio generico | Buongiorno, vorrei informazioni su un soggiorno a Villa Clori. | Hello, I'd like some information about staying at Villa Clori. |
+| Link alla mappa    | Apri in Google Maps                                            | Open in Google Maps                                            |
+| Salto al contenuto | Vai al contenuto                                               | Skip to content                                                |
+
+I nomi delle camere e delle tipologie non si traducono.
+
+## Da fornire
+
+Finché mancano, nel sito resta un segnaposto evidente e non si pubblica.
+
+- Numero WhatsApp, telefono, email, via e numero civico
+- Tipologia di ogni camera (Classic Room, Suite Family, Superior Room, Deluxe Suite)
+- Orari della colazione; se il parcheggio è gratuito
+- Foto della piscina
+- Dati legali, codice CIN, informativa privacy
+- Logo in formato vettoriale (SVG)
+
+## Fuori da questa versione
+
+- Prenotazione e disponibilità tramite gestionale.
+- Recensioni, finché non ce ne sono di vere da pubblicare.

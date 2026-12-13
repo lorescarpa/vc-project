@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Villa Clori</title>
+<link rel="icon" href="../../resources/logo/Icona.png">
+<!-- Static design preview: see ../MASTER.md and ../pages/camera.md. Opens the room given by ?room=. -->
+<link rel="stylesheet" href="preview.css">
+</head>
+<body data-page="room">
+<main id="main" tabindex="-1">
+  <div class="wall" id="top">
+    <div class="wrap">
+      <a class="back" data-go="camere"><i data-icon="left"></i><span data-t="allRooms"></span></a>
+      <div class="room-intro">
+        <img id="room-photo" width="2560" height="1707" alt="" fetchpriority="high">
+        <div>
+          <h1 id="room-name"></h1>
+          <p><span class="todo" data-t="roomTodo"></span></p>
+          <p class="lead" id="room-desc"></p>
+          <div class="actions" id="main-actions">
+            <a class="btn btn-primary" data-wa><i data-icon="wa"></i><span id="room-ask"></span></a>
+            <a class="btn btn-secondary" data-go="contatti"><i data-icon="phone"></i><span data-t="call"></span></a>
+          </div>
+        </div>
+      </div>
+
+      <h2 data-t="amenities"></h2>
+      <ul class="services" id="services"></ul>
+      <a class="more" data-go="comfort" data-t="allComforts"></a>
+
+      <h2 data-t="photos"></h2>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </div>
+
+  <section class="rooms">
+    <div class="wrap"><h2 data-t="otherRooms"></h2><div class="cards small" id="cards"></div></div>
+  </section>
+</main>
+
+<script src="icons.js"></script>
+<script src="content.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>
