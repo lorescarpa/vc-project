@@ -1,17 +1,219 @@
-<main class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24">
-  <h1>Villa Clori</h1>
-  <p class="mt-2 flex items-center gap-2 text-lg lg:text-xl">
-    <ng-icon name="lucideMapPin" class="text-accent" aria-hidden="true" />
-    <span i18n="@@home.hero.subtitle">Bed & breakfast a Salice Salentino, nel Salento</span>
-  </p>
+<section class="lg:grid lg:grid-cols-2 lg:items-center">
+  <div
+    class="relative aspect-4/3 bg-surface-muted lg:order-2 lg:aspect-square lg:max-h-[max(30rem,calc(100svh-var(--header)))] lg:w-full"
+  >
+    <img
+      class="object-cover object-[50%_55%]"
+      ngSrc="generali/front"
+      fill
+      sizes="(min-width: 64rem) 50vw, 100vw"
+      priority
+      alt="La facciata bianca di Villa Clori, con il portico ad archi e il giardino"
+      i18n-alt="@@home.hero.photo"
+    />
+  </div>
+  <!-- From lg the text starts where the centred 72rem container does -->
+  <div class="px-4 pt-6 sm:px-6 lg:py-8 lg:pr-8 lg:pl-[max(1.5rem,calc(100%-34.5rem))]">
+    <h1>Villa Clori</h1>
+    <p class="mt-2 text-lg lg:text-xl" i18n="@@home.hero.subtitle">
+      Bed & breakfast a Salice Salentino, nel Salento
+    </p>
+    <div class="mt-5 grid gap-3 sm:flex sm:flex-wrap" appContactBarLimit="start">
+      <app-whatsapp-button />
+      <app-call-button />
+    </div>
+    <a
+      class="inline-link mt-3 inline-flex min-h-11 items-center"
+      routerLink="/"
+      [fragment]="sections.rooms"
+      i18n="@@home.hero.rooms"
+      >Scopri le camere</a
+    >
+  </div>
+</section>
+
+<section
+  class="mx-auto grid max-w-6xl gap-6 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-start lg:gap-16 lg:py-24"
+  [id]="sections.welcome"
+>
   <img
-    ngSrc="generali/front"
-    width="2048"
-    height="2048"
-    sizes="(min-width: 72rem) 69rem, 100vw"
-    priority
-    class="mt-6 rounded-lg bg-surface-muted"
-    alt="La facciata bianca di Villa Clori, con il portico ad archi e il giardino"
-    i18n-alt="@@home.hero.photo"
+    class="aspect-3/2 h-auto w-full rounded-lg bg-surface-muted object-cover"
+    ngSrc="generali/Sala-colazioni3-scaled"
+    width="2560"
+    height="1707"
+    sizes="(min-width: 72rem) 33rem, (min-width: 64rem) 50vw, 100vw"
+    alt="Sala bianca con soffitto a volta, tavoli bianchi e pavimento in cotto"
+    i18n-alt="@@home.welcome.photo"
   />
-</main>
+  <div class="max-w-prose space-y-4">
+    <h2 i18n="@@home.welcome.title">Villa Clori, il tuo b&b di charme nel cuore del Salento</h2>
+    <p class="text-lg lg:text-xl" i18n="@@home.welcome.intro">
+      Benvenuti a Villa Clori, il tuo b&b di charme situato nel Salento, a Salice Salentino. Qui
+      potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza
+      rinunciare a tutti i comfort di una struttura moderna e accogliente.
+    </p>
+    <p i18n="@@home.welcome.rooms">
+      Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria
+      condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per
+      coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi
+      di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche.
+    </p>
+    <p i18n="@@home.welcome.breakfast">
+      Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel
+      giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio
+      privato e la piscina.
+    </p>
+    <p i18n="@@home.welcome.salento">
+      Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare,
+      arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno!
+    </p>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24" [id]="sections.rooms">
+  <h2 class="mb-6" i18n="@@home.rooms.title">Le camere</h2>
+  <!-- Seven cards: 1 + 2 + 2 + 2 from sm, 3 + 4 from lg -->
+  <div
+    class="grid gap-6 sm:grid-cols-2 sm:[&>:first-child]:col-span-2 lg:grid-cols-12 lg:[&>:nth-child(-n+3)]:col-span-4 lg:[&>:nth-child(n+4)]:col-span-3"
+  >
+    @for (room of rooms; track room.id) {
+      <app-room-card [room]="room" />
+    }
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24" [id]="sections.comforts">
+  <h2 class="mb-6" i18n="@@home.comforts.title">Comfort</h2>
+  <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-5 lg:gap-x-8 lg:gap-y-10">
+    @for (comfort of comforts; track comfort.title) {
+      <li class="flex gap-4 lg:flex-col lg:gap-3">
+        <ng-icon
+          class="shrink-0"
+          color="var(--color-accent)"
+          size="1.75rem"
+          aria-hidden="true"
+          [svg]="comfort.icon"
+        />
+        <div>
+          <p class="font-semibold">{{ comfort.title }}</p>
+          <p>{{ comfort.text }}</p>
+        </div>
+      </li>
+    }
+  </ul>
+</section>
+
+<section
+  class="mx-auto grid max-w-6xl gap-6 px-4 py-16 sm:px-6 lg:grid-cols-[5fr_7fr] lg:items-center lg:gap-16 lg:py-24"
+  [id]="sections.breakfast"
+>
+  <img
+    class="aspect-3/2 h-auto w-full rounded-lg bg-surface-muted object-cover lg:order-2"
+    ngSrc="generali/Sala-colazioni-scaled"
+    width="2560"
+    height="1707"
+    sizes="(min-width: 72rem) 38rem, (min-width: 64rem) 56vw, 100vw"
+    alt="Sala colazioni con tavoli bianchi, tovaglie gialle e un camino in mattoni"
+    i18n-alt="@@home.breakfast.photo"
+  />
+  <div class="max-w-prose space-y-4">
+    <h2 i18n="@@home.breakfast.title">Colazione</h2>
+    <p class="text-lg lg:text-xl" i18n="@@home.breakfast.text">
+      Ricca e a base di prodotti tipici locali, da gustare in giardino o nella sala con il camino. È
+      sempre inclusa.
+    </p>
+    <p><span class="todo" i18n="@@todo.breakfast">Da fornire: orari</span></p>
+  </div>
+</section>
+
+<section class="pb-16 lg:pb-24" [id]="sections.grove">
+  <div class="relative aspect-3/2 bg-surface-muted lg:aspect-5/2">
+    <img
+      class="object-cover object-[50%_60%]"
+      ngSrc="generali/Agrumeto-scaled"
+      fill
+      sizes="100vw"
+      alt="Alberi di agrumi con i tronchi bianchi lungo un vialetto di pietra"
+      i18n-alt="@@home.grove.photo"
+    />
+  </div>
+  <div
+    class="mx-auto mt-6 grid max-w-6xl gap-4 px-4 sm:px-6 lg:mt-10 lg:grid-cols-[5fr_7fr] lg:gap-16"
+  >
+    <h2 i18n="@@home.grove.title">L’agrumeto</h2>
+    <p class="max-w-prose text-lg lg:text-xl" i18n="@@home.grove.text">
+      Alberi di agrumi dal tronco imbiancato a calce, un vialetto di pietra e tanta ombra.
+    </p>
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 lg:pt-24" [id]="sections.location">
+  <h2 class="mb-4" i18n="@@home.location.title">Dove siamo</h2>
+  <address class="text-lg not-italic lg:text-xl">
+    @if (contacts.street) {
+      {{ contacts.street }}<br />
+    }
+    Salice Salentino (Lecce)
+  </address>
+  @if (!contacts.street) {
+    <p class="mt-2">
+      <span class="todo" i18n="@@todo.address">Da fornire: via, numero civico e indicazioni</span>
+    </p>
+  }
+  <a
+    class="btn btn-secondary mt-6 w-full sm:w-auto"
+    target="_blank"
+    rel="noopener noreferrer"
+    [href]="mapUrl"
+  >
+    <ng-icon size="1.25em" aria-hidden="true" [svg]="pin" />
+    <span i18n="@@home.location.map">Apri in Google Maps</span>
+  </a>
+</section>
+
+<section
+  class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24"
+  appContactBarLimit="end"
+  [id]="sections.contacts"
+>
+  <h2 class="mb-4" i18n="@@contact.title">Contatti</h2>
+  <p class="text-lg lg:text-xl" i18n="@@contact.text">
+    Per disponibilità e prezzi scrivici o chiamaci.
+  </p>
+  <dl class="mt-6 grid gap-6 sm:flex sm:gap-12">
+    <div>
+      <dt class="font-semibold">WhatsApp</dt>
+      <dd class="mt-1">
+        @if (contacts.whatsapp) {
+          +{{ contacts.whatsapp }}
+        } @else {
+          <span class="todo" i18n="@@todo.number">Da fornire: numero</span>
+        }
+      </dd>
+    </div>
+    <div>
+      <dt class="font-semibold" i18n="@@contact.phone">Telefono</dt>
+      <dd class="mt-1">
+        @if (contacts.phone) {
+          {{ contacts.phone }}
+        } @else {
+          <span class="todo" i18n="@@todo.number">Da fornire: numero</span>
+        }
+      </dd>
+    </div>
+    <div>
+      <dt class="font-semibold">Email</dt>
+      <dd class="mt-1">
+        @if (contacts.email) {
+          <a class="inline-link" [href]="'mailto:' + contacts.email">{{ contacts.email }}</a>
+        } @else {
+          <span class="todo" i18n="@@todo.email">Da fornire: indirizzo email</span>
+        }
+      </dd>
+    </div>
+  </dl>
+  <div class="mt-6 grid gap-3 sm:flex sm:flex-wrap">
+    <app-whatsapp-button />
+    <app-call-button />
+  </div>
+</section>

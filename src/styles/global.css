@@ -28,13 +28,41 @@
   --font-heading: 'Federo', Georgia, serif;
   --font-sans: 'Source Sans 3 Variable', system-ui, sans-serif;
 
+  /* Running text always has a 1.5 line height */
+  --text-sm--line-height: 1.5;
+  --text-lg--line-height: 1.5;
+  --text-xl--line-height: 1.5;
+
   --default-transition-duration: 150ms;
   --default-transition-timing-function: var(--ease-out);
 }
 
+/* Height of the fixed header, also used to stop anchors from hiding under it */
+:root {
+  --header: 4rem;
+
+  @variant lg {
+    --header: 5rem;
+  }
+}
+
 @layer base {
+  html {
+    scroll-padding-top: var(--header);
+    /* Height of the contact bar */
+    scroll-padding-bottom: calc(4rem + 1px + env(safe-area-inset-bottom));
+
+    @variant lg {
+      scroll-padding-bottom: 0;
+    }
+  }
+
   body {
     @apply bg-canvas font-sans text-base text-fg;
+  }
+
+  p {
+    @apply text-pretty;
   }
 
   h1,
@@ -58,4 +86,35 @@
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-ring;
   }
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-primary px-6 py-2 text-center leading-tight font-semibold transition-colors;
+}
+
+@utility btn-primary {
+  @apply bg-primary text-on-primary hover:border-primary-hover hover:bg-primary-hover active:border-primary-hover active:bg-primary-hover;
+}
+
+@utility btn-secondary {
+  @apply bg-surface text-link hover:bg-surface-muted active:bg-surface-muted;
+}
+
+@utility nav-link {
+  @apply inline-flex min-h-11 items-center underline-offset-4 hover:underline;
+}
+
+/* Link inside or next to running text */
+@utility inline-link {
+  @apply text-link underline underline-offset-4 hover:decoration-2;
+}
+
+/* Extends a link to the whole card, which must be `relative` */
+@utility card-link {
+  @apply underline-offset-4 outline-none after:absolute after:inset-0 after:rounded-lg hover:underline hover:decoration-2 focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-ring;
+}
+
+/* Visible placeholder for facts the owner still has to provide: do not publish the site while any is left */
+@utility todo {
+  @apply rounded-sm border border-dashed border-current bg-surface box-decoration-clone px-1.5 text-warning;
 }

@@ -1,13 +1,36 @@
 import { NgOptimizedImage } from '@angular/common';
 import { Component } from '@angular/core';
-import { NgIcon, provideIcons } from '@ng-icons/core';
+import { RouterLink } from '@angular/router';
+import { NgIcon } from '@ng-icons/core';
 import { lucideMapPin } from '@ng-icons/lucide';
+import { COMFORTS } from '../../data/comforts';
+import { CONTACTS, MAP_URL } from '../../data/contacts';
+import { ROOMS } from '../../data/rooms';
+import { CallButton } from '../contact/call-button';
+import { ContactBarLimit } from '../contact/contact-bar-limit';
+import { WhatsappButton } from '../contact/whatsapp-button';
+import { SECTIONS } from '../pages';
+import { RoomCard } from '../room/room-card';
 
-/** Placeholder that exercises tokens, fonts, icons, photos and translations. See design-system/pages/home.md. */
+/** See design-system/pages/home.md. */
 @Component({
-  imports: [NgIcon, NgOptimizedImage],
-  providers: [provideIcons({ lucideMapPin })],
+  imports: [
+    CallButton,
+    ContactBarLimit,
+    NgIcon,
+    NgOptimizedImage,
+    RoomCard,
+    RouterLink,
+    WhatsappButton,
+  ],
   selector: 'app-home',
   templateUrl: './home.html',
 })
-export class Home {}
+export class Home {
+  protected readonly comforts = COMFORTS;
+  protected readonly contacts = CONTACTS;
+  protected readonly mapUrl = MAP_URL;
+  protected readonly pin = lucideMapPin;
+  protected readonly rooms = ROOMS;
+  protected readonly sections = SECTIONS;
+}

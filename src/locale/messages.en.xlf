@@ -2,17 +2,558 @@
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
   <file source-language="it" target-language="en" datatype="plaintext" original="ng2.template">
     <body>
+      <trans-unit id="notFound.browserTitle" datatype="html">
+        <source>Pagina non trovata, Villa Clori</source>
+        <target>Page not found, Villa Clori</target>
+      </trans-unit>
       <trans-unit id="home.title" datatype="html">
         <source>Villa Clori, bed &amp; breakfast nel Salento</source>
         <target>Villa Clori, bed &amp; breakfast in Salento, Puglia</target>
       </trans-unit>
-      <trans-unit id="home.hero.subtitle" datatype="html">
-        <source>Bed &amp; breakfast a Salice Salentino, nel Salento</source>
-        <target>Bed &amp; breakfast in Salice Salentino, Puglia</target>
+      <trans-unit id="home.description" datatype="html">
+        <source>Bed &amp; breakfast di charme a Salice Salentino, nel Salento: sette camere, colazione inclusa, giardino e piscina.</source>
+        <target>Charming bed &amp; breakfast in Salice Salentino, Puglia: seven rooms, breakfast included, garden and swimming pool.</target>
+      </trans-unit>
+      <trans-unit id="contact.call" datatype="html">
+        <source>Chiama</source>
+        <target>Call us</target>
+      </trans-unit>
+      <trans-unit id="contact.title" datatype="html">
+        <source>Contatti</source>
+        <target>Contact</target>
+      </trans-unit>
+      <trans-unit id="contact.ask" datatype="html">
+        <source>Chiedi di <x id="room" equiv-text="room.name"/></source>
+        <target>Ask about <x id="room" equiv-text="room.name"/></target>
+      </trans-unit>
+      <trans-unit id="contact.write" datatype="html">
+        <source>Scrivici su WhatsApp</source>
+        <target>Message us on WhatsApp</target>
+      </trans-unit>
+      <trans-unit id="contact.message.generic" datatype="html">
+        <source>Buongiorno, vorrei informazioni su un soggiorno a Villa Clori.</source>
+        <target>Hello, I’d like some information about staying at Villa Clori.</target>
+      </trans-unit>
+      <trans-unit id="contact.message.suite" datatype="html">
+        <source>Buongiorno, vorrei sapere se la suite <x id="room" equiv-text="room.name"/> è disponibile.</source>
+        <target>Hello, I’d like to know if the <x id="room" equiv-text="room.name"/> suite is available.</target>
+      </trans-unit>
+      <trans-unit id="contact.message.room" datatype="html">
+        <source>Buongiorno, vorrei sapere se la camera <x id="room" equiv-text="room.name"/> è disponibile.</source>
+        <target>Hello, I’d like to know if the <x id="room" equiv-text="room.name"/> room is available.</target>
       </trans-unit>
       <trans-unit id="home.hero.photo" datatype="html">
         <source>La facciata bianca di Villa Clori, con il portico ad archi e il giardino</source>
         <target>The white façade of Villa Clori, with its arched porch and garden</target>
+      </trans-unit>
+      <trans-unit id="home.hero.subtitle" datatype="html">
+        <source> Bed &amp; breakfast a Salice Salentino, nel Salento </source>
+        <target>Bed &amp; breakfast in Salice Salentino, Puglia</target>
+      </trans-unit>
+      <trans-unit id="home.hero.rooms" datatype="html">
+        <source>Scopri le camere</source>
+        <target>See the rooms</target>
+      </trans-unit>
+      <trans-unit id="home.welcome.photo" datatype="html">
+        <source>Sala bianca con soffitto a volta, tavoli bianchi e pavimento in cotto</source>
+        <target>White room with a vaulted ceiling, white tables and a terracotta floor</target>
+      </trans-unit>
+      <trans-unit id="home.welcome.title" datatype="html">
+        <source>Villa Clori, il tuo b&amp;b di charme nel cuore del Salento</source>
+        <target>Villa Clori, your charming B&amp;B in the heart of Salento</target>
+      </trans-unit>
+      <trans-unit id="home.welcome.intro" datatype="html">
+        <source> Benvenuti a Villa Clori, il tuo b&amp;b di charme situato nel Salento, a Salice Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente. </source>
+        <target>Welcome to Villa Clori, your charming B&amp;B in Salice Salentino, in the heart of Salento. Enjoy a unique stay surrounded by nature and quiet, with all the comforts of a modern, welcoming house.</target>
+      </trans-unit>
+      <trans-unit id="home.welcome.rooms" datatype="html">
+        <source> Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche. </source>
+        <target>Villa Clori has four types of room, all tastefully furnished, with air conditioning, Wi-Fi, TV and a private bathroom. Choose from the Classic Rooms, ideal for couples or solo travellers; the Suite Family, spacious and comfortable for families or groups of friends; the Superior Rooms, elegant and refined; and the Deluxe Suites, luxurious and romantic.</target>
+      </trans-unit>
+      <trans-unit id="home.welcome.breakfast" datatype="html">
+        <source> Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio privato e la piscina. </source>
+        <target>Every morning a generous breakfast of typical local produce awaits you, in the garden or indoors. You can also use additional services such as the private car park and the swimming pool.</target>
+      </trans-unit>
+      <trans-unit id="home.welcome.salento" datatype="html">
+        <source> Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare, arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno! </source>
+        <target>Villa Clori is the ideal starting point for discovering the beauty of Salento: its sea, art, culture and food. Write to us and plan your dream holiday!</target>
+      </trans-unit>
+      <trans-unit id="home.rooms.title" datatype="html">
+        <source>Le camere</source>
+        <target>The rooms</target>
+      </trans-unit>
+      <trans-unit id="home.comforts.title" datatype="html">
+        <source>Comfort</source>
+        <target>Comforts</target>
+      </trans-unit>
+      <trans-unit id="home.breakfast.photo" datatype="html">
+        <source>Sala colazioni con tavoli bianchi, tovaglie gialle e un camino in mattoni</source>
+        <target>Breakfast room with white tables, yellow tablecloths and a brick fireplace</target>
+      </trans-unit>
+      <trans-unit id="home.breakfast.title" datatype="html">
+        <source>Colazione</source>
+        <target>Breakfast</target>
+      </trans-unit>
+      <trans-unit id="home.breakfast.text" datatype="html">
+        <source> Ricca e a base di prodotti tipici locali, da gustare in giardino o nella sala con il camino. È sempre inclusa. </source>
+        <target>Generous and made with typical local produce, served in the garden or in the room with the fireplace. Always included.</target>
+      </trans-unit>
+      <trans-unit id="todo.breakfast" datatype="html">
+        <source>Da fornire: orari</source>
+        <target>To be provided: times</target>
+      </trans-unit>
+      <trans-unit id="home.grove.photo" datatype="html">
+        <source>Alberi di agrumi con i tronchi bianchi lungo un vialetto di pietra</source>
+        <target>Citrus trees with white trunks along a stone path</target>
+      </trans-unit>
+      <trans-unit id="home.grove.title" datatype="html">
+        <source>L’agrumeto</source>
+        <target>The citrus grove</target>
+      </trans-unit>
+      <trans-unit id="home.grove.text" datatype="html">
+        <source> Alberi di agrumi dal tronco imbiancato a calce, un vialetto di pietra e tanta ombra. </source>
+        <target>Citrus trees with whitewashed trunks, a stone path and plenty of shade.</target>
+      </trans-unit>
+      <trans-unit id="home.location.title" datatype="html">
+        <source>Dove siamo</source>
+        <target>Location</target>
+      </trans-unit>
+      <trans-unit id="todo.address" datatype="html">
+        <source>Da fornire: via, numero civico e indicazioni</source>
+        <target>To be provided: street address and directions</target>
+      </trans-unit>
+      <trans-unit id="home.location.map" datatype="html">
+        <source>Apri in Google Maps</source>
+        <target>Open in Google Maps</target>
+      </trans-unit>
+      <trans-unit id="contact.text" datatype="html">
+        <source> Per disponibilità e prezzi scrivici o chiamaci. </source>
+        <target>Write or call us for availability and prices.</target>
+      </trans-unit>
+      <trans-unit id="todo.number" datatype="html">
+        <source>Da fornire: numero</source>
+        <target>To be provided: number</target>
+      </trans-unit>
+      <trans-unit id="contact.phone" datatype="html">
+        <source>Telefono</source>
+        <target>Phone</target>
+      </trans-unit>
+      <trans-unit id="todo.email" datatype="html">
+        <source>Da fornire: indirizzo email</source>
+        <target>To be provided: email address</target>
+      </trans-unit>
+      <trans-unit id="layout.footerNav" datatype="html">
+        <source>Sezioni, a fondo pagina</source>
+        <target>Sections, page footer</target>
+      </trans-unit>
+      <trans-unit id="todo.legal" datatype="html">
+        <source>Da fornire: dati legali, codice CIN, privacy</source>
+        <target>To be provided: company details, CIN code, privacy</target>
+      </trans-unit>
+      <trans-unit id="nav.welcome" datatype="html">
+        <source>La villa</source>
+        <target>The villa</target>
+      </trans-unit>
+      <trans-unit id="nav.rooms" datatype="html">
+        <source>Camere</source>
+        <target>Rooms</target>
+      </trans-unit>
+      <trans-unit id="nav.comforts" datatype="html">
+        <source>Comfort</source>
+        <target>Comforts</target>
+      </trans-unit>
+      <trans-unit id="nav.breakfast" datatype="html">
+        <source>Colazione</source>
+        <target>Breakfast</target>
+      </trans-unit>
+      <trans-unit id="nav.grove" datatype="html">
+        <source>Agrumeto</source>
+        <target>Citrus grove</target>
+      </trans-unit>
+      <trans-unit id="nav.location" datatype="html">
+        <source>Dove siamo</source>
+        <target>Location</target>
+      </trans-unit>
+      <trans-unit id="layout.skip" datatype="html">
+        <source> Vai al contenuto
+</source>
+        <target>Skip to content</target>
+      </trans-unit>
+      <trans-unit id="layout.nav" datatype="html">
+        <source>Sezioni</source>
+        <target>Sections</target>
+      </trans-unit>
+      <trans-unit id="layout.language" datatype="html">
+        <source>Lingua</source>
+        <target>Language</target>
+      </trans-unit>
+      <trans-unit id="notFound.title" datatype="html">
+        <source>Pagina non trovata</source>
+        <target>Page not found</target>
+      </trans-unit>
+      <trans-unit id="notFound.text" datatype="html">
+        <source> L’indirizzo non esiste o è cambiato. </source>
+        <target>This address does not exist or has changed.</target>
+      </trans-unit>
+      <trans-unit id="notFound.home" datatype="html">
+        <source>Vai alla home</source>
+        <target>Go to the home page</target>
+      </trans-unit>
+      <trans-unit id="lang" datatype="html">
+        <source>it</source>
+        <target>en</target>
+      </trans-unit>
+      <trans-unit id="section.welcome" datatype="html">
+        <source>benvenuti</source>
+        <target>welcome</target>
+      </trans-unit>
+      <trans-unit id="section.rooms" datatype="html">
+        <source>camere</source>
+        <target>rooms</target>
+      </trans-unit>
+      <trans-unit id="section.comforts" datatype="html">
+        <source>comfort</source>
+        <target>comforts</target>
+      </trans-unit>
+      <trans-unit id="section.breakfast" datatype="html">
+        <source>colazione</source>
+        <target>breakfast</target>
+      </trans-unit>
+      <trans-unit id="section.grove" datatype="html">
+        <source>agrumeto</source>
+        <target>citrus-grove</target>
+      </trans-unit>
+      <trans-unit id="section.location" datatype="html">
+        <source>dove-siamo</source>
+        <target>location</target>
+      </trans-unit>
+      <trans-unit id="section.contacts" datatype="html">
+        <source>contatti</source>
+        <target>contact</target>
+      </trans-unit>
+      <trans-unit id="todo.roomType" datatype="html">
+        <source>Da fornire: tipologia</source>
+        <target>To be provided: room type</target>
+      </trans-unit>
+      <trans-unit id="room.back" datatype="html">
+        <source>Tutte le camere</source>
+        <target>All rooms</target>
+      </trans-unit>
+      <trans-unit id="room.services" datatype="html">
+        <source>Servizi</source>
+        <target>Amenities</target>
+      </trans-unit>
+      <trans-unit id="room.allComforts" datatype="html">
+        <source>Tutti i comfort della villa</source>
+        <target>All the villa’s comforts</target>
+      </trans-unit>
+      <trans-unit id="room.photos" datatype="html">
+        <source>Foto</source>
+        <target>Photos</target>
+      </trans-unit>
+      <trans-unit id="room.others" datatype="html">
+        <source>Le altre camere</source>
+        <target>The other rooms</target>
+      </trans-unit>
+      <trans-unit id="comfort.bed.title" datatype="html">
+        <source>Letti matrimoniali e singoli</source>
+        <target>Double and single beds</target>
+      </trans-unit>
+      <trans-unit id="comfort.bed.text" datatype="html">
+        <source>Disponiamo di letti matrimoniali e singoli con riassetto camera periodico.</source>
+        <target>We have double and single beds, with regular housekeeping.</target>
+      </trans-unit>
+      <trans-unit id="comfort.bath.title" datatype="html">
+        <source>Bagno privato</source>
+        <target>Private bathroom</target>
+      </trans-unit>
+      <trans-unit id="comfort.bath.text" datatype="html">
+        <source>Con prodotti da bagno, accappatoio, bidet, WC, doccia e asciugamani.</source>
+        <target>With toiletries, bathrobe, bidet, toilet, shower and towels.</target>
+      </trans-unit>
+      <trans-unit id="comfort.air.title" datatype="html">
+        <source>Aria condizionata</source>
+        <target>Air conditioning</target>
+      </trans-unit>
+      <trans-unit id="comfort.air.text" datatype="html">
+        <source>Aria condizionata autonoma freddo/caldo.</source>
+        <target>Independent cooling and heating.</target>
+      </trans-unit>
+      <trans-unit id="comfort.tv.title" datatype="html">
+        <source>Arredamento e TV</source>
+        <target>Furniture and TV</target>
+      </trans-unit>
+      <trans-unit id="comfort.tv.text" datatype="html">
+        <source>Ogni stanza dispone di TV, armadio e scrivania.</source>
+        <target>Every room has a TV, wardrobe and desk.</target>
+      </trans-unit>
+      <trans-unit id="comfort.wifi.title" datatype="html">
+        <source>WiFi</source>
+        <target>Wi-Fi</target>
+      </trans-unit>
+      <trans-unit id="comfort.wifi.text" datatype="html">
+        <source>Per tutti i nostri ospiti è disponibile il WiFi gratuito.</source>
+        <target>Free Wi-Fi for all our guests.</target>
+      </trans-unit>
+      <trans-unit id="comfort.pet.title" datatype="html">
+        <source>Pet friendly</source>
+        <target>Pet friendly</target>
+      </trans-unit>
+      <trans-unit id="comfort.pet.text" datatype="html">
+        <source>Nella nostra struttura gli animali domestici sono i benvenuti.</source>
+        <target>Pets are welcome at the villa.</target>
+      </trans-unit>
+      <trans-unit id="comfort.coffee.title" datatype="html">
+        <source>Colazione</source>
+        <target>Breakfast</target>
+      </trans-unit>
+      <trans-unit id="comfort.coffee.text" datatype="html">
+        <source>La colazione è sempre inclusa.</source>
+        <target>Breakfast is always included.</target>
+      </trans-unit>
+      <trans-unit id="comfort.pool.title" datatype="html">
+        <source>Piscina</source>
+        <target>Swimming pool</target>
+      </trans-unit>
+      <trans-unit id="comfort.pool.text" datatype="html">
+        <source>Piscina comune riservata ai nostri ospiti.</source>
+        <target>Shared pool, for our guests only.</target>
+      </trans-unit>
+      <trans-unit id="comfort.garden.title" datatype="html">
+        <source>Giardino</source>
+        <target>Garden</target>
+      </trans-unit>
+      <trans-unit id="comfort.garden.text" datatype="html">
+        <source>Giardino comune dove passare momenti di relax.</source>
+        <target>Shared garden where you can relax.</target>
+      </trans-unit>
+      <trans-unit id="comfort.parking.title" datatype="html">
+        <source>Parcheggio</source>
+        <target>Parking</target>
+      </trans-unit>
+      <trans-unit id="comfort.parking.text" datatype="html">
+        <source>Parcheggio privato a disposizione degli ospiti.</source>
+        <target>Private car park for guests.</target>
+      </trans-unit>
+      <trans-unit id="service.airConditioning" datatype="html">
+        <source>Aria condizionata</source>
+        <target>Air conditioning</target>
+      </trans-unit>
+      <trans-unit id="service.furniture" datatype="html">
+        <source>Armadio e scrivania</source>
+        <target>Wardrobe and desk</target>
+      </trans-unit>
+      <trans-unit id="service.bathroom" datatype="html">
+        <source>Bagno con doccia</source>
+        <target>Bathroom with shower</target>
+      </trans-unit>
+      <trans-unit id="service.balcony" datatype="html">
+        <source>Balcone panoramico</source>
+        <target>Balcony with a view</target>
+      </trans-unit>
+      <trans-unit id="service.cot" datatype="html">
+        <source>Culla (su richiesta)</source>
+        <target>Cot (on request)</target>
+      </trans-unit>
+      <trans-unit id="service.privateEntrance" datatype="html">
+        <source>Ingresso autonomo</source>
+        <target>Private entrance</target>
+      </trans-unit>
+      <trans-unit id="service.doubleBed" datatype="html">
+        <source>Letto matrimoniale</source>
+        <target>Double bed</target>
+      </trans-unit>
+      <trans-unit id="service.singleBed" datatype="html">
+        <source>Letto singolo</source>
+        <target>Single bed</target>
+      </trans-unit>
+      <trans-unit id="service.twoDoubleBeds" datatype="html">
+        <source>2 letti matrimoniali</source>
+        <target>2 double beds</target>
+      </trans-unit>
+      <trans-unit id="service.oneSingleBed" datatype="html">
+        <source>1 letto singolo</source>
+        <target>1 single bed</target>
+      </trans-unit>
+      <trans-unit id="service.television" datatype="html">
+        <source>Televisione</source>
+        <target>Television</target>
+      </trans-unit>
+      <trans-unit id="room.summary.double" datatype="html">
+        <source>Camera matrimoniale.</source>
+        <target>Double room.</target>
+      </trans-unit>
+      <trans-unit id="room.girasole.description" datatype="html">
+        <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone di un balcone e della possibilità di inserire una culla.</source>
+        <target>Double room for 2 people, with a double bed, bathroom with shower, wardrobe, desk, air conditioning and regular housekeeping. The room has a balcony, and a cot can be added.</target>
+      </trans-unit>
+      <trans-unit id="photo.Girasole4" datatype="html">
+        <source>Letto con testiera verde accanto a una porta finestra</source>
+        <target>Bed with a green headboard next to a French window</target>
+      </trans-unit>
+      <trans-unit id="photo.Girasole3" datatype="html">
+        <source>Cuscini di velluto verde sul letto</source>
+        <target>Green velvet cushions on the bed</target>
+      </trans-unit>
+      <trans-unit id="photo.Girasole6" datatype="html">
+        <source>Il letto e i due comodini verdi</source>
+        <target>The bed and its two green bedside tables</target>
+      </trans-unit>
+      <trans-unit id="photo.Girasole7" datatype="html">
+        <source>La camera con il soffitto a volta</source>
+        <target>The room with its vaulted ceiling</target>
+      </trans-unit>
+      <trans-unit id="photo.Bagno-Girasole" datatype="html">
+        <source>Bagno con piastrelle verdi e bianche</source>
+        <target>Bathroom with green and white tiles</target>
+      </trans-unit>
+      <trans-unit id="room.glicine-papavero.summary" datatype="html">
+        <source>Due ambienti, per stare insieme con più spazio.</source>
+        <target>Two rooms, for staying together with more space.</target>
+      </trans-unit>
+      <trans-unit id="room.glicine-papavero.description" datatype="html">
+        <source>La camera dispone di 2 ambienti autonomi con bagno in comune. Il primo ambiente è una camera tripla con 1 letto matrimoniale e un letto singolo. Il secondo ambiente è una camera matrimoniale con 1 letto matrimoniale. La suite dispone di 2 balconi e della possibilità di inserire una culla.</source>
+        <target>The suite has 2 separate rooms with a shared bathroom. The first is a triple room with 1 double bed and 1 single bed. The second is a double room with 1 double bed. The suite has 2 balconies, and a cot can be added.</target>
+      </trans-unit>
+      <trans-unit id="photo.Glicine3" datatype="html">
+        <source>Glicine: letto bianco davanti alla parete blu-grigia</source>
+        <target>Glicine: white bed against the blue-grey wall</target>
+      </trans-unit>
+      <trans-unit id="photo.Glicine5" datatype="html">
+        <source>Glicine: il letto e la porta finestra</source>
+        <target>Glicine: the bed and the French window</target>
+      </trans-unit>
+      <trans-unit id="photo.Glicine6" datatype="html">
+        <source>Glicine: il letto e l’armadio a specchio</source>
+        <target>Glicine: the bed and the mirrored wardrobe</target>
+      </trans-unit>
+      <trans-unit id="photo.Papavero1" datatype="html">
+        <source>Papavero: il letto e la porta finestra</source>
+        <target>Papavero: the bed and the French window</target>
+      </trans-unit>
+      <trans-unit id="photo.Papavero2" datatype="html">
+        <source>Papavero: soffitto a volta e pavimento a scacchi</source>
+        <target>Papavero: vaulted ceiling and chequered floor</target>
+      </trans-unit>
+      <trans-unit id="photo.Glicine-Papavero2" datatype="html">
+        <source>Il corridoio tra i due ambienti</source>
+        <target>The corridor between the two rooms</target>
+      </trans-unit>
+      <trans-unit id="photo.Bagno-Glicine-Papavero2" datatype="html">
+        <source>Bagno con doccia e piastrelle blu</source>
+        <target>Bathroom with a shower and blue tiles</target>
+      </trans-unit>
+      <trans-unit id="room.iris.description" datatype="html">
+        <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico.</source>
+        <target>Double room for 2 people, with a double bed, bathroom with shower, wardrobe, desk, air conditioning and regular housekeeping.</target>
+      </trans-unit>
+      <trans-unit id="photo.Iris1" datatype="html">
+        <source>Letto con copriletto a rose davanti alla parete sabbia</source>
+        <target>Bed with a rose-print bedspread against the sand wall</target>
+      </trans-unit>
+      <trans-unit id="photo.Iris2" datatype="html">
+        <source>Il letto visto di lato, con il televisore</source>
+        <target>The bed from the side, with the television</target>
+      </trans-unit>
+      <trans-unit id="photo.Iris3" datatype="html">
+        <source>Asciugamani sul copriletto a rose</source>
+        <target>Towels on the rose-print bedspread</target>
+      </trans-unit>
+      <trans-unit id="photo.IrisBagno" datatype="html">
+        <source>Bagno con mosaico azzurro e doccia</source>
+        <target>Bathroom with blue mosaic and a shower</target>
+      </trans-unit>
+      <trans-unit id="room.margherita.description" datatype="html">
+        <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone di un balcone.</source>
+        <target>Double room for 2 people, with a double bed, bathroom with shower, wardrobe, desk, air conditioning and regular housekeeping. The room has a balcony.</target>
+      </trans-unit>
+      <trans-unit id="photo.Margherita3" datatype="html">
+        <source>Letto davanti a una parete arancio, sotto travi bianche</source>
+        <target>Bed against an orange wall, under white beams</target>
+      </trans-unit>
+      <trans-unit id="photo.Margherita2" datatype="html">
+        <source>Lo scrittoio e il letto</source>
+        <target>The desk and the bed</target>
+      </trans-unit>
+      <trans-unit id="photo.Margherita1" datatype="html">
+        <source>La camera vista dal bagno</source>
+        <target>The room seen from the bathroom</target>
+      </trans-unit>
+      <trans-unit id="photo.Bagno-Margherita" datatype="html">
+        <source>Bagno con piastrelle gialle e doccia</source>
+        <target>Bathroom with yellow tiles and a shower</target>
+      </trans-unit>
+      <trans-unit id="room.mimosa.description" datatype="html">
+        <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone della possibilità di inserire una culla.</source>
+        <target>Double room for 2 people, with a double bed, bathroom with shower, wardrobe, desk, air conditioning and regular housekeeping. A cot can be added.</target>
+      </trans-unit>
+      <trans-unit id="photo.Mimosa1" datatype="html">
+        <source>Letto con testiera intagliata davanti alla parete gialla</source>
+        <target>Bed with a carved headboard against the yellow wall</target>
+      </trans-unit>
+      <trans-unit id="photo.Mimosa2" datatype="html">
+        <source>Il letto, l’armadio e la finestra</source>
+        <target>The bed, the wardrobe and the window</target>
+      </trans-unit>
+      <trans-unit id="photo.Mimosa4" datatype="html">
+        <source>La camera vista dallo scrittoio</source>
+        <target>The room seen from the desk</target>
+      </trans-unit>
+      <trans-unit id="photo.Mimosa3" datatype="html">
+        <source>Il letto e l’armadio di legno</source>
+        <target>The bed and the wooden wardrobe</target>
+      </trans-unit>
+      <trans-unit id="photo.MimosaBagno" datatype="html">
+        <source>Bagno con piastrelle bianche e gialle</source>
+        <target>Bathroom with white and yellow tiles</target>
+      </trans-unit>
+      <trans-unit id="room.peonia.description" datatype="html">
+        <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone della possibilità di inserire una culla.</source>
+        <target>Double room for 2 people, with a double bed, bathroom with shower, wardrobe, desk, air conditioning and regular housekeeping. A cot can be added.</target>
+      </trans-unit>
+      <trans-unit id="photo.Peonia3" datatype="html">
+        <source>Letto davanti a una parete blu, sotto travi bianche</source>
+        <target>Bed against a blue wall, under white beams</target>
+      </trans-unit>
+      <trans-unit id="photo.Peonia5" datatype="html">
+        <source>I letti visti dallo scrittoio</source>
+        <target>The beds seen from the desk</target>
+      </trans-unit>
+      <trans-unit id="photo.Peonia2" datatype="html">
+        <source>I letti con gli asciugamani piegati</source>
+        <target>The beds with folded towels</target>
+      </trans-unit>
+      <trans-unit id="photo.Bagno-Peonia" datatype="html">
+        <source>Bagno con piastrelle blu e bianche</source>
+        <target>Bathroom with blue and white tiles</target>
+      </trans-unit>
+      <trans-unit id="room.summary.triple" datatype="html">
+        <source>Camera tripla.</source>
+        <target>Triple room.</target>
+      </trans-unit>
+      <trans-unit id="room.zagara.description" datatype="html">
+        <source>Camera tripla con un letto matrimoniale a 2 piazze per 2 persone, 1 letto singolo a una piazza per 1 persona, 2 bagni con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone di affaccio sul giardino e della possibilità di inserire una culla.</source>
+        <target>Triple room with a double bed for 2 people, a single bed for 1 person, 2 bathrooms with shower, wardrobe, desk, air conditioning and regular housekeeping. The room overlooks the garden, and a cot can be added.</target>
+      </trans-unit>
+      <trans-unit id="photo.Zagara3" datatype="html">
+        <source>Letto con testiera sagomata davanti alla parete albicocca</source>
+        <target>Bed with a shaped headboard against the apricot wall</target>
+      </trans-unit>
+      <trans-unit id="photo.Zagara1" datatype="html">
+        <source>La camera con il letto e l’armadio</source>
+        <target>The room with the bed and the wardrobe</target>
+      </trans-unit>
+      <trans-unit id="photo.Zagara2" datatype="html">
+        <source>La poltrona e l’armadio di legno</source>
+        <target>The armchair and the wooden wardrobe</target>
+      </trans-unit>
+      <trans-unit id="photo.Zagara4" datatype="html">
+        <source>Il letto visto dal comodino</source>
+        <target>The bed seen from the bedside table</target>
+      </trans-unit>
+      <trans-unit id="photo.ZagaraBagno" datatype="html">
+        <source>Bagno in pietra con doccia</source>
+        <target>Stone bathroom with a shower</target>
       </trans-unit>
     </body>
   </file>
