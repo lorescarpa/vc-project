@@ -1,0 +1,78 @@
+<div class="pb-16 lg:pb-24" [style.background-color]="room().wall">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <a
+      class="inline-link my-2 inline-flex min-h-11 items-center gap-2"
+      routerLink="/"
+      [fragment]="sections.rooms"
+    >
+      <ng-icon size="1.25em" aria-hidden="true" [svg]="arrow" />
+      <span i18n="@@room.back">Tutte le camere</span>
+    </a>
+
+    <div class="grid gap-6 lg:grid-cols-[5fr_7fr] lg:items-center lg:gap-12">
+      <img
+        class="aspect-3/2 h-auto w-full rounded-lg bg-surface-muted object-cover lg:order-2"
+        sizes="(min-width: 72rem) 39rem, (min-width: 64rem) 56vw, 100vw"
+        priority
+        [ngSrc]="mainPhoto().src"
+        [width]="mainPhoto().width"
+        [height]="mainPhoto().height"
+        [alt]="mainPhoto().alt"
+      />
+      <div>
+        <h1 class="lg:text-[3rem] lg:leading-[1.1]">{{ room().name }}</h1>
+        <p class="mt-3"><span class="todo" i18n="@@todo.roomType">Da fornire: tipologia</span></p>
+        <p class="mt-3 text-lg lg:text-xl">{{ room().description }}</p>
+        <div class="mt-6 grid gap-3 sm:flex sm:flex-wrap" appContactBarLimit="start">
+          <app-whatsapp-button />
+          <app-call-button />
+        </div>
+      </div>
+    </div>
+
+    <h2 class="mt-12 mb-6 lg:mt-16 lg:text-[2rem]" i18n="@@room.services">Servizi</h2>
+    <ul class="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
+      @for (service of room().services; track service.label) {
+        <li class="flex items-center gap-3">
+          <ng-icon
+            color="var(--color-accent)"
+            size="1.75rem"
+            aria-hidden="true"
+            [svg]="service.icon"
+          />
+          {{ service.label }}
+        </li>
+      }
+    </ul>
+    <a
+      class="inline-link mt-3 inline-flex min-h-11 items-center"
+      routerLink="/"
+      [fragment]="sections.comforts"
+      i18n="@@room.allComforts"
+      >Tutti i comfort della villa</a
+    >
+
+    <h2 class="mt-12 mb-6 lg:mt-16 lg:text-[2rem]" i18n="@@room.photos">Foto</h2>
+    <div class="gap-4 sm:columns-2" [class.sm:columns-3]="threeColumns()">
+      @for (photo of morePhotos(); track photo.src) {
+        <img
+          class="mb-4 h-auto w-full break-inside-avoid rounded-lg bg-surface-muted"
+          sizes="(min-width: 72rem) 34rem, (min-width: 40rem) 50vw, 100vw"
+          [ngSrc]="photo.src"
+          [width]="photo.width"
+          [height]="photo.height"
+          [alt]="photo.alt"
+        />
+      }
+    </div>
+  </div>
+</div>
+
+<section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24">
+  <h2 class="mb-6 lg:text-[2rem]" i18n="@@room.others">Le altre camere</h2>
+  <div class="grid gap-3 sm:grid-cols-3 min-[75rem]:grid-cols-6">
+    @for (other of otherRooms(); track other.id) {
+      <app-room-mini-card [room]="other" />
+    }
+  </div>
+</section>

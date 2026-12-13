@@ -1,6 +1,6 @@
 # Villa Clori: design system
 
-I valori esatti stanno in `src/styles/global.css` (`@theme`). I colori delle camere stanno in `src/data/camere.ts`. Finché questi file non esistono, valgono le tabelle qui sotto.
+I valori esatti stanno in `src/styles/global.css` (`@theme`). I colori delle camere stanno in `src/data/rooms.ts`.
 
 Riferimento per tutte le schermate. I token sono in `@theme` di [src/styles/global.css](../src/styles/global.css). Una pagina con esigenze particolari può avere regole proprie in `design-system/pages/<pagina>.md`, che prevalgono su questo file.
 
@@ -24,8 +24,8 @@ La villa è bianca di calce; il colore arriva dal logo e dalle camere. Lo sfondo
 ## Aggiungere una camera o le sue foto
 
 1. Metti le foto in `resources/camere/<nome>/`.
-2. Aggiorna `src/data/camere.ts`: la prima foto è quella grande.
-3. Se cambi `parete`, controlla che `testo` abbia contrasto 4.5:1.
+2. Aggiorna `src/data/rooms.ts`: la prima foto è quella grande.
+3. Se cambi la parete (`wall`), esegui `npm test`: controlla che testo e link abbiano contrasto 4.5:1.
 
 ## Direzione
 

@@ -25,6 +25,16 @@ In sviluppo si vede una lingua alla volta. Nella build l'italiano è su `/` e l'
 
 Se manca una traduzione la build si ferma con un errore.
 
+## Dove sono i contenuti
+
+| File                   | Contenuto                                                                           |
+| ---------------------- | ----------------------------------------------------------------------------------- |
+| `src/data/rooms.ts`    | camere: testi, servizi, foto, colore della parete                                   |
+| `src/data/comforts.ts` | comfort della villa                                                                 |
+| `src/data/contacts.ts` | WhatsApp, telefono, email, via: finché valgono `null` la pagina mostra "Da fornire" |
+
+I riquadri tratteggiati "Da fornire" usano la classe `todo`: il sito non va pubblicato finché ce n'è uno.
+
 ## Foto
 
 Gli originali stanno in `resources/`. Lo script ne crea le versioni WebP in `public/photos/`, che non
