@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+@import '@fontsource/federo/400.css';
+@import '@fontsource-variable/source-sans-3/wght.css';
+
+/* Design tokens: see design-system/MASTER.md */
+@theme {
+  /* Disable Tailwind's default palette: components can only use these colours */
+  --color-*: initial;
+  --color-canvas: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-muted: #fbf6ec;
+  --color-fg: #2e2a25;
+  --color-fg-muted: #655c50;
+  --color-primary: #8f5600;
+  --color-primary-hover: #744500;
+  --color-on-primary: #ffffff;
+  --color-link: #744500;
+  --color-accent: #3f666e;
+  --color-ornament: #c0a048;
+  --color-danger: #a3261f;
+  --color-success: #2f6b3c;
+  --color-warning: #8a4a00;
+  --color-info: #2f5f8a;
+  --color-ring: #8f5600;
+  --color-input-border: #8c7f6d;
+  --color-divider: #e6dccb;
+
+  --font-heading: 'Federo', Georgia, serif;
+  --font-sans: 'Source Sans 3 Variable', system-ui, sans-serif;
+
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: var(--ease-out);
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-base text-fg;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-heading font-normal text-balance uppercase;
+  }
+
+  h1 {
+    @apply text-[2.5rem] leading-[1.05] lg:text-[4.5rem];
+  }
+
+  h2 {
+    @apply text-[2rem] leading-[1.1] lg:text-[3rem];
+  }
+
+  h3 {
+    @apply text-2xl leading-[1.2] lg:text-[2rem];
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}

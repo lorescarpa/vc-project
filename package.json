@@ -1,0 +1,50 @@
+{
+  "name": "villa-clori",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "photos": "node scripts/optimize-photos.mjs",
+    "prestart": "npm run photos",
+    "start": "ng serve",
+    "prestart:en": "npm run photos",
+    "start:en": "ng serve --configuration en --port 4201",
+    "prebuild": "npm run photos",
+    "build": "ng build",
+    "test": "ng test",
+    "i18n:extract": "ng extract-i18n"
+  },
+  "private": true,
+  "packageManager": "npm@11.21.3",
+  "dependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/platform-server": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "@angular/ssr": "^22.3.1",
+    "@fontsource-variable/source-sans-3": "^5.3.2",
+    "@fontsource/federo": "^5.3.1",
+    "@ng-icons/core": "^36.2.0",
+    "@ng-icons/lucide": "^36.2.0",
+    "@ng-icons/simple-icons": "^36.2.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.1",
+    "@angular/cli": "^22.3.1",
+    "@angular/compiler-cli": "^22.3.0",
+    "@angular/localize": "^22.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.12.0",
+    "jsdom": "^31.0.0",
+    "postcss": "^8.5.35",
+    "prettier": "^3.8.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
+  }
+}

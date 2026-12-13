@@ -1,0 +1,42 @@
+# Villa Clori
+
+Sito del B&B Villa Clori, in italiano e in inglese. Angular con pagine prerenderizzate: il risultato
+è un insieme di file statici, senza server.
+
+## Comandi
+
+| Comando                | Cosa fa                                                           |
+| ---------------------- | ----------------------------------------------------------------- |
+| `npm install`          | installa le dipendenze                                            |
+| `npm start`            | avvia il sito in italiano su <http://localhost:4200>              |
+| `npm run start:en`     | avvia il sito in inglese su <http://localhost:4201>               |
+| `npm run build`        | crea il sito nelle due lingue in `dist/villa-clori/browser`       |
+| `npm test`             | esegue i test                                                     |
+| `npm run photos`       | genera le foto ottimizzate (parte da solo prima di avvio e build) |
+| `npm run i18n:extract` | aggiorna `src/locale/messages.xlf` con i testi da tradurre        |
+
+In sviluppo si vede una lingua alla volta. Nella build l'italiano è su `/` e l'inglese su `/en/`.
+
+## Aggiungere o cambiare un testo
+
+1. Scrivi il testo italiano nel template con `i18n="@@pagina.sezione.nome"`, o nel codice con `$localize`.
+2. Esegui `npm run i18n:extract`.
+3. Copia la voce nuova in `src/locale/messages.en.xlf` e aggiungi la traduzione in `<target>`.
+
+Se manca una traduzione la build si ferma con un errore.
+
+## Foto
+
+Gli originali stanno in `resources/`. Lo script ne crea le versioni WebP in `public/photos/`, che non
+va in git. Nei template si usa il percorso senza estensione, sempre con `sizes`:
+
+```html
+<img ngSrc="camere/iris/Iris1" width="2560" height="1707" sizes="100vw" alt="…" />
+```
+
+## Documentazione
+
+- [design-system/MASTER.md](design-system/MASTER.md): design system
+- [design-system/pages/](design-system/pages/): specifiche delle pagine
+- [design-system/preview/index.html](design-system/preview/index.html): anteprima statica
+- [docs/decisions.md](docs/decisions.md): decisioni architetturali
