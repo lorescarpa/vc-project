@@ -80,24 +80,12 @@
   }
 
   h3 {
-    @apply text-2xl leading-[1.2] lg:text-[2rem] ;
+    @apply text-2xl leading-[1.2] lg:text-[2rem];
   }
 
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-ring;
   }
-}
-
-@utility btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-primary px-6 py-2 text-center leading-tight font-semibold transition-colors;
-}
-
-@utility btn-primary {
-  @apply bg-primary text-on-primary hover:border-primary-hover hover:bg-primary-hover active:border-primary-hover active:bg-primary-hover;
-}
-
-@utility btn-secondary {
-  @apply bg-surface text-link hover:bg-surface-muted active:bg-surface-muted;
 }
 
 @utility nav-link {

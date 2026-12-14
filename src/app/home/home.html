@@ -15,7 +15,7 @@
   <!-- From lg the text starts where the centred 72rem container does -->
   <div class="px-4 pt-6 sm:px-6 lg:py-8 lg:pr-8 lg:pl-[max(1.5rem,calc(100%-34.5rem))]">
     <h1>Villa Clori</h1>
-    <h3 i18n="@@home.welcome.title">Villa Clori, il tuo b&b di charme nel cuore del Salento</h3>
+    <h3 i18n="@@home.welcome.title">Il tuo b&b di charme nel cuore del Salento</h3>
 
     <div class="mt-5 grid gap-3 sm:flex sm:flex-wrap" appContactBarLimit="start">
       <app-whatsapp-button />
@@ -159,14 +159,15 @@
     </p>
   }
   <a
-    class="btn btn-secondary mt-6 w-full sm:w-auto"
+    appButton
+    class="mt-6 w-full sm:w-auto"
+    i18n="@@home.location.map"
     target="_blank"
     rel="noopener noreferrer"
+    [icon]="pin"
     [href]="mapUrl"
+    >Apri in Google Maps</a
   >
-    <ng-icon size="1.25em" aria-hidden="true" [svg]="pin" />
-    <span i18n="@@home.location.map">Apri in Google Maps</span>
-  </a>
 </section>
 
 <section

@@ -1,19 +1,24 @@
 import { Component, booleanAttribute, computed, inject, input } from '@angular/core';
-import { NgIcon } from '@ng-icons/core';
 import { simpleWhatsapp } from '@ng-icons/simple-icons';
+import { Button } from '../button/button';
 import { CurrentPage } from '../current-page';
 import { whatsappUrl } from './whatsapp-url';
 
 /** Main action of the site. On a room page it asks about that room. */
 @Component({
   host: { class: 'contents' },
-  imports: [NgIcon],
+  imports: [Button],
   selector: 'app-whatsapp-button',
   template: `
-    <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" [href]="url()">
-      <ng-icon [svg]="icon" aria-hidden="true" size="1.25em" />
-      {{ label() }}
-    </a>
+    <a
+      appButton
+      variant="primary"
+      target="_blank"
+      rel="noopener noreferrer"
+      [icon]="icon"
+      [href]="url()"
+      >{{ label() }}</a
+    >
   `,
 })
 export class WhatsappButton {
