@@ -382,6 +382,13 @@
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="home.roomCard.button" datatype="html">
+        <source>Scopri di più<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;sr-only&quot;&gt;"/> su <x id="INTERPOLATION" equiv-text="{{ room().name }}"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/room/room-card.ts</context>
+          <context context-type="linenumber">42,44</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="room.back" datatype="html">
         <source>Tutte le camere</source>
         <context-group purpose="location">

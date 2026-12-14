@@ -37,6 +37,7 @@ describe('App', () => {
 
     expect(text(page, 'h1')).toBe('Villa Clori');
     expect(links).toEqual(ROOMS.map((room) => `/camere/${room.id}`));
+    expect(text(page, 'app-room-card a')).toBe(`Scopri di più su ${ROOMS[0].name}`);
   });
 
   it('shows the room with its services, all its photos and the other rooms', async () => {
