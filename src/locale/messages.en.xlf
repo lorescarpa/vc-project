@@ -162,10 +162,6 @@
         <source>Comfort</source>
         <target>Comforts</target>
       </trans-unit>
-      <trans-unit id="nav.breakfast" datatype="html">
-        <source>Colazione</source>
-        <target>Breakfast</target>
-      </trans-unit>
       <trans-unit id="nav.grove" datatype="html">
         <source>Agrumeto</source>
         <target>Citrus grove</target>

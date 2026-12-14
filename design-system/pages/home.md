@@ -23,6 +23,8 @@ La prenotazione online non fa parte di questa versione.
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
 | 10  | Footer     | –                             | menu, lingua, dati legali e codice CIN             | `Logo-colored.png`           |
 
+La sezione Colazione è nascosta per ora, quindi non compare nei menu.
+
 Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nella card è un `h3`.
 
 ## Testata
@@ -30,7 +32,7 @@ Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nell
 - Fissa in alto, fondo `canvas`, bordo inferiore `divider`. Alta 64px, 80px da `lg:`.
 - **Telefono:** icona e "Villa Clori" in Federo 24px a sinistra, "IT" ed "EN" a destra. Nessun menu
   a scomparsa: la pagina si scorre e il menu è ripetuto nel footer.
-- **Da `lg:`** si aggiungono Camere, Comfort, Colazione, Dove siamo e il pulsante WhatsApp.
+- **Da `lg:`** si aggiungono Camere, Comfort, Dove siamo e il pulsante WhatsApp.
 - Il selettore porta alla stessa pagina nell'altra lingua.
 
 ## Hero
