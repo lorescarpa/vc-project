@@ -81,7 +81,7 @@ Sulle pareti si usano solo `fg` per i testi e `link` per i collegamenti: `fg-mut
 ## Tipografia
 
 - **Federo:** Solo per i titoli, mai sotto i 24 px.
-- **Titoli in maiuscolo**: Federo (`font-heading`), applicato a `h1`–`h3`. Carattere liberty, vicino alle lettere del logo. Il maiuscolo si ottiene con il CSS (`uppercase`), non nel testo.
+- **Titoli in maiuscolo**: Federo (`font-heading`), applicato a `h1` e `h2`. Gli `h3` sono in Federo senza maiuscolo. Carattere liberty, vicino alle lettere del logo. Il maiuscolo si ottiene con il CSS (`uppercase`), non nel testo.
 - Federo esiste solo in peso 400: niente grassetto sui titoli.
 - **Testo**: Source Sans 3 variabile (`font-sans`), 16px con interlinea 1,5; mai sotto i 13px.
 - **Etichette, pulsanti e titoli dei servizi**: Source Sans 3 in peso 600, senza maiuscolo.
