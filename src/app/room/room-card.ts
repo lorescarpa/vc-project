@@ -26,7 +26,7 @@ import { roomPath } from '../pages';
         <a class="card-link" [routerLink]="'/' + path(room())">{{ room().name }}</a>
         <ng-icon class="mt-px" size="1.25em" aria-hidden="true" [svg]="arrow" />
       </h3>
-      <p class="mt-2"><span class="todo" i18n="@@todo.roomType">Da fornire: tipologia</span></p>
+      <!-- <p class="mt-2"><span class="todo" i18n="@@todo.roomType">Da fornire: tipologia</span></p> -->
       <p class="mt-2">{{ room().summary }}</p>
     </div>
   `,

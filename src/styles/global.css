@@ -68,19 +68,19 @@
   h1,
   h2,
   h3 {
-    @apply font-heading font-normal text-balance uppercase;
+    @apply font-heading font-normal text-balance;
   }
 
   h1 {
-    @apply text-[2.5rem] leading-[1.05] lg:text-[4.5rem];
+    @apply text-[2.5rem] leading-[1.05] lg:text-[4.5rem] uppercase;
   }
 
   h2 {
-    @apply text-[2rem] leading-[1.1] lg:text-[3rem];
+    @apply text-[2rem] leading-[1.1] lg:text-[3rem] uppercase;
   }
 
   h3 {
-    @apply text-2xl leading-[1.2] lg:text-[2rem];
+    @apply text-2xl leading-[1.2] lg:text-[2rem] ;
   }
 
   :focus-visible {
