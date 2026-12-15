@@ -231,10 +231,6 @@
         <source>Da fornire: tipologia</source>
         <target>To be provided: room type</target>
       </trans-unit>
-      <trans-unit id="home.roomCard.button" datatype="html">
-        <source>Scopri di più<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;sr-only&quot;&gt;"/> su <x id="INTERPOLATION" equiv-text="{{ room().name }}"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
-        <target>Learn more<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;sr-only&quot;&gt;"/> about <x id="INTERPOLATION" equiv-text="{{ room().name }}"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></target>
-      </trans-unit>
       <trans-unit id="room.back" datatype="html">
         <source>Tutte le camere</source>
         <target>All rooms</target>

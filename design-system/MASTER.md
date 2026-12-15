@@ -16,7 +16,7 @@ La villa è bianca di calce; il colore arriva dal logo e dalle camere. Lo sfondo
 
 - **Pareti solo alle camere:** i colori delle pareti compaiono solo nelle card e nelle pagine delle camere. Tutto il resto ha fondo `canvas`.
 - **Un solo pulsante pieno:** `primary` è riservato a WhatsApp. Il telefono è l'alternativa, con il solo bordo.
-- **Testo fuori dalle foto:** titoli e pulsanti stanno accanto o sotto la foto, mai sopra. Unica eccezione la card camera, dove la riga e il pulsante stanno sulla foto ma sempre su fondo `surface` pieno.
+- **Testo fuori dalle foto:** titoli e pulsanti stanno accanto o sotto la foto, mai sopra.
 - **Foto vere:** solo immagini della villa, senza filtri colorati. Niente foto d'archivio.
 - **Solo fatti confermati:** servizi, orari, prezzi e recensioni si pubblicano solo se forniti dalla struttura.
 - **Due lingue:** ogni testo esiste in italiano e in inglese, compresi `alt`, `aria-label` e messaggi WhatsApp.
@@ -123,13 +123,14 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 | Pulsante principale | fondo `primary`, testo `on-primary`, peso 600, `min-h-12 px-6`  | hover e premuto: `primary-hover`                                      |
 | Pulsante secondario | bordo 1px `primary`, testo `link`, fondo `surface`              | hover e premuto: fondo `surface-muted`                                |
 | Link nel testo      | `link`, sempre sottolineato                                     | hover: sottolineatura più spessa                                      |
-| Card camera         | foto; a destra il nome in verticale su fondo `parete`; sulla foto, in basso, la riga e "Scopri di più" | tutta cliccabile; hover: pulsante sottolineato; focus: contorno della card |
+| Card camera         | fondo `parete`, foto 3:2 in alto, nome, tipologia, una riga     | tutta cliccabile; hover: nome sottolineato; focus: contorno della card |
+| Carosello camere    | fino a `lg:` card larghe uguali in fila, la successiva si intravede; da `lg:` griglia | scorre col dito o con Tab                                              |
 | Selettore lingua    | link "IT" ed "EN", `min-h-11 min-w-11`                          | lingua attiva: peso 600, sottolineata, `aria-current="true"`          |
 | Voce di servizio    | icona Lucide `accent` 28px, titolo in peso 600, testo `fg`      | non interattiva                                                       |
 | Barra contatti      | fissa in basso su telefono, fondo `surface`, bordo `divider`    | vedi [home](pages/home.md) e [camera](pages/camera.md)                 |
 
-Nella card il link è solo il pulsante, esteso a tutta la superficie: chi usa uno screen reader
-sente "Scopri di più su Iris", non l'intero contenuto. Il nome della camera nel link non è visibile.
+Nella card il link è solo il nome della camera, esteso a tutta la superficie: chi usa uno screen reader
+sente "Iris", non l'intero contenuto.
 I comportamenti complessi (per esempio le finestre), se serviranno, vengono da Angular Primitives; l'aspetto da questi token.
 I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 
@@ -149,7 +150,8 @@ I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 | ------------------------------- | ------ | ------------- |
 | Colori di pulsanti e link       | 150ms  | `ease-out`    |
 
-- Il sito è fermo: niente comparse allo scorrimento né caroselli. Colore e foto bastano.
+- Il sito è fermo: niente comparse allo scorrimento. Colore e foto bastano.
+- Unico carosello: le camere in home su telefono e tablet, che si muove solo quando lo si scorre.
 - Con `prefers-reduced-motion` i cambi sono immediati.
 
 ## Interazione e accessibilità

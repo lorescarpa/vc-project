@@ -11,7 +11,7 @@ import { CallButton } from '../contact/call-button';
 import { ContactBarLimit } from '../contact/contact-bar-limit';
 import { WhatsappButton } from '../contact/whatsapp-button';
 import { SECTIONS } from '../pages';
-import { RoomCard } from '../room/room-card';
+import { RoomCarousel } from '../room/room-carousel';
 
 /** See design-system/pages/home.md. */
 @Component({
@@ -21,7 +21,7 @@ import { RoomCard } from '../room/room-card';
     ContactBarLimit,
     NgIcon,
     NgOptimizedImage,
-    RoomCard,
+    RoomCarousel,
     RouterLink,
     WhatsappButton,
   ],

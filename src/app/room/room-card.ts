@@ -15,7 +15,7 @@ import { roomPath } from '../pages';
     @let photo = room().photos[0];
     <img
       class="aspect-3/2 h-auto w-full rounded-t-lg bg-surface-muted object-cover"
-      sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 50vw, 100vw"
+      sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 82vw"
       [ngSrc]="photo.src"
       [width]="photo.width"
       [height]="photo.height"

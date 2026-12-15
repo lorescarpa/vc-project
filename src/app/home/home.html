@@ -70,14 +70,7 @@
 
 <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24" [id]="sections.rooms">
   <h2 class="mb-6" i18n="@@home.rooms.title">Le camere</h2>
-  <!-- Seven cards: 1 + 2 + 2 + 2 from sm, 3 + 4 from lg -->
-  <div
-    class="grid gap-6 sm:grid-cols-2 sm:[&>:first-child]:col-span-2 lg:grid-cols-12 lg:[&>:nth-child(-n+3)]:col-span-4 lg:[&>:nth-child(n+4)]:col-span-3"
-  >
-    @for (room of rooms; track room.id) {
-      <app-room-card [room]="room" />
-    }
-  </div>
+  <app-room-carousel [rooms]="rooms" />
 </section>
 
 <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24" [id]="sections.comforts">
