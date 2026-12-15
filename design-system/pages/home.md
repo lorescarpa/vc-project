@@ -23,6 +23,8 @@ La prenotazione online non fa parte di questa versione.
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
 | 10  | Footer     | –                             | menu, lingua, dati legali e codice CIN             | `Logo-colored.png`           |
 
+La sezione Colazione è nascosta per ora, quindi non compare nei menu.
+
 Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nella card è un `h3`.
 
 ## Testata
@@ -30,7 +32,7 @@ Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nell
 - Fissa in alto, fondo `canvas`, bordo inferiore `divider`. Alta 64px, 80px da `lg:`.
 - **Telefono:** icona e "Villa Clori" in Federo 24px a sinistra, "IT" ed "EN" a destra. Nessun menu
   a scomparsa: la pagina si scorre e il menu è ripetuto nel footer.
-- **Da `lg:`** si aggiungono Camere, Comfort, Colazione, Dove siamo e il pulsante WhatsApp.
+- **Da `lg:`** si aggiungono Camere, Comfort, Dove siamo e il pulsante WhatsApp.
 - Il selettore porta alla stessa pagina nell'altra lingua.
 
 ## Hero
@@ -80,20 +82,21 @@ L'ultima frase tornerà a invitare alla prenotazione quando sarà possibile farl
 ## Camere
 
 ```text
-Telefono                 Da lg:
-+-------------------+    +-----------+-----------+-----------+
-| foto 3:2          |    | foto      | foto      | foto      |
-| GIRASOLE        → |    | GIRASOLE →| GLICINE… →| IRIS     →|
-| tipologia         |    +--------+--+-----+-----+--+--------+
-| una riga          |    | foto   | foto   | foto   | foto   |
-+-------------------+    | MARG… →| MIMOSA→| PEONIA→| ZAGARA→|
-| (altre sei)       |    +--------+--------+--------+--------+
-+-------------------+
+Telefono                     Da lg:
++-------------------+---+    +-----------+--+-----------+--+-----------+--+
+| foto              | G |    | foto      |G | foto      |G | foto      |I |
+|                   | I |    | una riga  |I | una riga  |L | una riga  |R |
+| una riga          | R |    | [Scopri…] |R | [Scopri…] |I | [Scopri…] |I |
+| [ Scopri di più ] | … |    +--------+--+--+-----+--+--+--+-----+--+--+--+
++-------------------+---+    | foto   |M | foto   |M | foto   |P | foto   |Z |
+| (altre sei)           |    +--------+--+--------+--+--------+--+--------+--+
++-----------------------+
 ```
 
 - Card camera di MASTER.md: ognuna sul colore della propria parete, tutta cliccabile.
 - Una colonna su telefono; due da `sm:`, con la prima card a tutta larghezza; 3 + 4 da `lg:`.
-- La freccia accanto al nome indica che la card si apre; è decorativa.
+- La foto riempie la card, alta almeno 320px, e si ritaglia ai lati. A destra il nome in verticale.
+- "Scopri di più" è il pulsante secondario, largo quanto la foto meno i margini.
 - Le foto si caricano quando stanno per entrare nello schermo. Se una non si carica resta il
   riquadro `surface-muted` con il testo alternativo.
 
@@ -151,6 +154,7 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
 | Azione principale  | Scrivici su WhatsApp                                           | Message us on WhatsApp                                         |
 | Azione secondaria  | Chiama                                                         | Call us                                                        |
 | Link alle camere   | Scopri le camere                                               | See the rooms                                                  |
+| Pulsante card      | Scopri di più                                                  | Learn more                                                     |
 | Messaggio generico | Buongiorno, vorrei informazioni su un soggiorno a Villa Clori. | Hello, I'd like some information about staying at Villa Clori. |
 | Link alla mappa    | Apri in Google Maps                                            | Open in Google Maps                                            |
 | Salto al contenuto | Vai al contenuto                                               | Skip to content                                                |

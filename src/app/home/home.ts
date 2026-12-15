@@ -6,6 +6,7 @@ import { lucideMapPin } from '@ng-icons/lucide';
 import { COMFORTS } from '../../data/comforts';
 import { CONTACTS, MAP_URL } from '../../data/contacts';
 import { ROOMS } from '../../data/rooms';
+import { Button } from '../button/button';
 import { CallButton } from '../contact/call-button';
 import { ContactBarLimit } from '../contact/contact-bar-limit';
 import { WhatsappButton } from '../contact/whatsapp-button';
@@ -15,6 +16,7 @@ import { RoomCard } from '../room/room-card';
 /** See design-system/pages/home.md. */
 @Component({
   imports: [
+    Button,
     CallButton,
     ContactBarLimit,
     NgIcon,

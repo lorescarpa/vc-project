@@ -16,7 +16,7 @@ La villa è bianca di calce; il colore arriva dal logo e dalle camere. Lo sfondo
 
 - **Pareti solo alle camere:** i colori delle pareti compaiono solo nelle card e nelle pagine delle camere. Tutto il resto ha fondo `canvas`.
 - **Un solo pulsante pieno:** `primary` è riservato a WhatsApp. Il telefono è l'alternativa, con il solo bordo.
-- **Testo fuori dalle foto:** titoli e pulsanti stanno accanto o sotto la foto, mai sopra.
+- **Testo fuori dalle foto:** titoli e pulsanti stanno accanto o sotto la foto, mai sopra. Unica eccezione la card camera, dove la riga e il pulsante stanno sulla foto ma sempre su fondo `surface` pieno.
 - **Foto vere:** solo immagini della villa, senza filtri colorati. Niente foto d'archivio.
 - **Solo fatti confermati:** servizi, orari, prezzi e recensioni si pubblicano solo se forniti dalla struttura.
 - **Due lingue:** ogni testo esiste in italiano e in inglese, compresi `alt`, `aria-label` e messaggi WhatsApp.
@@ -81,7 +81,7 @@ Sulle pareti si usano solo `fg` per i testi e `link` per i collegamenti: `fg-mut
 ## Tipografia
 
 - **Federo:** Solo per i titoli, mai sotto i 24 px.
-- **Titoli in maiuscolo**: Federo (`font-heading`), applicato a `h1`–`h3`. Carattere liberty, vicino alle lettere del logo. Il maiuscolo si ottiene con il CSS (`uppercase`), non nel testo.
+- **Titoli in maiuscolo**: Federo (`font-heading`), applicato a `h1` e `h2`. Gli `h3` sono in Federo senza maiuscolo. Carattere liberty, vicino alle lettere del logo. Il maiuscolo si ottiene con il CSS (`uppercase`), non nel testo.
 - Federo esiste solo in peso 400: niente grassetto sui titoli.
 - **Testo**: Source Sans 3 variabile (`font-sans`), 16px con interlinea 1,5; mai sotto i 13px.
 - **Etichette, pulsanti e titoli dei servizi**: Source Sans 3 in peso 600, senza maiuscolo.
@@ -123,13 +123,13 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 | Pulsante principale | fondo `primary`, testo `on-primary`, peso 600, `min-h-12 px-6`  | hover e premuto: `primary-hover`                                      |
 | Pulsante secondario | bordo 1px `primary`, testo `link`, fondo `surface`              | hover e premuto: fondo `surface-muted`                                |
 | Link nel testo      | `link`, sempre sottolineato                                     | hover: sottolineatura più spessa                                      |
-| Card camera         | fondo `parete`, foto 3:2 in alto, nome, tipologia, una riga     | tutta cliccabile; hover: nome sottolineato; focus: contorno della card |
+| Card camera         | foto; a destra il nome in verticale su fondo `parete`; sulla foto, in basso, la riga e "Scopri di più" | tutta cliccabile; hover: pulsante sottolineato; focus: contorno della card |
 | Selettore lingua    | link "IT" ed "EN", `min-h-11 min-w-11`                          | lingua attiva: peso 600, sottolineata, `aria-current="true"`          |
 | Voce di servizio    | icona Lucide `accent` 28px, titolo in peso 600, testo `fg`      | non interattiva                                                       |
 | Barra contatti      | fissa in basso su telefono, fondo `surface`, bordo `divider`    | vedi [home](pages/home.md) e [camera](pages/camera.md)                 |
 
-Nella card il link è solo il nome della camera, esteso a tutta la superficie: chi usa uno screen reader
-sente "Iris", non l'intero contenuto.
+Nella card il link è solo il pulsante, esteso a tutta la superficie: chi usa uno screen reader
+sente "Scopri di più su Iris", non l'intero contenuto. Il nome della camera nel link non è visibile.
 I comportamenti complessi (per esempio le finestre), se serviranno, vengono da Angular Primitives; l'aspetto da questi token.
 I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 
