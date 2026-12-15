@@ -45,3 +45,6 @@ Thumbs.db
 
 # Generated from resources/ by scripts/optimize-photos.mjs
 /public/photos
+
+# Original AI video with watermarks: public/video/hero.mp4 is made from it (see README)
+/resources/generali/kling_*.mp4
