@@ -13,7 +13,7 @@
         <source>Villa Clori, bed &amp; breakfast nel Salento</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">15</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.description" datatype="html">
@@ -46,11 +46,11 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">171,172</context>
+          <context context-type="linenumber">163,164</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">19</context>
+          <context context-type="linenumber">21</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.ask" datatype="html">
@@ -91,131 +91,145 @@
       <trans-unit id="home.hero.photo" datatype="html">
         <source>La facciata bianca di Villa Clori, con il portico ad archi e il giardino</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">11,12</context>
+          <context context-type="sourcefile">src/app/home/hero-video.ts</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.hero.play" datatype="html">
+        <source>Riproduci il video</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/hero-video.ts</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.hero.pause" datatype="html">
+        <source>Metti in pausa il video</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/hero-video.ts</context>
+          <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.title" datatype="html">
         <source>Il tuo b&amp;b di charme nel cuore del Salento</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">18,20</context>
+          <context context-type="linenumber">10,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.hero.rooms" datatype="html">
         <source>Scopri le camere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">29,33</context>
+          <context context-type="linenumber">21,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.photo" datatype="html">
         <source>Sala bianca con soffitto a volta, tavoli bianchi e pavimento in cotto</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">44,45</context>
+          <context context-type="linenumber">36,37</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.intro" datatype="html">
         <source> Benvenuti a Villa Clori, il tuo b&amp;b di charme situato nel Salento, a Salice Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">49,53</context>
+          <context context-type="linenumber">41,45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.rooms" datatype="html">
         <source> Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">54,59</context>
+          <context context-type="linenumber">46,51</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.breakfast" datatype="html">
         <source> Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio privato e la piscina. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">60,64</context>
+          <context context-type="linenumber">52,56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.salento" datatype="html">
         <source> Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare, arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno! </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">65,69</context>
+          <context context-type="linenumber">57,61</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.rooms.title" datatype="html">
         <source>Le camere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">72,73</context>
+          <context context-type="linenumber">64,65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.comforts.title" datatype="html">
         <source>Comfort</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">77,78</context>
+          <context context-type="linenumber">69,70</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.grove.photo" datatype="html">
         <source>Alberi di agrumi con i tronchi bianchi lungo un vialetto di pietra</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">127,128</context>
+          <context context-type="linenumber">119,120</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.location.title" datatype="html">
         <source>Dove siamo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">142,143</context>
+          <context context-type="linenumber">134,135</context>
         </context-group>
       </trans-unit>
       <trans-unit id="todo.address" datatype="html">
         <source>Da fornire: via, numero civico e indicazioni</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">151,155</context>
+          <context context-type="linenumber">143,147</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.location.map" datatype="html">
         <source>Apri in Google Maps</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">162,167</context>
+          <context context-type="linenumber">154,159</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.text" datatype="html">
         <source> Per disponibilità e prezzi scrivici o chiamaci. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">173,175</context>
+          <context context-type="linenumber">165,167</context>
         </context-group>
       </trans-unit>
       <trans-unit id="todo.number" datatype="html">
         <source>Da fornire: numero</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">182,184</context>
+          <context context-type="linenumber">174,176</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">192,194</context>
+          <context context-type="linenumber">184,186</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.phone" datatype="html">
         <source>Telefono</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">187,188</context>
+          <context context-type="linenumber">179,180</context>
         </context-group>
       </trans-unit>
       <trans-unit id="todo.email" datatype="html">
         <source>Da fornire: indirizzo email</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">202,204</context>
+          <context context-type="linenumber">194,196</context>
         </context-group>
       </trans-unit>
       <trans-unit id="layout.footerNav" datatype="html">
@@ -232,18 +246,25 @@
           <context context-type="linenumber">17,19</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="layout.aiNotice" datatype="html">
+        <source> Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/footer.html</context>
+          <context context-type="linenumber">21,24</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="nav.welcome" datatype="html">
         <source>La villa</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">14</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.rooms" datatype="html">
         <source>Camere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">15</context>
+          <context context-type="linenumber">17</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>
@@ -254,7 +275,7 @@
         <source>Comfort</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">16</context>
+          <context context-type="linenumber">18</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>
@@ -265,14 +286,14 @@
         <source>Agrumeto</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">17</context>
+          <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.location" datatype="html">
         <source>Dove siamo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">18</context>
+          <context context-type="linenumber">20</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>

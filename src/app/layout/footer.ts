@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { CurrentPage } from '../current-page';
 import { SECTIONS } from '../pages';
 import { LanguageSwitch } from './language-switch';
 
@@ -10,6 +11,7 @@ import { LanguageSwitch } from './language-switch';
   templateUrl: './footer.html',
 })
 export class Footer {
+  protected readonly isHome = inject(CurrentPage).isHome;
   protected readonly links = [
     { label: $localize`:@@nav.welcome:La villa`, fragment: SECTIONS.welcome },
     { label: $localize`:@@nav.rooms:Camere`, fragment: SECTIONS.rooms },

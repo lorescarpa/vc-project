@@ -16,5 +16,11 @@
     <p class="text-sm">
       <span class="todo" i18n="@@todo.legal">Da fornire: dati legali, codice CIN, privacy</span>
     </p>
+    @if (isHome()) {
+      <p class="mt-4 max-w-prose text-sm text-fg-muted" i18n="@@layout.aiNotice">
+        Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una
+        foto della villa.
+      </p>
+    }
   </div>
 </footer>

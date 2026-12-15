@@ -231,6 +231,18 @@
         <source>Da fornire: tipologia</source>
         <target>To be provided: room type</target>
       </trans-unit>
+      <trans-unit id="home.hero.play" datatype="html">
+        <source>Riproduci il video</source>
+        <target>Play the video</target>
+      </trans-unit>
+      <trans-unit id="home.hero.pause" datatype="html">
+        <source>Metti in pausa il video</source>
+        <target>Pause the video</target>
+      </trans-unit>
+      <trans-unit id="layout.aiNotice" datatype="html">
+        <source> Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa. </source>
+        <target>The opening video is an animation created with artificial intelligence from a photo of the villa.</target>
+      </trans-unit>
       <trans-unit id="room.back" datatype="html">
         <source>Tutte le camere</source>
         <target>All rooms</target>

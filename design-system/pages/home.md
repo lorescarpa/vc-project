@@ -13,7 +13,7 @@ La prenotazione online non fa parte di questa versione.
 | #   | Sezione    | Ancora (IT / EN)              | Contenuto                                          | Foto                         |
 | --- | ---------- | ----------------------------- | -------------------------------------------------- | ---------------------------- |
 | 1   | Testata    | –                             | logo, menu (da `lg:`), lingua, WhatsApp (da `lg:`) | `Icona.png`                  |
-| 2   | Hero       | –                             | nome, cosa e dove, WhatsApp e telefono             | `front.jpg`                  |
+| 2   | Hero       | –                             | nome, cosa e dove, WhatsApp e telefono             | video, vedi sotto            |
 | 3   | Benvenuti  | `#benvenuti` / `#welcome`     | testo di presentazione                             | `Sala-colazioni3-scaled.jpg` |
 | 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
 | 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
@@ -21,7 +21,7 @@ La prenotazione online non fa parte di questa versione.
 | 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | il giardino                                        | `Agrumeto-scaled.jpg`        |
 | 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, come arrivare, link alla mappa          | –                            |
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
-| 10  | Footer     | –                             | menu, lingua, dati legali e codice CIN             | `Logo-colored.png`           |
+| 10  | Footer     | –                             | menu, lingua, dati legali e CIN, nota sull'IA      | `Logo-colored.png`           |
 
 La sezione Colazione è nascosta per ora, quindi non compare nei menu.
 
@@ -55,6 +55,12 @@ Telefono                      Da lg:
 ```
 
 - WhatsApp deve essere visibile senza scorrere su 375 × 667.
+- Al posto della foto c'è il video della facciata, animato con l'IA: 6 secondi, senza audio, in ciclo.
+  La pagina contiene il suo primo fotogramma (`hero-video.jpg`), che si carica per primo; il video
+  si aggiunge nel browser e copre il fotogramma quando parte.
+- Pulsante Pausa/Riproduci rotondo, 44px, fondo `surface`, in basso a destra sul video.
+- Con `prefers-reduced-motion` o il risparmio dati resta il fotogramma fermo, senza pulsante.
+- In fondo alla home il footer dice che il video è generato con l'IA dalla foto della villa.
 - "Scopri le camere" è un link alla sezione 4.
 
 ## Benvenuti
@@ -158,6 +164,9 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
 | Azione principale  | Scrivici su WhatsApp                                           | Message us on WhatsApp                                         |
 | Azione secondaria  | Chiama                                                         | Call us                                                        |
 | Link alle camere   | Scopri le camere                                               | See the rooms                                                  |
+| Pausa video        | Metti in pausa il video                                        | Pause the video                                                |
+| Riproduci video    | Riproduci il video                                             | Play the video                                                 |
+| Nota sull'IA       | Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa.| The opening video is an animation created with artificial intelligence from a photo of the villa.|
 | Messaggio generico | Buongiorno, vorrei informazioni su un soggiorno a Villa Clori. | Hello, I'd like some information about staying at Villa Clori. |
 | Link alla mappa    | Apri in Google Maps                                            | Open in Google Maps                                            |
 | Salto al contenuto | Vai al contenuto                                               | Skip to content                                                |

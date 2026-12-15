@@ -17,7 +17,7 @@ La villa è bianca di calce; il colore arriva dal logo e dalle camere. Lo sfondo
 - **Pareti solo alle camere:** i colori delle pareti compaiono solo nelle card e nelle pagine delle camere. Tutto il resto ha fondo `canvas`.
 - **Un solo pulsante pieno:** `primary` è riservato a WhatsApp. Il telefono è l'alternativa, con il solo bordo.
 - **Testo fuori dalle foto:** titoli e pulsanti stanno accanto o sotto la foto, mai sopra.
-- **Foto vere:** solo immagini della villa, senza filtri colorati. Niente foto d'archivio.
+- **Foto vere:** solo immagini della villa, senza filtri colorati. Niente foto d'archivio. Unica eccezione il video della hero, animato con l'IA dalla foto della facciata: lo dichiara una nota in fondo alla home.
 - **Solo fatti confermati:** servizi, orari, prezzi e recensioni si pubblicano solo se forniti dalla struttura.
 - **Due lingue:** ogni testo esiste in italiano e in inglese, compresi `alt`, `aria-label` e messaggi WhatsApp.
 
@@ -152,6 +152,7 @@ I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 
 - Il sito è fermo: niente comparse allo scorrimento. Colore e foto bastano.
 - Unico carosello: le camere in home su telefono e tablet, che si muove solo quando lo si scorre.
+- Unico video: la hero della home, senza audio e in ciclo, con il pulsante Pausa (sopra il video, in basso a destra). Con `prefers-reduced-motion` o con il risparmio dati resta il primo fotogramma, fermo.
 - Con `prefers-reduced-motion` i cambi sono immediati.
 
 ## Interazione e accessibilità
