@@ -1,6 +1,5 @@
 import { NgOptimizedImage } from '@angular/common';
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
 import { NgIcon } from '@ng-icons/core';
 import { lucideMapPin } from '@ng-icons/lucide';
 import { COMFORTS } from '../../data/comforts';
@@ -29,7 +28,6 @@ import { RoomCarousel } from '../room/room-carousel';
     NgOptimizedImage,
     PhotoCarousel,
     RoomCarousel,
-    RouterLink,
     WhatsappButton,
   ],
   selector: 'app-home',
