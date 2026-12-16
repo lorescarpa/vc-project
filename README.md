@@ -44,6 +44,18 @@ va in git. Nei template si usa il percorso senza estensione, sempre con `sizes`:
 <img ngSrc="camere/iris/Iris1" width="2560" height="1707" sizes="100vw" alt="…" />
 ```
 
+## Video della hero
+
+`public/video/hero.mp4` è già ottimizzato e va in git: la build non lo rigenera. Si ottiene
+dall'originale di Kling in `resources/generali/` con [ffmpeg](https://ffmpeg.org/), che non fa
+parte del progetto. Il ritaglio toglie le filigrane (in alto a sinistra e in basso a destra) e
+l'audio; l'ultimo comando salva il primo fotogramma, che la pagina mostra prima del video.
+
+```sh
+ffmpeg -i resources/generali/kling_20261216_VIDEO_Hyperreali_1792_0.mp4 -vf crop=864:864:76:0 -an -c:v libx264 -preset veryslow -crf 26 -pix_fmt yuv420p -movflags +faststart public/video/hero.mp4
+ffmpeg -i resources/generali/kling_20261216_VIDEO_Hyperreali_1792_0.mp4 -vf crop=864:864:76:0 -frames:v 1 -q:v 1 resources/generali/hero-video.jpg
+```
+
 ## Documentazione
 
 - [design-system/MASTER.md](design-system/MASTER.md): design system

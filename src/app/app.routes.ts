@@ -12,6 +12,7 @@ export const routes: Routes = [
     path: '',
     pathMatch: 'full',
     component: Home,
+    data: { home: true },
     title: $localize`:@@home.title:Villa Clori, bed & breakfast nel Salento`,
   },
   // One route per room, so all of them are prerendered and unknown names are "not found"

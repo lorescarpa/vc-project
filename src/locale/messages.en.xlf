@@ -231,9 +231,53 @@
         <source>Da fornire: tipologia</source>
         <target>To be provided: room type</target>
       </trans-unit>
-      <trans-unit id="home.roomCard.button" datatype="html">
-        <source>Scopri di più<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;sr-only&quot;&gt;"/> su <x id="INTERPOLATION" equiv-text="{{ room().name }}"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
-        <target>Learn more<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;sr-only&quot;&gt;"/> about <x id="INTERPOLATION" equiv-text="{{ room().name }}"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></target>
+      <trans-unit id="home.hero.play" datatype="html">
+        <source>Riproduci il video</source>
+        <target>Play the video</target>
+      </trans-unit>
+      <trans-unit id="home.hero.pause" datatype="html">
+        <source>Metti in pausa il video</source>
+        <target>Pause the video</target>
+      </trans-unit>
+      <trans-unit id="layout.aiNotice" datatype="html">
+        <source> Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa. </source>
+        <target>The opening video is an animation created with artificial intelligence from a photo of the villa.</target>
+      </trans-unit>
+      <trans-unit id="home.grove.photos" datatype="html">
+        <source>Foto dell’agrumeto e della villa</source>
+        <target>Photos of the citrus grove and the villa</target>
+      </trans-unit>
+      <trans-unit id="photos.counter" datatype="html">
+        <source>Foto <x id="INTERPOLATION" equiv-text="{{ current() }}"/> di <x id="INTERPOLATION_1" equiv-text="{{ photos().length }}"/></source>
+        <target>Photo <x id="INTERPOLATION" equiv-text="{{ current() }}"/> of <x id="INTERPOLATION_1" equiv-text="{{ photos().length }}"/></target>
+      </trans-unit>
+      <trans-unit id="room.photosLabel" datatype="html">
+        <source>Foto di <x id="room" equiv-text="this.room().name"/></source>
+        <target>Photos of <x id="room" equiv-text="this.room().name"/></target>
+      </trans-unit>
+      <trans-unit id="photo.Agrumeto2" datatype="html">
+        <source>Prato all’ombra di un agrume dal tronco imbiancato, con altri alberi sullo sfondo</source>
+        <target>Lawn in the shade of a citrus tree with a whitewashed trunk, more trees behind</target>
+      </trans-unit>
+      <trans-unit id="photo.Agrumeto3" datatype="html">
+        <source>Due tronchi imbiancati a calce in primo piano e il giardino di agrumi dietro</source>
+        <target>Two whitewashed trunks in the foreground and the citrus garden behind</target>
+      </trans-unit>
+      <trans-unit id="photo.SalaColazioni" datatype="html">
+        <source>Sala colazioni con tavoli apparecchiati, camino in mattoni e soffitto a volta</source>
+        <target>Breakfast room with laid tables, a brick fireplace and a vaulted ceiling</target>
+      </trans-unit>
+      <trans-unit id="photo.SalaColazioni2" datatype="html">
+        <source>Tavolo con una zucca davanti al camino e a una porta aperta</source>
+        <target>Table with a pumpkin in front of the fireplace and an open door</target>
+      </trans-unit>
+      <trans-unit id="photos.previous" datatype="html">
+        <source>Foto precedente</source>
+        <target>Previous photo</target>
+      </trans-unit>
+      <trans-unit id="photos.next" datatype="html">
+        <source>Foto successiva</source>
+        <target>Next photo</target>
       </trans-unit>
       <trans-unit id="room.back" datatype="html">
         <source>Tutte le camere</source>

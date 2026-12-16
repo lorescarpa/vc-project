@@ -53,18 +53,11 @@
     >
 
     <h2 class="mt-12 mb-6 lg:mt-16 lg:text-[2rem]" i18n="@@room.photos">Foto</h2>
-    <div class="gap-4 sm:columns-2" [class.sm:columns-3]="threeColumns()">
-      @for (photo of morePhotos(); track photo.src) {
-        <img
-          class="mb-4 h-auto w-full break-inside-avoid rounded-lg bg-surface-muted"
-          sizes="(min-width: 72rem) 34rem, (min-width: 40rem) 50vw, 100vw"
-          [ngSrc]="photo.src"
-          [width]="photo.width"
-          [height]="photo.height"
-          [alt]="photo.alt"
-        />
-      }
-    </div>
+    <app-photo-carousel
+      [photos]="morePhotos()"
+      [columns]="threeColumns() ? 3 : 2"
+      [label]="photosLabel()"
+    />
   </div>
 </div>
 

@@ -13,7 +13,7 @@
         <source>Villa Clori, bed &amp; breakfast nel Salento</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">15</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.description" datatype="html">
@@ -46,11 +46,11 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">178,179</context>
+          <context context-type="linenumber">159,160</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">19</context>
+          <context context-type="linenumber">21</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.ask" datatype="html">
@@ -91,131 +91,153 @@
       <trans-unit id="home.hero.photo" datatype="html">
         <source>La facciata bianca di Villa Clori, con il portico ad archi e il giardino</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">11,12</context>
+          <context context-type="sourcefile">src/app/home/hero-video.ts</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.hero.play" datatype="html">
+        <source>Riproduci il video</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/hero-video.ts</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.hero.pause" datatype="html">
+        <source>Metti in pausa il video</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/hero-video.ts</context>
+          <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.title" datatype="html">
         <source>Il tuo b&amp;b di charme nel cuore del Salento</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">18,20</context>
+          <context context-type="linenumber">10,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.hero.rooms" datatype="html">
         <source>Scopri le camere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">29,33</context>
+          <context context-type="linenumber">21,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.photo" datatype="html">
         <source>Sala bianca con soffitto a volta, tavoli bianchi e pavimento in cotto</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">44,45</context>
+          <context context-type="linenumber">36,37</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.intro" datatype="html">
         <source> Benvenuti a Villa Clori, il tuo b&amp;b di charme situato nel Salento, a Salice Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">49,53</context>
+          <context context-type="linenumber">41,45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.rooms" datatype="html">
         <source> Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">54,59</context>
+          <context context-type="linenumber">46,51</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.breakfast" datatype="html">
         <source> Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio privato e la piscina. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">60,64</context>
+          <context context-type="linenumber">52,56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.salento" datatype="html">
         <source> Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare, arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno! </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">65,69</context>
+          <context context-type="linenumber">57,61</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.rooms.title" datatype="html">
         <source>Le camere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">72,73</context>
+          <context context-type="linenumber">64,65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.comforts.title" datatype="html">
         <source>Comfort</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">84,85</context>
+          <context context-type="linenumber">69,70</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="home.grove.photo" datatype="html">
-        <source>Alberi di agrumi con i tronchi bianchi lungo un vialetto di pietra</source>
+      <trans-unit id="home.grove.photos" datatype="html">
+        <source>Foto dell’agrumeto e della villa</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">134,135</context>
+          <context context-type="linenumber">114,115</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.location.title" datatype="html">
         <source>Dove siamo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">149,150</context>
+          <context context-type="linenumber">130,131</context>
         </context-group>
       </trans-unit>
       <trans-unit id="todo.address" datatype="html">
         <source>Da fornire: via, numero civico e indicazioni</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">158,162</context>
+          <context context-type="linenumber">139,143</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.location.map" datatype="html">
         <source>Apri in Google Maps</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">169,174</context>
+          <context context-type="linenumber">150,155</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.text" datatype="html">
         <source> Per disponibilità e prezzi scrivici o chiamaci. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">180,182</context>
+          <context context-type="linenumber">161,163</context>
         </context-group>
       </trans-unit>
       <trans-unit id="todo.number" datatype="html">
         <source>Da fornire: numero</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">189,191</context>
+          <context context-type="linenumber">170,172</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">199,201</context>
+          <context context-type="linenumber">180,182</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.phone" datatype="html">
         <source>Telefono</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">194,195</context>
+          <context context-type="linenumber">175,176</context>
         </context-group>
       </trans-unit>
       <trans-unit id="todo.email" datatype="html">
         <source>Da fornire: indirizzo email</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">209,211</context>
+          <context context-type="linenumber">190,192</context>
         </context-group>
       </trans-unit>
       <trans-unit id="layout.footerNav" datatype="html">
@@ -232,18 +254,25 @@
           <context context-type="linenumber">17,19</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="layout.aiNotice" datatype="html">
+        <source> Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/footer.html</context>
+          <context context-type="linenumber">21,24</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="nav.welcome" datatype="html">
         <source>La villa</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">14</context>
+          <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.rooms" datatype="html">
         <source>Camere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">15</context>
+          <context context-type="linenumber">17</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>
@@ -254,7 +283,7 @@
         <source>Comfort</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">16</context>
+          <context context-type="linenumber">18</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>
@@ -265,14 +294,14 @@
         <source>Agrumeto</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">17</context>
+          <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.location" datatype="html">
         <source>Dove siamo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">18</context>
+          <context context-type="linenumber">20</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>
@@ -382,11 +411,40 @@
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="home.roomCard.button" datatype="html">
-        <source>Scopri di più<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;sr-only&quot;&gt;"/> su <x id="INTERPOLATION" equiv-text="{{ room().name }}"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+      <trans-unit id="photos.counter" datatype="html">
+        <source>Foto <x id="INTERPOLATION" equiv-text="{{ current() }}"/> di <x id="INTERPOLATION_1" equiv-text="{{ photos().length }}"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/photo-carousel/photo-carousel.ts</context>
+          <context context-type="linenumber">50,51</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/photo-carousel/photo-carousel.ts</context>
+          <context context-type="linenumber">97,98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="photos.previous" datatype="html">
+        <source>Foto precedente</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/photo-carousel/photo-carousel.ts</context>
+          <context context-type="linenumber">79,80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="photos.next" datatype="html">
+        <source>Foto successiva</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/photo-carousel/photo-carousel.ts</context>
+          <context context-type="linenumber">88,89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="todo.roomType" datatype="html">
+        <source>Da fornire: tipologia</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/room/room-card.ts</context>
-          <context context-type="linenumber">42,44</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/room/room-page.html</context>
+          <context context-type="linenumber">24,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.back" datatype="html">
@@ -394,13 +452,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/room/room-page.html</context>
           <context context-type="linenumber">9,12</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="todo.roomType" datatype="html">
-        <source>Da fornire: tipologia</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/room/room-page.html</context>
-          <context context-type="linenumber">24,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.services" datatype="html">
@@ -428,7 +479,14 @@
         <source>Le altre camere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/room/room-page.html</context>
-          <context context-type="linenumber">72,73</context>
+          <context context-type="linenumber">65,66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="room.photosLabel" datatype="html">
+        <source>Foto di <x id="room" equiv-text="this.room().name"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/room/room-page.ts</context>
+          <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="comfort.bed.title" datatype="html">
@@ -575,401 +633,436 @@
         <source>Aria condizionata</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">48</context>
+          <context context-type="linenumber">53</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.furniture" datatype="html">
         <source>Armadio e scrivania</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">50</context>
+          <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.bathroom" datatype="html">
         <source>Bagno con doccia</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">51</context>
+          <context context-type="linenumber">56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.balcony" datatype="html">
         <source>Balcone panoramico</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">52</context>
+          <context context-type="linenumber">57</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.cot" datatype="html">
         <source>Culla (su richiesta)</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">53</context>
+          <context context-type="linenumber">58</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.privateEntrance" datatype="html">
         <source>Ingresso autonomo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">56</context>
+          <context context-type="linenumber">61</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.doubleBed" datatype="html">
         <source>Letto matrimoniale</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">58</context>
+          <context context-type="linenumber">63</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.singleBed" datatype="html">
         <source>Letto singolo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">59</context>
+          <context context-type="linenumber">64</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.twoDoubleBeds" datatype="html">
         <source>2 letti matrimoniali</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">62</context>
+          <context context-type="linenumber">67</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.oneSingleBed" datatype="html">
         <source>1 letto singolo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">66</context>
+          <context context-type="linenumber">71</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.television" datatype="html">
         <source>Televisione</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">68</context>
+          <context context-type="linenumber">73</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.summary.double" datatype="html">
         <source>Camera matrimoniale.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">77</context>
+          <context context-type="linenumber">82</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">166</context>
+          <context context-type="linenumber">171</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">197</context>
+          <context context-type="linenumber">202</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">232</context>
+          <context context-type="linenumber">237</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">268</context>
+          <context context-type="linenumber">273</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.girasole.description" datatype="html">
         <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone di un balcone e della possibilità di inserire una culla.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">78</context>
+          <context context-type="linenumber">83</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Girasole4" datatype="html">
         <source>Letto con testiera verde accanto a una porta finestra</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">92</context>
+          <context context-type="linenumber">97</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Girasole3" datatype="html">
         <source>Cuscini di velluto verde sul letto</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">96</context>
+          <context context-type="linenumber">101</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Girasole6" datatype="html">
         <source>Il letto e i due comodini verdi</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">100</context>
+          <context context-type="linenumber">105</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Girasole7" datatype="html">
         <source>La camera con il soffitto a volta</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">104</context>
+          <context context-type="linenumber">109</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Bagno-Girasole" datatype="html">
         <source>Bagno con piastrelle verdi e bianche</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">108</context>
+          <context context-type="linenumber">113</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.glicine-papavero.summary" datatype="html">
         <source>Due ambienti, per stare insieme con più spazio.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">117</context>
+          <context context-type="linenumber">122</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.glicine-papavero.description" datatype="html">
         <source>La camera dispone di 2 ambienti autonomi con bagno in comune. Il primo ambiente è una camera tripla con 1 letto matrimoniale e un letto singolo. Il secondo ambiente è una camera matrimoniale con 1 letto matrimoniale. La suite dispone di 2 balconi e della possibilità di inserire una culla.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">118</context>
+          <context context-type="linenumber">123</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Glicine3" datatype="html">
         <source>Glicine: letto bianco davanti alla parete blu-grigia</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">133</context>
+          <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Glicine5" datatype="html">
         <source>Glicine: il letto e la porta finestra</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">137</context>
+          <context context-type="linenumber">142</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Glicine6" datatype="html">
         <source>Glicine: il letto e l’armadio a specchio</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">141</context>
+          <context context-type="linenumber">146</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Papavero1" datatype="html">
         <source>Papavero: il letto e la porta finestra</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">145</context>
+          <context context-type="linenumber">150</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Papavero2" datatype="html">
         <source>Papavero: soffitto a volta e pavimento a scacchi</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">149</context>
+          <context context-type="linenumber">154</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Glicine-Papavero2" datatype="html">
         <source>Il corridoio tra i due ambienti</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">153</context>
+          <context context-type="linenumber">158</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Bagno-Glicine-Papavero2" datatype="html">
         <source>Bagno con doccia e piastrelle blu</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">157</context>
+          <context context-type="linenumber">162</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.iris.description" datatype="html">
         <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">167</context>
+          <context context-type="linenumber">172</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Iris1" datatype="html">
         <source>Letto con copriletto a rose davanti alla parete sabbia</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">179</context>
+          <context context-type="linenumber">184</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Iris2" datatype="html">
         <source>Il letto visto di lato, con il televisore</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">183</context>
+          <context context-type="linenumber">188</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Iris3" datatype="html">
         <source>Asciugamani sul copriletto a rose</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">185</context>
+          <context context-type="linenumber">190</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.IrisBagno" datatype="html">
         <source>Bagno con mosaico azzurro e doccia</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">188</context>
+          <context context-type="linenumber">193</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.margherita.description" datatype="html">
         <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone di un balcone.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">198</context>
+          <context context-type="linenumber">203</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Margherita3" datatype="html">
         <source>Letto davanti a una parete arancio, sotto travi bianche</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">211</context>
+          <context context-type="linenumber">216</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Margherita2" datatype="html">
         <source>Lo scrittoio e il letto</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">215</context>
+          <context context-type="linenumber">220</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Margherita1" datatype="html">
         <source>La camera vista dal bagno</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">219</context>
+          <context context-type="linenumber">224</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Bagno-Margherita" datatype="html">
         <source>Bagno con piastrelle gialle e doccia</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">223</context>
+          <context context-type="linenumber">228</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.mimosa.description" datatype="html">
         <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone della possibilità di inserire una culla.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">233</context>
+          <context context-type="linenumber">238</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Mimosa1" datatype="html">
         <source>Letto con testiera intagliata davanti alla parete gialla</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">246</context>
+          <context context-type="linenumber">251</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Mimosa2" datatype="html">
         <source>Il letto, l’armadio e la finestra</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">250</context>
+          <context context-type="linenumber">255</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Mimosa4" datatype="html">
         <source>La camera vista dallo scrittoio</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">254</context>
+          <context context-type="linenumber">259</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Mimosa3" datatype="html">
         <source>Il letto e l’armadio di legno</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">256</context>
+          <context context-type="linenumber">261</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.MimosaBagno" datatype="html">
         <source>Bagno con piastrelle bianche e gialle</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">259</context>
+          <context context-type="linenumber">264</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.peonia.description" datatype="html">
         <source>Camera Matrimoniale con un letto a 2 piazze per 2 persone, bagno con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone della possibilità di inserire una culla.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">269</context>
+          <context context-type="linenumber">274</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Peonia3" datatype="html">
         <source>Letto davanti a una parete blu, sotto travi bianche</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">282</context>
+          <context context-type="linenumber">287</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Peonia5" datatype="html">
         <source>I letti visti dallo scrittoio</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">284</context>
+          <context context-type="linenumber">289</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Peonia2" datatype="html">
         <source>I letti con gli asciugamani piegati</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">287</context>
+          <context context-type="linenumber">292</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Bagno-Peonia" datatype="html">
         <source>Bagno con piastrelle blu e bianche</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">291</context>
+          <context context-type="linenumber">296</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.summary.triple" datatype="html">
         <source>Camera tripla.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">300</context>
+          <context context-type="linenumber">305</context>
         </context-group>
       </trans-unit>
       <trans-unit id="room.zagara.description" datatype="html">
         <source>Camera tripla con un letto matrimoniale a 2 piazze per 2 persone, 1 letto singolo a una piazza per 1 persona, 2 bagni con doccia, armadio, scrivania, aria condizionata e riassetto camera periodico. La camera dispone di affaccio sul giardino e della possibilità di inserire una culla.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">301</context>
+          <context context-type="linenumber">306</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Zagara3" datatype="html">
         <source>Letto con testiera sagomata davanti alla parete albicocca</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">315</context>
+          <context context-type="linenumber">320</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Zagara1" datatype="html">
         <source>La camera con il letto e l’armadio</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">319</context>
+          <context context-type="linenumber">324</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Zagara2" datatype="html">
         <source>La poltrona e l’armadio di legno</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">323</context>
+          <context context-type="linenumber">328</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.Zagara4" datatype="html">
         <source>Il letto visto dal comodino</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">325</context>
+          <context context-type="linenumber">330</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.ZagaraBagno" datatype="html">
         <source>Bagno in pietra con doccia</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/rooms.ts</context>
-          <context context-type="linenumber">328</context>
+          <context context-type="linenumber">333</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.grove.photo" datatype="html">
+        <source>Alberi di agrumi con i tronchi bianchi lungo un vialetto di pietra</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="photo.Agrumeto2" datatype="html">
+        <source>Prato all’ombra di un agrume dal tronco imbiancato, con altri alberi sullo sfondo</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="photo.Agrumeto3" datatype="html">
+        <source>Due tronchi imbiancati a calce in primo piano e il giardino di agrumi dietro</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="photo.SalaColazioni" datatype="html">
+        <source>Sala colazioni con tavoli apparecchiati, camino in mattoni e soffitto a volta</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="photo.SalaColazioni2" datatype="html">
+        <source>Tavolo con una zucca davanti al camino e a una porta aperta</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
     </body>

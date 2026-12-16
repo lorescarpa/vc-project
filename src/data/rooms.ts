@@ -39,7 +39,12 @@ export interface Room {
   photos: Photo[];
 }
 
-const landscape = (src: string, alt: string): Photo => ({ src, alt, width: 2560, height: 1707 });
+export const landscape = (src: string, alt: string): Photo => ({
+  src,
+  alt,
+  width: 2560,
+  height: 1707,
+});
 const portrait = (src: string, alt: string): Photo => ({ src, alt, width: 1440, height: 2160 });
 
 const SERVICES = {

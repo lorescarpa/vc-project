@@ -13,15 +13,15 @@ La prenotazione online non fa parte di questa versione.
 | #   | Sezione    | Ancora (IT / EN)              | Contenuto                                          | Foto                         |
 | --- | ---------- | ----------------------------- | -------------------------------------------------- | ---------------------------- |
 | 1   | Testata    | –                             | logo, menu (da `lg:`), lingua, WhatsApp (da `lg:`) | `Icona.png`                  |
-| 2   | Hero       | –                             | nome, cosa e dove, WhatsApp e telefono             | `front.jpg`                  |
+| 2   | Hero       | –                             | nome, cosa e dove, WhatsApp e telefono             | video, vedi sotto            |
 | 3   | Benvenuti  | `#benvenuti` / `#welcome`     | testo di presentazione                             | `Sala-colazioni3-scaled.jpg` |
 | 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
 | 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
 | 6   | Colazione  | `#colazione` / `#breakfast`   | prodotti locali, in giardino o in sala             | `Sala-colazioni-scaled.jpg`  |
-| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | il giardino                                        | `Agrumeto-scaled.jpg`        |
+| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | foto della villa, vedi sotto                       | sette foto di `generali/`    |
 | 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, come arrivare, link alla mappa          | –                            |
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
-| 10  | Footer     | –                             | menu, lingua, dati legali e codice CIN             | `Logo-colored.png`           |
+| 10  | Footer     | –                             | menu, lingua, dati legali e CIN, nota sull'IA      | `Logo-colored.png`           |
 
 La sezione Colazione è nascosta per ora, quindi non compare nei menu.
 
@@ -55,6 +55,12 @@ Telefono                      Da lg:
 ```
 
 - WhatsApp deve essere visibile senza scorrere su 375 × 667.
+- Al posto della foto c'è il video della facciata, animato con l'IA: 6 secondi, senza audio, in ciclo.
+  La pagina contiene il suo primo fotogramma (`hero-video.jpg`), che si carica per primo; il video
+  si aggiunge nel browser e copre il fotogramma quando parte.
+- Pulsante Pausa/Riproduci rotondo, 44px, fondo `surface`, in basso a destra sul video.
+- Con `prefers-reduced-motion` o il risparmio dati resta il fotogramma fermo, senza pulsante.
+- In fondo alla home il footer dice che il video è generato con l'IA dalla foto della villa.
 - "Scopri le camere" è un link alla sezione 4.
 
 ## Benvenuti
@@ -82,21 +88,25 @@ L'ultima frase tornerà a invitare alla prenotazione quando sarà possibile farl
 ## Camere
 
 ```text
-Telefono                     Da lg:
-+-------------------+---+    +-----------+--+-----------+--+-----------+--+
-| foto              | G |    | foto      |G | foto      |G | foto      |I |
-|                   | I |    | una riga  |I | una riga  |L | una riga  |R |
-| una riga          | R |    | [Scopri…] |R | [Scopri…] |I | [Scopri…] |I |
-| [ Scopri di più ] | … |    +--------+--+--+-----+--+--+--+-----+--+--+--+
-+-------------------+---+    | foto   |M | foto   |M | foto   |P | foto   |Z |
-| (altre sei)           |    +--------+--+--------+--+--------+--+--------+--+
-+-----------------------+
+Telefono e tablet           Da lg:
+                            LE CAMERE
+LE CAMERE                   +-----------+-----------+-----------+
++-----------------+ +--     | foto      | foto      | foto      |
+| foto            | | f     | GIRASOLE →| GLICINE… →| IRIS     →|
+| GIRASOLE      → | | G     +--------+--+-----+-----+--+--------+
+| una riga        | | u     | foto   | foto   | foto   | foto   |
++-----------------+ +--     | MARG… →| MIMOSA→| PEONIA→| ZAGARA→|
+                            +--------+--------+--------+--------+
 ```
 
 - Card camera di MASTER.md: ognuna sul colore della propria parete, tutta cliccabile.
-- Una colonna su telefono; due da `sm:`, con la prima card a tutta larghezza; 3 + 4 da `lg:`.
-- La foto riempie la card, alta almeno 320px, e si ritaglia ai lati. A destra il nome in verticale.
-- "Scopri di più" è il pulsante secondario, largo quanto la foto meno i margini.
+- Fino a `lg:`, carosello M3 "uncontained": card della stessa larghezza in una fila che scorre di
+  lato. Si vede l'inizio della card successiva: l'82% della larghezza su telefono, il 45% da `sm:`.
+  Ogni card si ferma allineata al margine della pagina; la fila arriva fino al bordo del contenitore.
+- Si scorre col dito, senza barra di scorrimento sugli schermi touch. Con Tab si passa da una card
+  all'altra e la fila scorre da sola; con `prefers-reduced-motion` lo scorrimento è immediato.
+- Da `lg:`, griglia con tutte le camere: 3 + 4.
+- La freccia accanto al nome indica che la card si apre; è decorativa.
 - Le foto si caricano quando stanno per entrare nello schermo. Se una non si carica resta il
   riquadro `surface-muted` con il testo alternativo.
 
@@ -127,7 +137,18 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
 
 - Telefono: foto, titolo, testo. Da `lg:` foto e testo affiancati, con la foto a sinistra per
   Benvenuti, a destra per Colazione.
-- Agrumeto: foto a tutta larghezza, testo sotto.
+- Agrumeto: tutte le foto di `resources/generali/` tranne `hero-video.jpg`, nell'ordine
+  agrumeto, sala colazioni, facciata. Fino a `lg:` carosello foto di MASTER.md ("Foto 1 di 7").
+- Da `lg:` galleria: una foto grande in 3:2, larga quanto la pagina ma più stretta sugli schermi
+  bassi, così le miniature restano in vista; le foto di altra forma sono intere su fondo
+  `surface-muted`. Ai lati due pulsanti rotondi da 48px, fondo `surface` ("Foto precedente",
+  "Foto successiva"); dopo l'ultima si torna alla prima. Sotto "Foto 1 di 7" e una fila con le
+  miniature di tutte le foto: quella mostrata è piena con un contorno `primary`, le altre più
+  chiare. Cliccando una miniatura la foto grande cambia; con il focus nella galleria anche le
+  frecce della tastiera la cambiano.
+- Il cambio è una dissolvenza incrociata di 300ms: la nuova foto compare sopra la vecchia, che resta
+  sotto finché la nuova non è caricata. Con `prefers-reduced-motion` il cambio è immediato.
+- Il titolo e il testo per ora sono nascosti.
 
 ## Dove siamo
 
@@ -154,7 +175,9 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
 | Azione principale  | Scrivici su WhatsApp                                           | Message us on WhatsApp                                         |
 | Azione secondaria  | Chiama                                                         | Call us                                                        |
 | Link alle camere   | Scopri le camere                                               | See the rooms                                                  |
-| Pulsante card      | Scopri di più                                                  | Learn more                                                     |
+| Pausa video        | Metti in pausa il video                                        | Pause the video                                                |
+| Riproduci video    | Riproduci il video                                             | Play the video                                                 |
+| Nota sull'IA       | Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa.| The opening video is an animation created with artificial intelligence from a photo of the villa.|
 | Messaggio generico | Buongiorno, vorrei informazioni su un soggiorno a Villa Clori. | Hello, I'd like some information about staying at Villa Clori. |
 | Link alla mappa    | Apri in Google Maps                                            | Open in Google Maps                                            |
 | Salto al contenuto | Vai al contenuto                                               | Skip to content                                                |

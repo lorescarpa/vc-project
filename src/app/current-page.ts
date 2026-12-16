@@ -4,7 +4,7 @@ import { NavigationEnd, Router } from '@angular/router';
 import { filter, map } from 'rxjs';
 import { Room } from '../data/rooms';
 
-/** Tells the parts shared by all pages (header, contact bar) which page is open. */
+/** Tells the parts shared by all pages (header, footer, contact bar) which page is open. */
 @Injectable({ providedIn: 'root' })
 export class CurrentPage {
   private readonly router = inject(Router);
@@ -18,7 +18,20 @@ export class CurrentPage {
     { initialValue: this.findRoom() },
   );
 
+  /** True on the home page. */
+  readonly isHome = toSignal(
+    this.router.events.pipe(
+      filter((event) => event instanceof NavigationEnd),
+      map(() => this.data()['home'] === true),
+    ),
+    { initialValue: this.data()['home'] === true },
+  );
+
   private findRoom(): Room | null {
-    return this.router.routerState.snapshot.root.firstChild?.data['room'] ?? null;
+    return this.data()['room'] ?? null;
+  }
+
+  private data() {
+    return this.router.routerState.snapshot.root.firstChild?.data ?? {};
   }
 }
