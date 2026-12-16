@@ -6,12 +6,14 @@ import { lucideMapPin } from '@ng-icons/lucide';
 import { COMFORTS } from '../../data/comforts';
 import { CONTACTS, MAP_URL } from '../../data/contacts';
 import { ROOMS } from '../../data/rooms';
+import { VILLA_PHOTOS } from '../../data/villa-photos';
 import { Button } from '../button/button';
 import { CallButton } from '../contact/call-button';
 import { ContactBarLimit } from '../contact/contact-bar-limit';
 import { HeroVideo } from './hero-video';
 import { WhatsappButton } from '../contact/whatsapp-button';
 import { SECTIONS } from '../pages';
+import { PhotoCarousel } from '../photo-carousel/photo-carousel';
 import { RoomCarousel } from '../room/room-carousel';
 
 /** See design-system/pages/home.md. */
@@ -23,6 +25,7 @@ import { RoomCarousel } from '../room/room-carousel';
     HeroVideo,
     NgIcon,
     NgOptimizedImage,
+    PhotoCarousel,
     RoomCarousel,
     RouterLink,
     WhatsappButton,
@@ -37,4 +40,5 @@ export class Home {
   protected readonly pin = lucideMapPin;
   protected readonly rooms = ROOMS;
   protected readonly sections = SECTIONS;
+  protected readonly villaPhotos = VILLA_PHOTOS;
 }

@@ -18,7 +18,7 @@ La prenotazione online non fa parte di questa versione.
 | 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
 | 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
 | 6   | Colazione  | `#colazione` / `#breakfast`   | prodotti locali, in giardino o in sala             | `Sala-colazioni-scaled.jpg`  |
-| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | il giardino                                        | `Agrumeto-scaled.jpg`        |
+| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | foto della villa, vedi sotto                       | sette foto di `generali/`    |
 | 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, come arrivare, link alla mappa          | –                            |
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
 | 10  | Footer     | –                             | menu, lingua, dati legali e CIN, nota sull'IA      | `Logo-colored.png`           |
@@ -137,7 +137,18 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
 
 - Telefono: foto, titolo, testo. Da `lg:` foto e testo affiancati, con la foto a sinistra per
   Benvenuti, a destra per Colazione.
-- Agrumeto: foto a tutta larghezza, testo sotto.
+- Agrumeto: tutte le foto di `resources/generali/` tranne `hero-video.jpg`, nell'ordine
+  agrumeto, sala colazioni, facciata. Fino a `lg:` carosello foto di MASTER.md ("Foto 1 di 7").
+- Da `lg:` galleria: una foto grande in 3:2, larga quanto la pagina ma più stretta sugli schermi
+  bassi, così le miniature restano in vista; le foto di altra forma sono intere su fondo
+  `surface-muted`. Ai lati due pulsanti rotondi da 48px, fondo `surface` ("Foto precedente",
+  "Foto successiva"); dopo l'ultima si torna alla prima. Sotto "Foto 1 di 7" e una fila con le
+  miniature di tutte le foto: quella mostrata è piena con un contorno `primary`, le altre più
+  chiare. Cliccando una miniatura la foto grande cambia; con il focus nella galleria anche le
+  frecce della tastiera la cambiano.
+- Il cambio è una dissolvenza incrociata di 300ms: la nuova foto compare sopra la vecchia, che resta
+  sotto finché la nuova non è caricata. Con `prefers-reduced-motion` il cambio è immediato.
+- Il titolo e il testo per ora sono nascosti.
 
 ## Dove siamo
 

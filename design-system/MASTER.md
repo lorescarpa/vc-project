@@ -125,6 +125,7 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 | Link nel testo      | `link`, sempre sottolineato                                     | hover: sottolineatura più spessa                                      |
 | Card camera         | fondo `parete`, foto 3:2 in alto, nome, tipologia, una riga     | tutta cliccabile; hover: nome sottolineato; focus: contorno della card |
 | Carosello camere    | fino a `lg:` card larghe uguali in fila, la successiva si intravede; da `lg:` griglia | scorre col dito o con Tab                                              |
+| Carosello foto      | fino a `lg:` M3 "hero": una foto grande e una striscia della successiva, tutte alte uguali; "Foto 2 di 7" sotto; da `lg:` colonne o galleria con miniature | scorre col dito o con le frecce della tastiera                         |
 | Selettore lingua    | link "IT" ed "EN", `min-h-11 min-w-11`                          | lingua attiva: peso 600, sottolineata, `aria-current="true"`          |
 | Voce di servizio    | icona Lucide `accent` 28px, titolo in peso 600, testo `fg`      | non interattiva                                                       |
 | Barra contatti      | fissa in basso su telefono, fondo `surface`, bordo `divider`    | vedi [home](pages/home.md) e [camera](pages/camera.md)                 |
@@ -151,7 +152,9 @@ I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 | Colori di pulsanti e link       | 150ms  | `ease-out`    |
 
 - Il sito è fermo: niente comparse allo scorrimento. Colore e foto bastano.
-- Unico carosello: le camere in home su telefono e tablet, che si muove solo quando lo si scorre.
+- Caroselli solo su telefono e tablet, e si muovono solo quando li si scorre: le camere in home e
+  le foto (agrumeto in home, galleria delle camere). Da `lg:` diventano griglie; l'agrumeto una
+  galleria con foto grande e miniature, che cambia solo con un clic o con le frecce.
 - Unico video: la hero della home, senza audio e in ciclo, con il pulsante Pausa (sopra il video, in basso a destra). Con `prefers-reduced-motion` o con il risparmio dati resta il primo fotogramma, fermo.
 - Con `prefers-reduced-motion` i cambi sono immediati.
 

@@ -60,9 +60,13 @@ villa. Testi ed elenchi sono in [content.js](../preview/content.js).
 
 ## Foto
 
-- Sono tutte nella pagina, grandi e senza caroselli: una colonna su telefono, due da `sm:`. Se le
-  altre foto sono tre e tutte orizzontali, da `sm:` stanno in tre colonne.
-- Le foto verticali dei bagni restano verticali.
+- Fino a `lg:` stanno nel carosello foto di [MASTER.md](../MASTER.md), tipo M3 "hero": una foto
+  grande e, a destra, una striscia di 3rem della successiva. Le foto sono tutte alte quanto una
+  orizzontale larga quanto la pagina meno la striscia; le verticali sono intere, quindi più strette.
+  Sotto, "Foto 2 di 4" dice dove si è. La lista si chiama "Foto di Iris" per gli screen reader e,
+  finché scorre, si raggiunge con Tab e si sposta con le frecce.
+- Da `lg:` sono tutte visibili: due colonne; tre se le foto sono tre e tutte orizzontali. Le foto
+  verticali dei bagni restano verticali.
 - La prima è in alto con `priority`; le altre si caricano quando stanno per entrare nello schermo.
 
 | Camera             | Prima foto        | Altre foto                                                                                       |

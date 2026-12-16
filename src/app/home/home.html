@@ -86,48 +86,13 @@
   </ul>
 </section>
 
-<!-- <section
-  class="mx-auto grid max-w-6xl gap-6 px-4 py-16 sm:px-6 lg:grid-cols-[5fr_7fr] lg:items-center lg:gap-16 lg:py-24"
-  [id]="sections.breakfast"
->
-  <img
-    class="aspect-3/2 h-auto w-full rounded-lg bg-surface-muted object-cover lg:order-2"
-    ngSrc="generali/Sala-colazioni-scaled"
-    width="2560"
-    height="1707"
-    sizes="(min-width: 72rem) 38rem, (min-width: 64rem) 56vw, 100vw"
-    alt="Sala colazioni con tavoli bianchi, tovaglie gialle e un camino in mattoni"
-    i18n-alt="@@home.breakfast.photo"
+<section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:pb-24" [id]="sections.grove">
+  <app-photo-carousel
+    label="Foto dell’agrumeto e della villa"
+    i18n-label="@@home.grove.photos"
+    desktop="gallery"
+    [photos]="villaPhotos"
   />
-  <div class="max-w-prose space-y-4">
-    <h2 i18n="@@home.breakfast.title">Colazione</h2>
-    <p class="text-lg lg:text-xl" i18n="@@home.breakfast.text">
-      Ricca e a base di prodotti tipici locali, da gustare in giardino o nella sala con il camino. È
-      sempre inclusa.
-    </p>
-    <p><span class="todo" i18n="@@todo.breakfast">Da fornire: orari</span></p>
-  </div>
-</section> -->
-
-<section class="pb-16 lg:pb-24" [id]="sections.grove">
-  <div class="relative aspect-3/2 bg-surface-muted lg:aspect-5/2">
-    <img
-      class="object-cover object-[50%_60%]"
-      ngSrc="generali/Agrumeto-scaled"
-      fill
-      sizes="100vw"
-      alt="Alberi di agrumi con i tronchi bianchi lungo un vialetto di pietra"
-      i18n-alt="@@home.grove.photo"
-    />
-  </div>
-  <!-- <div
-    class="mx-auto mt-6 grid max-w-6xl gap-4 px-4 sm:px-6 lg:mt-10 lg:grid-cols-[5fr_7fr] lg:gap-16"
-  >
-    <h2 i18n="@@home.grove.title">L’agrumeto</h2>
-    <p class="max-w-prose text-lg lg:text-xl" i18n="@@home.grove.text">
-      Alberi di agrumi dal tronco imbiancato a calce, un vialetto di pietra e tanta ombra.
-    </p>
-  </div> -->
 </section>
 
 <section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 lg:pt-24" [id]="sections.location">

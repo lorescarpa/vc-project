@@ -15,6 +15,12 @@ describe('App', () => {
         disconnect() {}
       },
     );
+    vi.stubGlobal(
+      'ResizeObserver',
+      class {
+        observe() {}
+      },
+    );
     vi.stubGlobal('scrollTo', () => {});
     TestBed.configureTestingModule({ providers: appConfig.providers });
   });
@@ -44,7 +50,10 @@ describe('App', () => {
     const iris = ROOMS.find((room) => room.id === 'iris')!;
 
     expect(text(page, 'h1')).toBe('Iris');
-    expect(page.querySelectorAll('app-room-page li').length).toBe(iris.services.length);
+    const services =
+      page.querySelectorAll('app-room-page li').length -
+      page.querySelectorAll('app-photo-carousel li').length;
+    expect(services).toBe(iris.services.length);
     expect(page.querySelectorAll('app-room-page > div img').length).toBe(iris.photos.length);
     expect(page.querySelectorAll('app-room-mini-card').length).toBe(ROOMS.length - 1);
     expect(text(page, 'main app-whatsapp-button')).toContain('Chiedi di Iris');
