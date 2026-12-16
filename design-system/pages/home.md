@@ -13,7 +13,7 @@ La prenotazione online non fa parte di questa versione.
 | #   | Sezione    | Ancora (IT / EN)              | Contenuto                                          | Foto                         |
 | --- | ---------- | ----------------------------- | -------------------------------------------------- | ---------------------------- |
 | 1   | Testata    | –                             | logo, menu (da `lg:`), lingua, WhatsApp (da `lg:`) | `Icona.png`                  |
-| 2   | Hero       | –                             | nome, cosa e dove, WhatsApp e telefono             | video, vedi sotto            |
+| 2   | Hero       | –                             | nome, sottotitolo, tre parole animate              | video, vedi sotto            |
 | 3   | Benvenuti  | `#benvenuti` / `#welcome`     | testo di presentazione                             | `Sala-colazioni3-scaled.jpg` |
 | 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
 | 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
@@ -40,28 +40,32 @@ Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nell
 ```text
 Telefono                      Da lg:
 +----------------------+      +------------------+------------------+
-| Icona VILLA CLORI  IT EN    | VILLA CLORI      |                  |
-+----------------------+      | Bed & breakfast  |                  |
-| facciata, a tutta    |      | a Salice…        |   facciata 1:1   |
-| larghezza, 4:3       |      |                  |   fino al bordo  |
-+----------------------+      | [WhatsApp] [Tel] |   destro         |
-| VILLA CLORI          |      | Scopri le camere |                  |
-| Bed & breakfast      |      +------------------+------------------+
-| a Salice Salentino…  |
-| [ WhatsApp         ] |
-| [ Chiama           ] |
-| Scopri le camere     |
+| Icona VILLA CLORI  IT EN    |                  |                  |
++----------------------+      | VILLA CLORI      |   facciata 1:1   |
+| facciata, a tutta    |      | Il tuo b&b di    |   fino al bordo  |
+| larghezza, 4:3       |      | charme…          |   destro         |
++----------------------+      | COMFORT          |                  |
+|     VILLA CLORI      |      |                  |                  |
+| Il tuo b&b di charme |      +------------------+------------------+
+| nel cuore del Salento|
+|       COMFORT        |
 +----------------------+
 ```
 
-- WhatsApp deve essere visibile senza scorrere su 375 × 667.
+- Testo centrato: "Villa Clori", il sottotitolo "Il tuo b&b di charme nel cuore del Salento" e le
+  parole animate. La hero non ha pulsanti: su telefono e tablet WhatsApp e Chiama sono nella barra
+  contatti, da `lg:` WhatsApp è nella testata.
+- Sotto il titolo, "Competenza", "Comfort" e "Ospitalità" (in inglese "Expertise", "Comfort",
+  "Hospitality") si alternano con l'aspetto di un `h2`, centrate. Non sono titoli: gli screen reader
+  leggono una volta "Competenza, comfort e ospitalità". Si muovono solo con il video e si fermano
+  con il suo pulsante, che si chiama "Metti in pausa video e animazioni".
+- La barra contatti compare quando si scorre oltre il titolo "Villa Clori".
 - Al posto della foto c'è il video della facciata, animato con l'IA: 6 secondi, senza audio, in ciclo.
   La pagina contiene il suo primo fotogramma (`hero-video.jpg`), che si carica per primo; il video
   si aggiunge nel browser e copre il fotogramma quando parte.
 - Pulsante Pausa/Riproduci rotondo, 44px, fondo `surface`, in basso a destra sul video.
 - Con `prefers-reduced-motion` o il risparmio dati resta il fotogramma fermo, senza pulsante.
 - In fondo alla home il footer dice che il video è generato con l'IA dalla foto della villa.
-- "Scopri le camere" è un link alla sezione 4.
 
 ## Benvenuti
 

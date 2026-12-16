@@ -40,26 +40,29 @@ Il contrasto è misurato su `canvas`, salvo dove indicato.
 
 | Token           | Valore    | Uso                                            | Contrasto           |
 | --------------- | --------- | ---------------------------------------------- | ------------------- |
-| `canvas`        | `#FFFFFF` | sfondo della pagina                            | –                   |
-| `surface`       | `#FFFFFF` | pulsante secondario, barra contatti            | –                   |
+| `canvas`        | `#F2E8EA` | sfondo della pagina                            | –                   |
+| `surface`       | `#F2E8EA` | pulsante secondario, barra contatti            | –                   |
 | `surface-muted` | `#FBF6EC` | hover, riquadri interni, attesa delle foto     | –                   |
-| `fg`            | `#2E2A25` | testo principale                               | 14,3:1              |
-| `fg-muted`      | `#655C50` | testo secondario, didascalie                   | 6,6:1               |
-| `primary`       | `#8F5600` | azione principale                              | 6,0:1               |
-| `primary-hover` | `#744500` | hover dell'azione principale                   | 8,1:1               |
-| `on-primary`    | `#FFFFFF` | testo su `primary`                             | 6,0:1 (`primary`)   |
-| `link`          | `#744500` | link nel testo, anche sulle pareti             | 8,1:1               |
-| `accent`        | `#3F666E` | icone dei servizi, dettagli informativi        | 6,3:1               |
-| `ornament`      | `#C0A048` | fregi decorativi, mai testo o comandi          | 2,5:1               |
-| `danger`        | `#A3261F` | testi e bordi di errore                        | 7,4:1               |
-| `success`       | `#2F6B3C` | conferme                                       | 6,4:1               |
-| `warning`       | `#8A4A00` | avvisi                                         | 6,9:1               |
-| `info`          | `#2F5F8A` | informazioni                                   | 6,7:1               |
-| `ring`          | `#8F5600` | contorno del focus                             | 6,0:1               |
-| `input-border`  | `#8C7F6D` | bordo dei campi (non testo, min. 3:1)          | 3,9:1               |
-| `divider`       | `#E6DCCB` | divisori decorativi                            | 1,4:1               |
+| `fg`            | `#2E2A25` | testo principale                               | 11,9:1              |
+| `fg-muted`      | `#655C50` | testo secondario, didascalie                   | 5,5:1               |
+| `primary`       | `#8F5600` | azione principale                              | 5,0:1               |
+| `primary-hover` | `#744500` | hover dell'azione principale                   | 6,7:1               |
+| `on-primary`    | `#F2E8EA` | testo su `primary`                             | 5,0:1 (`primary`)   |
+| `link`          | `#744500` | link nel testo, anche sulle pareti             | 6,7:1               |
+| `accent`        | `#3F666E` | icone dei servizi, dettagli informativi        | 5,2:1               |
+| `ornament`      | `#C0A048` | fregi decorativi, mai testo o comandi          | 2,1:1               |
+| `danger`        | `#A3261F` | testi e bordi di errore                        | 6,1:1               |
+| `success`       | `#2F6B3C` | conferme                                       | 5,3:1               |
+| `warning`       | `#8A4A00` | avvisi                                         | 5,7:1               |
+| `info`          | `#2F5F8A` | informazioni                                   | 5,6:1               |
+| `ring`          | `#8F5600` | contorno del focus                             | 5,0:1               |
+| `input-border`  | `#8C7F6D` | bordo dei campi (non testo, min. 3:1)          | 3,3:1               |
+| `divider`       | `#E6DCCB` | divisori decorativi                            | 1,1:1               |
 
 L'ocra (`primary`) e il blu (`accent`) sono quelli del logo, scuriti per renderli leggibili. `ornament` è l'oro del logo.
+
+Il fondo della pagina e delle superfici è un rosa cipria chiaro, `#F2E8EA`. `surface-muted` è più chiaro del
+fondo: nell'hover i pulsanti secondari si schiariscono invece di scurirsi.
 
 I badge pastello usano il testo del colore di stato su un fondo dello stesso colore al 14%.
 
@@ -156,6 +159,7 @@ I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
   le foto (agrumeto in home, galleria delle camere). Da `lg:` diventano griglie; l'agrumeto una
   galleria con foto grande e miniature, che cambia solo con un clic o con le frecce.
 - Unico video: la hero della home, senza audio e in ciclo, con il pulsante Pausa (sopra il video, in basso a destra). Con `prefers-reduced-motion` o con il risparmio dati resta il primo fotogramma, fermo.
+- Nella hero tre parole si alternano in ciclo (2,5s ciascuna; entrano dal basso ed escono in alto con una dissolvenza). Si muovono solo insieme al video: lo stesso pulsante Pausa ferma entrambi, e quando il video resta fermo resta anche la prima parola.
 - Con `prefers-reduced-motion` i cambi sono immediati.
 
 ## Interazione e accessibilità

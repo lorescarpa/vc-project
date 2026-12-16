@@ -6,14 +6,14 @@
 @theme {
   /* Disable Tailwind's default palette: components can only use these colours */
   --color-*: initial;
-  --color-canvas: #ffffff;
-  --color-surface: #ffffff;
+  --color-canvas: #f2e8ea;
+  --color-surface: #f2e8ea;
   --color-surface-muted: #fbf6ec;
   --color-fg: #2e2a25;
   --color-fg-muted: #655c50;
   --color-primary: #8f5600;
   --color-primary-hover: #744500;
-  --color-on-primary: #ffffff;
+  --color-on-primary: #f2e8ea;
   --color-link: #744500;
   --color-accent: #3f666e;
   --color-ornament: #c0a048;

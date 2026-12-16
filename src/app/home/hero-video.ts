@@ -1,10 +1,20 @@
 import { NgOptimizedImage } from '@angular/common';
-import { Component, ElementRef, afterNextRender, effect, signal, viewChild } from '@angular/core';
+import {
+  Component,
+  ElementRef,
+  afterNextRender,
+  effect,
+  inject,
+  signal,
+  viewChild,
+} from '@angular/core';
 import { NgIcon } from '@ng-icons/core';
 import { lucidePause, lucidePlay } from '@ng-icons/lucide';
+import { HeroMotion } from './hero-motion';
 
 /**
- * Hero of the home: the AI animation of the façade, muted and looping, over its first frame. The
+ * Hero of the home: the AI animation of the façade, muted and looping, over its first frame. Its
+ * pause button also stops the rotating words (see HeroMotion). The
  * frame is the only content in the prerendered page; the video is added in the browser, unless
  * the visitor asks for reduced motion or for saving data. Fills a `relative` parent.
  */
@@ -47,12 +57,13 @@ import { lucidePause, lucidePlay } from '@ng-icons/lucide';
 })
 export class HeroVideo {
   protected readonly moving = signal(false);
-  protected readonly started = signal(false);
-  protected readonly paused = signal(true);
+  private readonly motion = inject(HeroMotion);
+  protected readonly started = this.motion.started;
+  protected readonly paused = this.motion.paused;
   protected readonly playIcon = lucidePlay;
   protected readonly pauseIcon = lucidePause;
-  protected readonly playLabel = $localize`:@@home.hero.play:Riproduci il video`;
-  protected readonly pauseLabel = $localize`:@@home.hero.pause:Metti in pausa il video`;
+  protected readonly playLabel = $localize`:@@home.hero.play:Riproduci video e animazioni`;
+  protected readonly pauseLabel = $localize`:@@home.hero.pause:Metti in pausa video e animazioni`;
   private readonly video = viewChild<ElementRef<HTMLVideoElement>>('video');
 
   constructor() {

@@ -11,6 +11,7 @@ import { Button } from '../button/button';
 import { CallButton } from '../contact/call-button';
 import { ContactBarLimit } from '../contact/contact-bar-limit';
 import { HeroVideo } from './hero-video';
+import { HeroWords } from './hero-words';
 import { WhatsappButton } from '../contact/whatsapp-button';
 import { SECTIONS } from '../pages';
 import { PhotoCarousel } from '../photo-carousel/photo-carousel';
@@ -23,6 +24,7 @@ import { RoomCarousel } from '../room/room-carousel';
     CallButton,
     ContactBarLimit,
     HeroVideo,
+    HeroWords,
     NgIcon,
     NgOptimizedImage,
     PhotoCarousel,

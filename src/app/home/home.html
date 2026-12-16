@@ -5,21 +5,10 @@
     <app-hero-video />
   </div>
   <!-- From lg the text starts where the centred 72rem container does -->
-  <div class="px-4 pt-6 sm:px-6 lg:py-8 lg:pr-8 lg:pl-[max(1.5rem,calc(100%-34.5rem))]">
-    <h1>Villa Clori</h1>
+  <div class="flex flex-col px-4 pt-6 sm:px-6 lg:py-8 text-center gap-3">
+    <h1 appContactBarLimit="start">Villa Clori</h1>
     <h3 i18n="@@home.welcome.title">Il tuo b&b di charme nel cuore del Salento</h3>
-
-    <div class="mt-5 grid gap-3 sm:flex sm:flex-wrap" appContactBarLimit="start">
-      <app-whatsapp-button />
-      <app-call-button />
-    </div>
-    <a
-      class="inline-link mt-3 inline-flex min-h-11 items-center"
-      routerLink="/"
-      [fragment]="sections.rooms"
-      i18n="@@home.hero.rooms"
-      >Scopri le camere</a
-    >
+    <app-hero-words />
   </div>
 </section>
 

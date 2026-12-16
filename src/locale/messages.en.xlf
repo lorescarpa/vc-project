@@ -231,14 +231,6 @@
         <source>Da fornire: tipologia</source>
         <target>To be provided: room type</target>
       </trans-unit>
-      <trans-unit id="home.hero.play" datatype="html">
-        <source>Riproduci il video</source>
-        <target>Play the video</target>
-      </trans-unit>
-      <trans-unit id="home.hero.pause" datatype="html">
-        <source>Metti in pausa il video</source>
-        <target>Pause the video</target>
-      </trans-unit>
       <trans-unit id="layout.aiNotice" datatype="html">
         <source> Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa. </source>
         <target>The opening video is an animation created with artificial intelligence from a photo of the villa.</target>
@@ -278,6 +270,30 @@
       <trans-unit id="photos.next" datatype="html">
         <source>Foto successiva</source>
         <target>Next photo</target>
+      </trans-unit>
+      <trans-unit id="home.hero.words" datatype="html">
+        <source>Competenza, comfort e ospitalità</source>
+        <target>Expertise, comfort and hospitality</target>
+      </trans-unit>
+      <trans-unit id="home.hero.word1" datatype="html">
+        <source>Competenza</source>
+        <target>Expertise</target>
+      </trans-unit>
+      <trans-unit id="home.hero.word2" datatype="html">
+        <source>Comfort</source>
+        <target>Comfort</target>
+      </trans-unit>
+      <trans-unit id="home.hero.word3" datatype="html">
+        <source>Ospitalità</source>
+        <target>Hospitality</target>
+      </trans-unit>
+      <trans-unit id="home.hero.play" datatype="html">
+        <source>Riproduci video e animazioni</source>
+        <target>Play video and animations</target>
+      </trans-unit>
+      <trans-unit id="home.hero.pause" datatype="html">
+        <source>Metti in pausa video e animazioni</source>
+        <target>Pause video and animations</target>
       </trans-unit>
       <trans-unit id="room.back" datatype="html">
         <source>Tutte le camere</source>
