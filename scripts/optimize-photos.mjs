@@ -17,7 +17,10 @@ const modified = (file) =>
     () => 0,
   );
 
-const files = (await readdir(source, { recursive: true })).filter((file) => /\.jpe?g$/i.test(file));
+// originali/ folders keep the untouched photos, for instance before the logo was cropped out
+const files = (await readdir(source, { recursive: true })).filter(
+  (file) => /\.jpe?g$/i.test(file) && !/(^|[\\/])originali[\\/]/.test(file),
+);
 let written = 0;
 
 for (const file of files) {

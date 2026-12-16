@@ -1,26 +1,57 @@
-<footer class="mx-auto grid max-w-6xl gap-6 px-4 sm:px-6 lg:grid-cols-[auto_1fr_auto] lg:gap-16">
-  <img src="logo/logo.png" width="116" height="125" alt="B&B Villa Clori" />
-  <nav
-    class="grid grid-cols-2 gap-x-4 lg:grid-cols-[repeat(2,auto)] lg:content-start lg:justify-start lg:gap-x-12"
-    aria-label="Sezioni, a fondo pagina"
-    i18n-aria-label="@@layout.footerNav"
+<footer class="bg-fg">
+  <div
+    class="bg-fg text-canvas mx-auto grid max-w-6xl gap-6 py-10 px-4 sm:px-6 lg:grid-cols-[auto_1fr_auto] lg:gap-16"
   >
-    @for (link of links; track link.fragment) {
-      <a class="inline-link flex min-h-11 items-center" routerLink="/" [fragment]="link.fragment">{{
-        link.label
+    <img src="logo/logo-w.png" width="116" height="125" alt="B&B Villa Clori" />
+    <nav
+      class="grid grid-cols-2 gap-x-4 lg:grid-cols-[repeat(2,auto)] lg:content-start lg:justify-start lg:gap-x-12"
+      aria-label="Sezioni, a fondo pagina"
+      i18n-aria-label="@@layout.footerNav"
+    >
+      @for (link of links; track link.fragment) {
+        <a
+          class="inline-link flex min-h-11 items-center text-canvas"
+          routerLink="/"
+          [fragment]="link.fragment"
+          >{{ link.label }}</a
+        >
+      }
+      <a class="inline-link flex min-h-11 items-center text-canvas" [routerLink]="infoRoute">{{
+        infoLabel
       }}</a>
-    }
-  </nav>
-  <div>
-    <app-language-switch class="mb-2 -ml-3" />
-    <p class="text-sm">
-      <span class="todo" i18n="@@todo.legal">Da fornire: dati legali, codice CIN, privacy</span>
-    </p>
-    @if (isHome()) {
-      <p class="mt-4 max-w-prose text-sm text-fg-muted" i18n="@@layout.aiNotice">
-        Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una
-        foto della villa.
+    </nav>
+    <div>
+      <app-language-switch class="mb-2 -ml-3" />
+      <div class="mb-2 -ml-3 flex gap-1">
+        @for (social of socials; track social.name) {
+          <a
+            class="grid size-11 place-items-center"
+            target="_blank"
+            rel="noopener noreferrer"
+            [href]="social.url"
+            [attr.aria-label]="social.name"
+          >
+            <ng-icon size="1.5rem" aria-hidden="true" [svg]="social.icon" />
+          </a>
+        }
+      </div>
+      <p class="text-sm">CIN {{ cin }}</p>
+      <p class="mt-1 text-sm">
+        <a
+          class="inline-link inline-flex min-h-11 items-center text-canvas"
+          [routerLink]="privacyRoute"
+          >Privacy</a
+        >
       </p>
-    }
+      <p class="text-sm">
+        <span class="todo" i18n="@@todo.legal">Da fornire: dati legali</span>
+      </p>
+      @if (isHome()) {
+        <p class="mt-4 max-w-prose text-sm text-canvas" i18n="@@layout.aiNotice">
+          Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da
+          una foto della villa.
+        </p>
+      }
+    </div>
   </div>
 </footer>

@@ -70,6 +70,16 @@ Ogni voce riporta stato, scelta e motivo. Una decisione superata non si cancella
 - **Scelta:** tutte le pagine sono prerenderizzate in fase di build. Non c'è un server applicativo.
 - **Motivo:** il sito non ha dati che cambiano (decisione 001). Si rivedrà con il gestionale.
 
+## 011 – Una pagina Informazioni separata dalla home
+
+- **Stato:** accettata, 2026-12-16
+- **Scelta:** i dettagli pratici (arrivo e partenza, servizi, piscina, animali, pagamenti, dintorni,
+  ristoranti, come arrivare) stanno in una pagina propria, `/informazioni` e `/en/info`. La home ne
+  mostra solo un riassunto nella sezione Da sapere e i tre punti della zona in Dove siamo, con un
+  link alla pagina.
+- **Motivo:** la home resta breve e sul telefono si arriva presto ai contatti; chi ha già deciso
+  trova tutto in un indirizzo che si può condividere.
+
 ## Decisioni aperte
 
 - **Dominio e hosting.** Servono per gli indirizzi assoluti richiesti dai motori di ricerca

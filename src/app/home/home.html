@@ -5,21 +5,10 @@
     <app-hero-video />
   </div>
   <!-- From lg the text starts where the centred 72rem container does -->
-  <div class="px-4 pt-6 sm:px-6 lg:py-8 lg:pr-8 lg:pl-[max(1.5rem,calc(100%-34.5rem))]">
-    <h1>Villa Clori</h1>
+  <div class="flex flex-col px-4 pt-6 sm:px-6 lg:py-8 text-center gap-3">
+    <h1 appContactBarLimit="start">Villa Clori</h1>
     <h3 i18n="@@home.welcome.title">Il tuo b&b di charme nel cuore del Salento</h3>
-
-    <div class="mt-5 grid gap-3 sm:flex sm:flex-wrap" appContactBarLimit="start">
-      <app-whatsapp-button />
-      <app-call-button />
-    </div>
-    <a
-      class="inline-link mt-3 inline-flex min-h-11 items-center"
-      routerLink="/"
-      [fragment]="sections.rooms"
-      i18n="@@home.hero.rooms"
-      >Scopri le camere</a
-    >
+    <app-hero-words />
   </div>
 </section>
 
@@ -88,11 +77,27 @@
 
 <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:pb-24" [id]="sections.grove">
   <app-photo-carousel
-    label="Foto dell’agrumeto e della villa"
+    label="Foto della villa"
     i18n-label="@@home.grove.photos"
     desktop="gallery"
     [photos]="villaPhotos"
   />
+</section>
+
+<section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24" [id]="sections.facts">
+  <h2 class="mb-6" i18n="@@home.facts.title">Da sapere</h2>
+  <dl class="grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-5">
+    @for (fact of facts; track fact.label) {
+      <div class="border-t border-divider pt-3">
+        <dt class="font-semibold">{{ fact.label }}</dt>
+        <dd class="mt-1">{{ fact.value }}</dd>
+      </div>
+    }
+  </dl>
+  <a class="inline-link mt-6 inline-flex min-h-11 items-center gap-2" [routerLink]="infoRoute">
+    <span i18n="@@home.facts.more">Tutte le informazioni</span>
+    <ng-icon size="1.25em" aria-hidden="true" [svg]="arrow" />
+  </a>
 </section>
 
 <section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 lg:pt-24" [id]="sections.location">
@@ -101,13 +106,8 @@
     @if (contacts.street) {
       {{ contacts.street }}<br />
     }
-    Salice Salentino (Lecce)
+    {{ town }}
   </address>
-  @if (!contacts.street) {
-    <p class="mt-2">
-      <span class="todo" i18n="@@todo.address">Da fornire: via, numero civico e indicazioni</span>
-    </p>
-  }
   <a
     appButton
     class="mt-6 w-full sm:w-auto"
@@ -118,6 +118,18 @@
     [href]="mapUrl"
     >Apri in Google Maps</a
   >
+  <div class="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-12">
+    @for (highlight of highlights; track highlight.label) {
+      <div>
+        <h3>{{ highlight.label }}</h3>
+        <p class="mt-2">{{ highlight.value }}</p>
+      </div>
+    }
+  </div>
+  <a class="inline-link mt-6 inline-flex min-h-11 items-center gap-2" [routerLink]="infoRoute">
+    <span i18n="@@home.location.more">Dintorni, ristoranti e come arrivare</span>
+    <ng-icon size="1.25em" aria-hidden="true" [svg]="arrow" />
+  </a>
 </section>
 
 <section
@@ -134,7 +146,9 @@
       <dt class="font-semibold">WhatsApp</dt>
       <dd class="mt-1">
         @if (contacts.whatsapp) {
-          +{{ contacts.whatsapp }}
+          <a class="inline-link" target="_blank" rel="noopener noreferrer" [href]="whatsappUrl">{{
+            contacts.phone
+          }}</a>
         } @else {
           <span class="todo" i18n="@@todo.number">Da fornire: numero</span>
         }
@@ -144,7 +158,9 @@
       <dt class="font-semibold" i18n="@@contact.phone">Telefono</dt>
       <dd class="mt-1">
         @if (contacts.phone) {
-          {{ contacts.phone }}
+          <a class="inline-link" [href]="'tel:' + contacts.phone.replaceAll(' ', '')">{{
+            contacts.phone
+          }}</a>
         } @else {
           <span class="todo" i18n="@@todo.number">Da fornire: numero</span>
         }
