@@ -59,8 +59,8 @@
         <target>White room with a vaulted ceiling, white tables and a terracotta floor</target>
       </trans-unit>
       <trans-unit id="home.welcome.title" datatype="html">
-        <source>Villa Clori, il tuo b&amp;b di charme nel cuore del Salento</source>
-        <target>Villa Clori, your charming B&amp;B in the heart of Salento</target>
+        <source>Il tuo b&amp;b di charme nel cuore del Salento</source>
+        <target>Your charming B&amp;B in the heart of Salento</target>
       </trans-unit>
       <trans-unit id="home.welcome.intro" datatype="html">
         <source> Benvenuti a Villa Clori, il tuo b&amp;b di charme situato nel Salento, a Salice Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente. </source>
@@ -147,8 +147,8 @@
         <target>Sections, page footer</target>
       </trans-unit>
       <trans-unit id="todo.legal" datatype="html">
-        <source>Da fornire: dati legali, codice CIN, privacy</source>
-        <target>To be provided: company details, CIN code, privacy</target>
+        <source>Da fornire: dati legali e privacy</source>
+        <target>To be provided: company details and privacy</target>
       </trans-unit>
       <trans-unit id="nav.welcome" datatype="html">
         <source>La villa</source>
@@ -236,8 +236,8 @@
         <target>The opening video is an animation created with artificial intelligence from a photo of the villa.</target>
       </trans-unit>
       <trans-unit id="home.grove.photos" datatype="html">
-        <source>Foto dell’agrumeto e della villa</source>
-        <target>Photos of the citrus grove and the villa</target>
+        <source>Foto della villa</source>
+        <target>Photos of the villa</target>
       </trans-unit>
       <trans-unit id="photos.counter" datatype="html">
         <source>Foto <x id="INTERPOLATION" equiv-text="{{ current() }}"/> di <x id="INTERPOLATION_1" equiv-text="{{ photos().length }}"/></source>
@@ -360,24 +360,24 @@
         <target>Pet friendly</target>
       </trans-unit>
       <trans-unit id="comfort.pet.text" datatype="html">
-        <source>Nella nostra struttura gli animali domestici sono i benvenuti.</source>
-        <target>Pets are welcome at the villa.</target>
+        <source>Cani e gatti sono i benvenuti, senza costi aggiuntivi.</source>
+        <target>Dogs and cats are welcome, at no extra cost.</target>
       </trans-unit>
       <trans-unit id="comfort.coffee.title" datatype="html">
         <source>Colazione</source>
         <target>Breakfast</target>
       </trans-unit>
       <trans-unit id="comfort.coffee.text" datatype="html">
-        <source>La colazione è sempre inclusa.</source>
-        <target>Breakfast is always included.</target>
+        <source>Colazione a buffet inclusa, tutti i giorni dalle 8:30 alle 10:00.</source>
+        <target>Buffet breakfast included, every day from 8:30 to 10:00 am.</target>
       </trans-unit>
       <trans-unit id="comfort.pool.title" datatype="html">
         <source>Piscina</source>
         <target>Swimming pool</target>
       </trans-unit>
       <trans-unit id="comfort.pool.text" datatype="html">
-        <source>Piscina comune riservata ai nostri ospiti.</source>
-        <target>Shared pool, for our guests only.</target>
+        <source>Piscina all’aperto con vasca per bambini, lettini e ombrelloni, aperta da maggio a ottobre.</source>
+        <target>Outdoor pool with a children’s pool, sun loungers and umbrellas, open from May to October.</target>
       </trans-unit>
       <trans-unit id="comfort.garden.title" datatype="html">
         <source>Giardino</source>
@@ -392,8 +392,8 @@
         <target>Parking</target>
       </trans-unit>
       <trans-unit id="comfort.parking.text" datatype="html">
-        <source>Parcheggio privato a disposizione degli ospiti.</source>
-        <target>Private car park for guests.</target>
+        <source>Parcheggio gratuito all’aperto, dentro la proprietà.</source>
+        <target>Free outdoor parking on the property.</target>
       </trans-unit>
       <trans-unit id="service.airConditioning" datatype="html">
         <source>Aria condizionata</source>
@@ -614,6 +614,310 @@
       <trans-unit id="photo.ZagaraBagno" datatype="html">
         <source>Bagno in pietra con doccia</source>
         <target>Stone bathroom with a shower</target>
+      </trans-unit>
+      <trans-unit id="info.browserTitle" datatype="html">
+        <source>Informazioni, Villa Clori</source>
+        <target>Information, Villa Clori</target>
+      </trans-unit>
+      <trans-unit id="info.description" datatype="html">
+        <source>Orari di arrivo e partenza, colazione, piscina, animali, parcheggio e cosa c’è intorno a Villa Clori, a Salice Salentino.</source>
+        <target>Check-in and check-out times, breakfast, pool, pets, parking and what is around Villa Clori, in Salice Salentino.</target>
+      </trans-unit>
+      <trans-unit id="home.facts.title" datatype="html">
+        <source>Da sapere</source>
+        <target>Good to know</target>
+      </trans-unit>
+      <trans-unit id="home.facts.more" datatype="html">
+        <source>Tutte le informazioni</source>
+        <target>All the information</target>
+      </trans-unit>
+      <trans-unit id="home.location.more" datatype="html">
+        <source>Dintorni, ristoranti e come arrivare</source>
+        <target>Nearby places, restaurants and getting here</target>
+      </trans-unit>
+      <trans-unit id="info.title" datatype="html">
+        <source> Informazioni </source>
+        <target>Information</target>
+      </trans-unit>
+      <trans-unit id="info.intro" datatype="html">
+        <source> Quello che serve sapere prima di arrivare. Per tutto il resto scrivici o chiamaci. </source>
+        <target>What you need to know before you arrive. For anything else, message or call us.</target>
+      </trans-unit>
+      <trans-unit id="info.stay.title" datatype="html">
+        <source>Il soggiorno</source>
+        <target>Your stay</target>
+      </trans-unit>
+      <trans-unit id="info.area.title" datatype="html">
+        <source>La zona</source>
+        <target>The area</target>
+      </trans-unit>
+      <trans-unit id="info.questions.title" datatype="html">
+        <source> Altre domande? </source>
+        <target>More questions?</target>
+      </trans-unit>
+      <trans-unit id="info.nearby.title" datatype="html">
+        <source>Nei dintorni</source>
+        <target>Nearby</target>
+      </trans-unit>
+      <trans-unit id="info.food.title" datatype="html">
+        <source>Ristoranti, bar e pasticcerie</source>
+        <target>Restaurants, bars and pastry shops</target>
+      </trans-unit>
+      <trans-unit id="info.travel.title" datatype="html">
+        <source>Come arrivare</source>
+        <target>Getting here</target>
+      </trans-unit>
+      <trans-unit id="nav.info" datatype="html">
+        <source>Informazioni</source>
+        <target>Information</target>
+      </trans-unit>
+      <trans-unit id="section.facts" datatype="html">
+        <source>da-sapere</source>
+        <target>good-to-know</target>
+      </trans-unit>
+      <trans-unit id="info.checkIn" datatype="html">
+        <source>Check-in</source>
+        <target>Check-in</target>
+      </trans-unit>
+      <trans-unit id="info.checkIn.value" datatype="html">
+        <source>dalle 15:00</source>
+        <target>from 3:00 pm</target>
+      </trans-unit>
+      <trans-unit id="info.checkOut" datatype="html">
+        <source>Check-out</source>
+        <target>Check-out</target>
+      </trans-unit>
+      <trans-unit id="info.checkOut.value" datatype="html">
+        <source>entro le 11:00</source>
+        <target>by 11:00 am</target>
+      </trans-unit>
+      <trans-unit id="info.breakfast" datatype="html">
+        <source>Colazione</source>
+        <target>Breakfast</target>
+      </trans-unit>
+      <trans-unit id="info.breakfast.value" datatype="html">
+        <source>a buffet, dalle 8:30 alle 10:00</source>
+        <target>buffet, 8:30 to 10:00 am</target>
+      </trans-unit>
+      <trans-unit id="info.pool" datatype="html">
+        <source>Piscina</source>
+        <target>Pool</target>
+      </trans-unit>
+      <trans-unit id="info.pool.value" datatype="html">
+        <source>da maggio a ottobre, dalle 10:00 alle 19:00</source>
+        <target>May to October, 10:00 am to 7:00 pm</target>
+      </trans-unit>
+      <trans-unit id="info.pets" datatype="html">
+        <source>Animali</source>
+        <target>Pets</target>
+      </trans-unit>
+      <trans-unit id="info.pets.value" datatype="html">
+        <source>cani e gatti, senza costi aggiuntivi</source>
+        <target>dogs and cats, at no extra cost</target>
+      </trans-unit>
+      <trans-unit id="info.arrival.title" datatype="html">
+        <source>Arrivo e partenza</source>
+        <target>Arrival and departure</target>
+      </trans-unit>
+      <trans-unit id="info.arrival.checkIn" datatype="html">
+        <source>Check-in dalle 15:00, a qualsiasi ora.</source>
+        <target>Check-in from 3:00 pm, at any time.</target>
+      </trans-unit>
+      <trans-unit id="info.arrival.checkOut" datatype="html">
+        <source>Check-out entro le 11:00.</source>
+        <target>Check-out by 11:00 am.</target>
+      </trans-unit>
+      <trans-unit id="info.arrival.reception" datatype="html">
+        <source>La reception è aperta tutti i giorni dalle 8:00 alle 20:00.</source>
+        <target>The reception is open every day from 8:00 am to 8:00 pm.</target>
+      </trans-unit>
+      <trans-unit id="info.arrival.documents" datatype="html">
+        <source>All’arrivo servono i documenti d’identità di tutti gli ospiti, minori compresi, che devono essere presenti.</source>
+        <target>On arrival we need an identity document for every guest, children included, and all guests must be present.</target>
+      </trans-unit>
+      <trans-unit id="info.arrival.deposit" datatype="html">
+        <source>Per eventuali spese extra chiediamo una carta di credito o di debito, oppure un deposito in contanti.</source>
+        <target>For any extras we ask for a credit or debit card, or a cash deposit.</target>
+      </trans-unit>
+      <trans-unit id="info.breakfast.title" datatype="html">
+        <source>Colazione</source>
+        <target>Breakfast</target>
+      </trans-unit>
+      <trans-unit id="info.breakfast.time" datatype="html">
+        <source>A buffet, inclusa nel prezzo, tutti i giorni dalle 8:30 alle 10:00.</source>
+        <target>Buffet, included in the price, every day from 8:30 to 10:00 am.</target>
+      </trans-unit>
+      <trans-unit id="info.breakfast.place" datatype="html">
+        <source>Con prodotti tipici locali, da gustare in sala o in giardino.</source>
+        <target>With local produce, served in the breakfast room or in the garden.</target>
+      </trans-unit>
+      <trans-unit id="info.pool.title" datatype="html">
+        <source>Piscina</source>
+        <target>Pool</target>
+      </trans-unit>
+      <trans-unit id="info.pool.season" datatype="html">
+        <source>All’aperto, aperta da maggio a ottobre, dalle 10:00 alle 19:00.</source>
+        <target>Outdoor, open from May to October, 10:00 am to 7:00 pm.</target>
+      </trans-unit>
+      <trans-unit id="info.pool.kids" datatype="html">
+        <source>C’è una vasca per bambini.</source>
+        <target>There is a children’s pool.</target>
+      </trans-unit>
+      <trans-unit id="info.pool.loungers" datatype="html">
+        <source>Lettini e ombrelloni sono a disposizione degli ospiti.</source>
+        <target>Sun loungers and umbrellas are available to guests.</target>
+      </trans-unit>
+      <trans-unit id="info.spaces.title" datatype="html">
+        <source>Spazi comuni</source>
+        <target>Shared spaces</target>
+      </trans-unit>
+      <trans-unit id="info.spaces.garden" datatype="html">
+        <source>Giardino con agrumeto, area picnic e terrazza.</source>
+        <target>Garden with a citrus grove, picnic area and terrace.</target>
+      </trans-unit>
+      <trans-unit id="info.spaces.hall" datatype="html">
+        <source>Hall con camino e TV negli spazi comuni.</source>
+        <target>Hall with a fireplace, and a TV in the shared spaces.</target>
+      </trans-unit>
+      <trans-unit id="info.spaces.smoking" datatype="html">
+        <source>Area fumatori.</source>
+        <target>Smoking area.</target>
+      </trans-unit>
+      <trans-unit id="info.spaces.luggage" datatype="html">
+        <source>Deposito bagagli.</source>
+        <target>Luggage storage.</target>
+      </trans-unit>
+      <trans-unit id="info.spaces.stairs" datatype="html">
+        <source>La villa non ha ascensore.</source>
+        <target>The villa has no lift.</target>
+      </trans-unit>
+      <trans-unit id="info.parking.title" datatype="html">
+        <source>Wi-Fi e parcheggio</source>
+        <target>Wi-Fi and parking</target>
+      </trans-unit>
+      <trans-unit id="info.parking.wifi" datatype="html">
+        <source>Wi-Fi gratuito in camera e negli spazi comuni, oltre 25 Mbps.</source>
+        <target>Free Wi-Fi in the rooms and shared spaces, over 25 Mbps.</target>
+      </trans-unit>
+      <trans-unit id="info.parking.free" datatype="html">
+        <source>Parcheggio gratuito all’aperto dentro la proprietà; c’è posto anche lungo la strada.</source>
+        <target>Free outdoor parking on the property; there is also room along the road.</target>
+      </trans-unit>
+      <trans-unit id="info.pets.title" datatype="html">
+        <source>Animali</source>
+        <target>Pets</target>
+      </trans-unit>
+      <trans-unit id="info.pets.allowed" datatype="html">
+        <source>Cani e gatti sono i benvenuti, senza costi aggiuntivi.</source>
+        <target>Dogs and cats are welcome, at no extra cost.</target>
+      </trans-unit>
+      <trans-unit id="info.pets.service" datatype="html">
+        <source>Gli animali di assistenza sono sempre ammessi.</source>
+        <target>Assistance animals are always welcome.</target>
+      </trans-unit>
+      <trans-unit id="info.payment.title" datatype="html">
+        <source>Pagamenti</source>
+        <target>Payment</target>
+      </trans-unit>
+      <trans-unit id="info.payment.methods" datatype="html">
+        <source>Accettiamo contanti e carte di credito e di debito Visa e Mastercard.</source>
+        <target>We accept cash and Visa and Mastercard credit and debit cards.</target>
+      </trans-unit>
+      <trans-unit id="info.extra.title" datatype="html">
+        <source>Ospiti in più</source>
+        <target>Extra guests</target>
+      </trans-unit>
+      <trans-unit id="info.extra.guests" datatype="html">
+        <source>Per gli ospiti in più può esserci un supplemento: chiedici il prezzo quando scrivi.</source>
+        <target>Extra guests may have a supplement: ask us for the price when you write.</target>
+      </trans-unit>
+      <trans-unit id="info.byCar" datatype="html">
+        <source><x id="minutes" equiv-text="minutes"/> min in auto</source>
+        <target><x id="minutes" equiv-text="minutes"/> min by car</target>
+      </trans-unit>
+      <trans-unit id="info.byCarKm" datatype="html">
+        <source><x id="minutes" equiv-text="minutes"/> min in auto, <x id="km" equiv-text="km"/> km</source>
+        <target><x id="minutes" equiv-text="minutes"/> min by car, <x id="km" equiv-text="km"/> km</target>
+      </trans-unit>
+      <trans-unit id="info.area.sea.title" datatype="html">
+        <source>Il mare</source>
+        <target>The sea</target>
+      </trans-unit>
+      <trans-unit id="info.area.sea.text" datatype="html">
+        <source>La costa ionica è a circa 15 minuti d’auto. Porto Cesareo e Torre Lapillo, con la sabbia chiara e l’acqua bassa, sono da questa parte.</source>
+        <target>The Ionian coast is about 15 minutes by car. Porto Cesareo and Torre Lapillo, with pale sand and shallow water, are on this side.</target>
+      </trans-unit>
+      <trans-unit id="info.area.wine.title" datatype="html">
+        <source>Le cantine</source>
+        <target>The wineries</target>
+      </trans-unit>
+      <trans-unit id="info.area.wine.text" datatype="html">
+        <source>Salice Salentino dà il nome a una DOC. Qui il Negroamaro si beve dove nasce.</source>
+        <target>Salice Salentino gives its name to a DOC wine. Here you drink Negroamaro where it is made.</target>
+      </trans-unit>
+      <trans-unit id="info.area.lecce.title" datatype="html">
+        <source>Lecce</source>
+        <target>Lecce</target>
+      </trans-unit>
+      <trans-unit id="info.area.lecce.text" datatype="html">
+        <source>Il barocco in pietra leccese, da vedere la sera, quando la luce scalda le facciate.</source>
+        <target>Baroque in Lecce stone, best seen in the evening, when the light warms the façades.</target>
+      </trans-unit>
+      <trans-unit id="info.nearby.vincent" datatype="html">
+        <source>Vincent City, la casa dell’artista Vincent Brunetti</source>
+        <target>Vincent City, the house of the artist Vincent Brunetti</target>
+      </trans-unit>
+      <trans-unit id="info.travel.saliceVeglie" datatype="html">
+        <source>Stazione di Salice-Veglie</source>
+        <target>Salice-Veglie station</target>
+      </trans-unit>
+      <trans-unit id="info.travel.novoli" datatype="html">
+        <source>Stazione di Novoli</source>
+        <target>Novoli station</target>
+      </trans-unit>
+      <trans-unit id="info.travel.campi" datatype="html">
+        <source>Stazione di Campi Salentina</source>
+        <target>Campi Salentina station</target>
+      </trans-unit>
+      <trans-unit id="info.travel.campi.time" datatype="html">
+        <source>27 min a piedi</source>
+        <target>27 min on foot</target>
+      </trans-unit>
+      <trans-unit id="info.travel.airport" datatype="html">
+        <source>Aeroporto di Brindisi (BDS)</source>
+        <target>Brindisi Airport (BDS)</target>
+      </trans-unit>
+      <trans-unit id="photo.Piscina" datatype="html">
+        <source>La piscina vista dall’alto, tra palme e ombrelloni, con il gazebo in fondo</source>
+        <target>The pool seen from above, among palms and umbrellas, with the gazebo at the back</target>
+      </trans-unit>
+      <trans-unit id="photo.Piscina2" datatype="html">
+        <source>L’acqua azzurra della piscina e il bordo in cotto, sotto il cielo blu</source>
+        <target>The blue water of the pool and its terracotta edge, under a blue sky</target>
+      </trans-unit>
+      <trans-unit id="photo.Veranda2" datatype="html">
+        <source>Il portico con un tavolo in ferro battuto, poltrone di vimini e la scala esterna</source>
+        <target>The porch with a wrought-iron table, wicker armchairs and the outside stairs</target>
+      </trans-unit>
+      <trans-unit id="photo.Veranda" datatype="html">
+        <source>Divano e poltrone di vimini bianco sotto il portico</source>
+        <target>White wicker sofa and armchairs under the porch</target>
+      </trans-unit>
+      <trans-unit id="photo.Reception" datatype="html">
+        <source>Il soggiorno con due divani a quadri, quadri alle pareti e un tavolino in legno</source>
+        <target>The living room with two checked sofas, paintings on the walls and a wooden coffee table</target>
+      </trans-unit>
+      <trans-unit id="photo.SalaColazioni4" datatype="html">
+        <source>Tavolini bianchi nella sala con il soffitto a volta e il camino</source>
+        <target>White tables in the vaulted room with the fireplace</target>
+      </trans-unit>
+      <trans-unit id="photo.PrimoPiano" datatype="html">
+        <source>Il pianerottolo del primo piano, con una consolle in legno e il pavimento a disegni verdi</source>
+        <target>The first-floor landing, with a wooden console table and a green patterned floor</target>
+      </trans-unit>
+      <trans-unit id="photo.ScalaInterna" datatype="html">
+        <source>La scala bianca con la ringhiera nera, illuminata dall’alto</source>
+        <target>The white staircase with a black railing, lit from above</target>
       </trans-unit>
     </body>
   </file>

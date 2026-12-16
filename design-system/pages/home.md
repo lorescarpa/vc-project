@@ -18,12 +18,14 @@ La prenotazione online non fa parte di questa versione.
 | 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
 | 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
 | 6   | Colazione  | `#colazione` / `#breakfast`   | prodotti locali, in giardino o in sala             | `Sala-colazioni-scaled.jpg`  |
-| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | foto della villa, vedi sotto                       | sette foto di `generali/`    |
-| 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, come arrivare, link alla mappa          | –                            |
+| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | foto della villa, vedi sotto                       | quindici foto di `generali/` |
+| 7b  | Da sapere  | `#da-sapere` / `#good-to-know`| cinque informazioni brevi, link a Informazioni     | –                            |
+| 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, mappa, tre punti della zona             | –                            |
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
-| 10  | Footer     | –                             | menu, lingua, dati legali e CIN, nota sull'IA      | `Logo-colored.png`           |
+| 10  | Footer     | –                             | menu, lingua, social, CIN, nota sull'IA            | `Logo-colored.png`           |
 
-La sezione Colazione è nascosta per ora, quindi non compare nei menu.
+La sezione Colazione è nascosta per ora, quindi non compare nei menu. Gli orari della colazione sono
+nei Comfort, in Da sapere e nella pagina [Informazioni](informazioni.md).
 
 Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nella card è un `h3`.
 
@@ -32,7 +34,8 @@ Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nell
 - Fissa in alto, fondo `canvas`, bordo inferiore `divider`. Alta 64px, 80px da `lg:`.
 - **Telefono:** icona e "Villa Clori" in Federo 24px a sinistra, "IT" ed "EN" a destra. Nessun menu
   a scomparsa: la pagina si scorre e il menu è ripetuto nel footer.
-- **Da `lg:`** si aggiungono Camere, Comfort, Dove siamo e il pulsante WhatsApp.
+- **Da `lg:`** si aggiungono Camere, Comfort, Dove siamo, Informazioni e il pulsante WhatsApp.
+  Informazioni è sottolineato quando la pagina è aperta (`aria-current`).
 - Il selettore porta alla stessa pagina nell'altra lingua.
 
 ## Hero
@@ -141,8 +144,11 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
 
 - Telefono: foto, titolo, testo. Da `lg:` foto e testo affiancati, con la foto a sinistra per
   Benvenuti, a destra per Colazione.
-- Agrumeto: tutte le foto di `resources/generali/` tranne `hero-video.jpg`, nell'ordine
-  agrumeto, sala colazioni, facciata. Fino a `lg:` carosello foto di MASTER.md ("Foto 1 di 7").
+- Agrumeto: tutte le foto di `resources/generali/` tranne `hero-video.jpg`, nell'ordine piscina,
+  portico, agrumeto, soggiorno, sala colazioni, primo piano e scala, facciata. Fino a `lg:` carosello
+  foto di MASTER.md ("Foto 1 di 15").
+- Le foto con il logo della struttura sono tagliate in basso per toglierlo; gli originali restano in
+  `resources/generali/originali/`, fuori dal sito e da git. Alcune foto sono larghe solo 1200px.
 - Da `lg:` galleria: una foto grande in 3:2, larga quanto la pagina ma più stretta sugli schermi
   bassi, così le miniature restano in vista; le foto di altra forma sono intere su fondo
   `surface-muted`. Ai lati due pulsanti rotondi da 48px, fondo `surface` ("Foto precedente",
@@ -154,14 +160,23 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
   sotto finché la nuova non è caricata. Con `prefers-reduced-motion` il cambio è immediato.
 - Il titolo e il testo per ora sono nascosti.
 
+## Da sapere
+
+- Check-in, check-out, colazione, piscina e animali: etichetta in grassetto e valore, ognuno sotto
+  una riga `divider`. Una colonna sul telefono, due da `sm:`, cinque da `lg:`.
+- Sotto, il link "Tutte le informazioni" con la freccia porta alla pagina Informazioni.
+
 ## Dove siamo
 
 - Indirizzo come testo selezionabile e link "Apri in Google Maps".
+- Sotto, tre blocchi con `h3`: il mare, le cantine, Lecce (una colonna, tre da `lg:`), poi il link
+  "Dintorni, ristoranti e come arrivare" alla pagina Informazioni.
 - Nessuna mappa incorporata: caricherebbe servizi esterni e richiederebbe il consenso ai cookie.
 
 ## Contatti
 
-- WhatsApp (principale), telefono (secondario), email come link. Numero ed email sempre scritti
+- WhatsApp (principale), telefono (secondario), email come link: il numero WhatsApp apre la chat, il
+  telefono chiama. Numero ed email sempre scritti
   per intero, perché da computer spesso si copiano.
 
 ## Barra contatti (solo sotto `lg:`)

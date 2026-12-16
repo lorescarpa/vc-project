@@ -21,10 +21,10 @@ import { LANG, pageUrl } from '../pages';
   `,
 })
 export class LanguageSwitch {
-  private readonly room = inject(CurrentPage).room;
+  private readonly page = inject(CurrentPage).page;
   protected readonly current = LANG;
   protected readonly languages = computed(() => [
-    { code: 'it', name: 'IT, italiano', url: pageUrl('it', this.room()) },
-    { code: 'en', name: 'EN, English', url: pageUrl('en', this.room()) },
+    { code: 'it', name: 'IT, italiano', url: pageUrl('it', this.page()) },
+    { code: 'en', name: 'EN, English', url: pageUrl('en', this.page()) },
   ]);
 }

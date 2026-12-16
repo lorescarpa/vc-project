@@ -48,3 +48,4 @@ Thumbs.db
 
 # Original AI video with watermarks: public/video/hero.mp4 is made from it (see README)
 /resources/generali/kling_*.mp4
+/resources/**/originali/

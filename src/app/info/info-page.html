@@ -1,0 +1,90 @@
+<div class="mx-auto max-w-6xl px-4 pt-10 sm:px-6 lg:pt-16">
+  <h1 class="lg:text-[3rem] lg:leading-[1.1]" appContactBarLimit="start" i18n="@@info.title">
+    Informazioni
+  </h1>
+  <p class="mt-3 max-w-prose text-lg lg:text-xl" i18n="@@info.intro">
+    Quello che serve sapere prima di arrivare. Per tutto il resto scrivici o chiamaci.
+  </p>
+</div>
+
+<section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16" aria-labelledby="info-stay">
+  <h2 id="info-stay" class="mb-6 lg:text-[2rem]" i18n="@@info.stay.title">Il soggiorno</h2>
+  <div class="grid gap-x-12 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+    @for (group of groups; track group.title) {
+      <div>
+        <h3 class="flex items-center gap-3">
+          <ng-icon
+            class="shrink-0"
+            color="var(--color-accent)"
+            size="1.75rem"
+            aria-hidden="true"
+            [svg]="group.icon"
+          />
+          {{ group.title }}
+        </h3>
+        <ul class="mt-3 list-disc space-y-1 pl-5 marker:text-ornament">
+          @for (item of group.items; track item) {
+            <li>{{ item }}</li>
+          }
+        </ul>
+      </div>
+    }
+  </div>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16" aria-labelledby="info-area">
+  <h2 id="info-area" class="mb-4 lg:text-[2rem]" i18n="@@info.area.title">La zona</h2>
+  <address class="text-lg not-italic lg:text-xl">{{ street }}<br />{{ town }}</address>
+  <a
+    appButton
+    class="mt-6 w-full sm:w-auto"
+    i18n="@@home.location.map"
+    target="_blank"
+    rel="noopener noreferrer"
+    [icon]="pin"
+    [href]="mapUrl"
+    >Apri in Google Maps</a
+  >
+
+  <div class="mt-10 grid gap-8 lg:grid-cols-3 lg:gap-12">
+    @for (highlight of highlights; track highlight.label) {
+      <div>
+        <h3>{{ highlight.label }}</h3>
+        <p class="mt-2">{{ highlight.value }}</p>
+      </div>
+    }
+  </div>
+
+  <div class="mt-12 grid gap-10 lg:grid-cols-3 lg:gap-12">
+    @for (group of places; track group.title) {
+      <div>
+        <h3>{{ group.title }}</h3>
+        <ul class="mt-3 divide-y divide-divider">
+          @for (place of group.items; track place.name) {
+            <li class="flex flex-wrap justify-between gap-x-4 py-2">
+              <span>{{ place.name }}</span>
+              <span class="text-fg-muted">{{ place.distance }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    }
+  </div>
+</section>
+
+<section
+  class="mx-auto max-w-6xl px-4 pt-4 pb-16 sm:px-6 lg:pb-24"
+  appContactBarLimit="end"
+  aria-labelledby="info-questions"
+>
+  <h2 id="info-questions" class="mb-4 lg:text-[2rem]" i18n="@@info.questions.title">
+    Altre domande?
+  </h2>
+  <p class="text-lg lg:text-xl" i18n="@@contact.text">
+    Per disponibilità e prezzi scrivici o chiamaci.
+  </p>
+  <div class="mt-6 grid gap-3 sm:flex sm:flex-wrap">
+    <app-whatsapp-button />
+    <app-call-button />
+  </div>
+</section>

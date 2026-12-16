@@ -47,17 +47,17 @@ export const COMFORTS: Comfort[] = [
   {
     icon: lucidePawPrint,
     title: $localize`:@@comfort.pet.title:Pet friendly`,
-    text: $localize`:@@comfort.pet.text:Nella nostra struttura gli animali domestici sono i benvenuti.`,
+    text: $localize`:@@comfort.pet.text:Cani e gatti sono i benvenuti, senza costi aggiuntivi.`,
   },
   {
     icon: lucideCoffee,
     title: $localize`:@@comfort.coffee.title:Colazione`,
-    text: $localize`:@@comfort.coffee.text:La colazione è sempre inclusa.`,
+    text: $localize`:@@comfort.coffee.text:Colazione a buffet inclusa, tutti i giorni dalle 8:30 alle 10:00.`,
   },
   {
     icon: lucideWavesLadder,
     title: $localize`:@@comfort.pool.title:Piscina`,
-    text: $localize`:@@comfort.pool.text:Piscina comune riservata ai nostri ospiti.`,
+    text: $localize`:@@comfort.pool.text:Piscina all’aperto con vasca per bambini, lettini e ombrelloni, aperta da maggio a ottobre.`,
   },
   {
     icon: lucideTrees,
@@ -67,6 +67,6 @@ export const COMFORTS: Comfort[] = [
   {
     icon: lucideCircleParking,
     title: $localize`:@@comfort.parking.title:Parcheggio`,
-    text: $localize`:@@comfort.parking.text:Parcheggio privato a disposizione degli ospiti.`,
+    text: $localize`:@@comfort.parking.text:Parcheggio gratuito all’aperto, dentro la proprietà.`,
   },
 ];

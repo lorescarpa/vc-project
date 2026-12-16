@@ -50,12 +50,7 @@ export class App {
   }
 
   private onPageChange(isFirstPage: boolean): void {
-    this.meta.updateTag({
-      name: 'description',
-      content:
-        this.page.room()?.description ??
-        $localize`:@@home.description:Bed & breakfast di charme a Salice Salentino, nel Salento: sette camere, colazione inclusa, giardino e piscina.`,
-    });
+    this.meta.updateTag({ name: 'description', content: this.description() });
 
     if (isFirstPage) {
       afterNextRender(() => this.scrollToInitialSection(), { injector: this.injector });
@@ -63,6 +58,15 @@ export class App {
       // Screen readers and keyboards start from the new page, not from the link just followed
       this.document.getElementById('main')?.focus({ preventScroll: true });
     }
+  }
+
+  private description(): string {
+    const room = this.page.room();
+    if (room) return room.description;
+    if (this.page.isInfo()) {
+      return $localize`:@@info.description:Orari di arrivo e partenza, colazione, piscina, animali, parcheggio e cosa c’è intorno a Villa Clori, a Salice Salentino.`;
+    }
+    return $localize`:@@home.description:Bed & breakfast di charme a Salice Salentino, nel Salento: sette camere, colazione inclusa, giardino e piscina.`;
   }
 
   /** Angular leaves the first jump to a #section to the browser, but its own start-up cancels it. */

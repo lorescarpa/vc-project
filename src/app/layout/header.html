@@ -19,6 +19,14 @@
     <a class="nav-link" routerLink="/" [fragment]="sections.location" i18n="@@nav.location"
       >Dove siamo</a
     >
+    <a
+      class="nav-link aria-[current]:underline aria-[current]:decoration-2"
+      routerLinkActive
+      ariaCurrentWhenActive="page"
+      i18n="@@nav.info"
+      [routerLink]="infoRoute"
+      >Informazioni</a
+    >
   </nav>
   <app-language-switch />
   <div class="hidden lg:block"><app-whatsapp-button compact /></div>
