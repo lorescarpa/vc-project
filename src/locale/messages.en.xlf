@@ -147,8 +147,8 @@
         <target>Sections, page footer</target>
       </trans-unit>
       <trans-unit id="todo.legal" datatype="html">
-        <source>Da fornire: dati legali e privacy</source>
-        <target>To be provided: company details and privacy</target>
+        <source>Da fornire: dati legali</source>
+        <target>To be provided: company details</target>
       </trans-unit>
       <trans-unit id="nav.welcome" datatype="html">
         <source>La villa</source>
@@ -918,6 +918,124 @@
       <trans-unit id="photo.ScalaInterna" datatype="html">
         <source>La scala bianca con la ringhiera nera, illuminata dall’alto</source>
         <target>The white staircase with a black railing, lit from above</target>
+      </trans-unit>
+      <trans-unit id="privacy.browserTitle" datatype="html">
+        <source>Privacy, Villa Clori</source>
+        <target>Privacy, Villa Clori</target>
+      </trans-unit>
+      <trans-unit id="privacy.description" datatype="html">
+        <source>Quali dati personali tratta Villa Clori quando visiti il sito o ci contatti, e quali sono i tuoi diritti.</source>
+        <target>Which personal data Villa Clori processes when you visit the site or contact us, and what your rights are.</target>
+      </trans-unit>
+      <trans-unit id="privacy.title" datatype="html">
+        <source>Privacy</source>
+        <target>Privacy</target>
+      </trans-unit>
+      <trans-unit id="privacy.intro" datatype="html">
+        <source> Questa informativa spiega quali dati personali tratta Villa Clori quando visiti questo sito o ci contatti, perché li tratta e quali sono i tuoi diritti, secondo il Regolamento europeo 2016/679 (GDPR). </source>
+        <target>This notice explains which personal data Villa Clori processes when you visit this site or contact us, why, and what your rights are, under the European Regulation 2016/679 (GDPR).</target>
+      </trans-unit>
+      <trans-unit id="privacy.controller.title" datatype="html">
+        <source>Chi tratta i dati</source>
+        <target>Who processes your data</target>
+      </trans-unit>
+      <trans-unit id="privacy.controller.text" datatype="html">
+        <source> Il titolare del trattamento è Villa Clori, <x id="INTERPOLATION" equiv-text="{{ street }}"/>, <x id="INTERPOLATION_1" equiv-text="{{ town }}"/>. Per qualsiasi domanda scrivi a <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;inline-link&quot; [href]=&quot;&apos;mailto:&apos; + email&quot;&gt;"/><x id="INTERPOLATION_2" equiv-text="{{ email }}"/><x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target>The data controller is Villa Clori, <x id="INTERPOLATION"/>, <x id="INTERPOLATION_1"/>. For any question write to <x id="START_LINK"/><x id="INTERPOLATION_2"/><x id="CLOSE_LINK"/>.</target>
+      </trans-unit>
+      <trans-unit id="todo.company" datatype="html">
+        <source>Da fornire: ragione sociale e partita IVA</source>
+        <target>To be provided: company name and VAT number</target>
+      </trans-unit>
+      <trans-unit id="privacy.visit.title" datatype="html">
+        <source>Quando visiti il sito</source>
+        <target>When you visit the site</target>
+      </trans-unit>
+      <trans-unit id="privacy.visit.text" datatype="html">
+        <source> Il sito non ha moduli da compilare, non usa cookie e non usa strumenti di statistica o di profilazione. Caratteri, foto e video sono sul nostro server, senza servizi esterni. </source>
+        <target>The site has no forms, uses no cookies and no analytics or profiling tools. Fonts, photos and video are on our own server, with no external services.</target>
+      </trans-unit>
+      <trans-unit id="privacy.visit.logs" datatype="html">
+        <source> Come ogni sito, il server che lo ospita può registrare per motivi tecnici e di sicurezza alcuni dati della connessione, come l’indirizzo IP, il browser e la pagina richiesta. </source>
+        <target>Like any site, the server hosting it may record some connection data for technical and security reasons, such as the IP address, the browser and the page requested.</target>
+      </trans-unit>
+      <trans-unit id="todo.hosting" datatype="html">
+        <source>Da fornire: fornitore dell’hosting e per quanto tempo conserva questi dati</source>
+        <target>To be provided: hosting provider and how long it keeps this data</target>
+      </trans-unit>
+      <trans-unit id="privacy.contact.title" datatype="html">
+        <source>Quando ci contatti</source>
+        <target>When you contact us</target>
+      </trans-unit>
+      <trans-unit id="privacy.contact.text" datatype="html">
+        <source> Se ci scrivi su WhatsApp o per email, o se ci telefoni, usiamo il tuo nome, il numero, l’email e quello che ci racconti solo per risponderti e per organizzare il soggiorno. Lo facciamo perché sei tu a chiedercelo, prima di un’eventuale prenotazione. </source>
+        <target>If you message us on WhatsApp or by email, or call us, we use your name, number, email and what you tell us only to answer you and to arrange your stay. We do so because you ask us to, before a possible booking.</target>
+      </trans-unit>
+      <trans-unit id="privacy.contact.whatsapp" datatype="html">
+        <source> WhatsApp è un servizio di WhatsApp Ireland Limited, che tratta i dati secondo la propria informativa. </source>
+        <target>WhatsApp is a service of WhatsApp Ireland Limited, which processes data under its own privacy notice.</target>
+      </trans-unit>
+      <trans-unit id="privacy.stay.title" datatype="html">
+        <source>Durante il soggiorno</source>
+        <target>During your stay</target>
+      </trans-unit>
+      <trans-unit id="privacy.stay.text" datatype="html">
+        <source> All’arrivo chiediamo un documento d’identità per ogni ospite: la legge ci obbliga a registrare gli ospiti e a comunicarne i dati alla Polizia di Stato. Teniamo anche i dati che servono per i pagamenti e le ricevute. </source>
+        <target>On arrival we ask for an identity document for every guest: the law requires us to register guests and report their details to the Italian State Police. We also keep the data needed for payments and receipts.</target>
+      </trans-unit>
+      <trans-unit id="privacy.sharing.title" datatype="html">
+        <source>Con chi li condividiamo</source>
+        <target>Who we share it with</target>
+      </trans-unit>
+      <trans-unit id="privacy.sharing.text" datatype="html">
+        <source> Non vendiamo né cediamo i tuoi dati. Possono riceverli solo chi ci aiuta a gestire la struttura, per esempio il sito di prenotazione che hai usato o il commercialista, e le autorità quando la legge lo richiede. </source>
+        <target>We do not sell or hand over your data. Only those who help us run the B&amp;B may receive it, for example the booking site you used or our accountant, and the authorities when the law requires it.</target>
+      </trans-unit>
+      <trans-unit id="privacy.retention.title" datatype="html">
+        <source>Per quanto tempo</source>
+        <target>How long we keep it</target>
+      </trans-unit>
+      <trans-unit id="privacy.retention.text" datatype="html">
+        <source> I messaggi restano per il tempo che serve a risponderti e a gestire il soggiorno. I dati che la legge ci obbliga a tenere, per esempio quelli fiscali, restano per il tempo che la legge stabilisce. </source>
+        <target>Messages are kept as long as needed to answer you and manage your stay. Data the law requires us to keep, such as tax records, is kept for the time the law sets.</target>
+      </trans-unit>
+      <trans-unit id="privacy.links.title" datatype="html">
+        <source>Link ad altri siti</source>
+        <target>Links to other sites</target>
+      </trans-unit>
+      <trans-unit id="privacy.links.text" datatype="html">
+        <source> Il sito ha link a Google Maps, WhatsApp, Instagram e Facebook. Quando li apri lasci il nostro sito e valgono le informative di quei servizi. </source>
+        <target>The site links to Google Maps, WhatsApp, Instagram and Facebook. When you open them you leave our site and their privacy notices apply.</target>
+      </trans-unit>
+      <trans-unit id="privacy.rights.title" datatype="html">
+        <source>I tuoi diritti</source>
+        <target>Your rights</target>
+      </trans-unit>
+      <trans-unit id="privacy.rights.text" datatype="html">
+        <source> Puoi chiederci in ogni momento di vedere i tuoi dati, correggerli, cancellarli, limitarne l’uso, opporti al trattamento o riceverne una copia. Basta scrivere a <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;inline-link&quot; [href]=&quot;&apos;mailto:&apos; + email&quot;&gt;"/><x id="INTERPOLATION" equiv-text="{{ email }}"/><x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target>You can ask us at any time to see your data, correct it, delete it, restrict its use, object to its processing or receive a copy. Just write to <x id="START_LINK"/><x id="INTERPOLATION"/><x id="CLOSE_LINK"/>.</target>
+      </trans-unit>
+      <trans-unit id="privacy.rights.complaint" datatype="html">
+        <source> Se pensi che i tuoi dati siano trattati male puoi fare reclamo al <x id="START_LINK" ctype="x-a" equiv-text="&lt;a
+      class=&quot;inline-link&quot;
+      href=&quot;https://www.garanteprivacy.it&quot;
+      target=&quot;_blank&quot;
+      rel=&quot;noopener noreferrer&quot;
+      &gt;"/>Garante per la protezione dei dati personali<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a
+    &gt;"/>. </source>
+        <target>If you think your data is being mishandled you can complain to the <x id="START_LINK"/>Italian Data Protection Authority (Garante per la protezione dei dati personali)<x id="CLOSE_LINK"/>.</target>
+      </trans-unit>
+      <trans-unit id="privacy.changes.title" datatype="html">
+        <source>Modifiche</source>
+        <target>Changes</target>
+      </trans-unit>
+      <trans-unit id="privacy.changes.text" datatype="html">
+        <source> Se cambiamo il modo in cui trattiamo i dati, aggiorniamo questa pagina. </source>
+        <target>If we change how we process data, we will update this page.</target>
+      </trans-unit>
+      <trans-unit id="privacy.updated" datatype="html">
+        <source>Ultimo aggiornamento: dicembre 2026</source>
+        <target>Last updated: December 2026</target>
       </trans-unit>
     </body>
   </file>

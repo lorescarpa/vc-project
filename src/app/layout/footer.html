@@ -37,7 +37,14 @@
       </div>
       <p class="text-sm">CIN {{ cin }}</p>
       <p class="mt-1 text-sm">
-        <span class="todo" i18n="@@todo.legal">Da fornire: dati legali e privacy</span>
+        <a
+          class="inline-link inline-flex min-h-11 items-center text-canvas"
+          [routerLink]="privacyRoute"
+          >Privacy</a
+        >
+      </p>
+      <p class="text-sm">
+        <span class="todo" i18n="@@todo.legal">Da fornire: dati legali</span>
       </p>
       @if (isHome()) {
         <p class="mt-4 max-w-prose text-sm text-canvas" i18n="@@layout.aiNotice">

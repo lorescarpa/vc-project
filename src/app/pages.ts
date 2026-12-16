@@ -7,7 +7,13 @@ export const LANG = $localize`:@@lang:it` as Lang;
 
 const HOME_URL: Record<Lang, string> = { it: '/', en: '/en/' };
 const ROOMS_PATH: Record<Lang, string> = { it: 'camere', en: 'rooms' };
-const INFO_PATH: Record<Lang, string> = { it: 'informazioni', en: 'info' };
+/** Pages that are neither the home nor a room, with their path in each language. */
+const PAGE_PATHS = {
+  info: { it: 'informazioni', en: 'info' },
+  privacy: { it: 'privacy', en: 'privacy' },
+} satisfies Record<string, Record<Lang, string>>;
+
+export type NamedPage = keyof typeof PAGE_PATHS;
 
 /** Anchors of the home sections. */
 export const SECTIONS = {
@@ -26,14 +32,15 @@ export function roomPath(room: Room): string {
   return `${ROOMS_PATH[LANG]}/${room.id}`;
 }
 
-/** Path of the information page inside the current language, for the router. */
-export const INFO_ROUTE = INFO_PATH[LANG];
+/** Paths of the information and privacy pages inside the current language, for the router. */
+export const INFO_ROUTE = PAGE_PATHS.info[LANG];
+export const PRIVACY_ROUTE = PAGE_PATHS.privacy[LANG];
 
 /** The home is null. */
-export type Page = Room | 'info' | null;
+export type Page = Room | NamedPage | null;
 
 /** Full address of a page in any language. */
 export function pageUrl(lang: Lang, page: Page): string {
-  if (page === 'info') return HOME_URL[lang] + INFO_PATH[lang];
+  if (typeof page === 'string') return HOME_URL[lang] + PAGE_PATHS[page][lang];
   return HOME_URL[lang] + (page ? `${ROOMS_PATH[lang]}/${page.id}` : '');
 }

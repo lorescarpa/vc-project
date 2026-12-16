@@ -8,6 +8,8 @@ describe('pageUrl', () => {
     expect(pageUrl('en', null)).toBe('/en/');
     expect(pageUrl('it', 'info')).toBe('/informazioni');
     expect(pageUrl('en', 'info')).toBe('/en/info');
+    expect(pageUrl('it', 'privacy')).toBe('/privacy');
+    expect(pageUrl('en', 'privacy')).toBe('/en/privacy');
     expect(pageUrl('it', iris)).toBe('/camere/iris');
     expect(pageUrl('en', iris)).toBe('/en/rooms/iris');
   });

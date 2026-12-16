@@ -22,7 +22,7 @@ La prenotazione online non fa parte di questa versione.
 | 7b  | Da sapere  | `#da-sapere` / `#good-to-know`| cinque informazioni brevi, link a Informazioni     | –                            |
 | 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, mappa, tre punti della zona             | –                            |
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
-| 10  | Footer     | –                             | menu, lingua, social, CIN, nota sull'IA            | `Logo-colored.png`           |
+| 10  | Footer     | –                             | menu, lingua, social, CIN, Privacy, nota sull'IA   | `Logo-colored.png`           |
 
 La sezione Colazione è nascosta per ora, quindi non compare nei menu. Gli orari della colazione sono
 nei Comfort, in Da sapere e nella pagina [Informazioni](informazioni.md).

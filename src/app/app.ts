@@ -63,8 +63,11 @@ export class App {
   private description(): string {
     const room = this.page.room();
     if (room) return room.description;
-    if (this.page.isInfo()) {
-      return $localize`:@@info.description:Orari di arrivo e partenza, colazione, piscina, animali, parcheggio e cosa c’è intorno a Villa Clori, a Salice Salentino.`;
+    switch (this.page.namedPage()) {
+      case 'info':
+        return $localize`:@@info.description:Orari di arrivo e partenza, colazione, piscina, animali, parcheggio e cosa c’è intorno a Villa Clori, a Salice Salentino.`;
+      case 'privacy':
+        return $localize`:@@privacy.description:Quali dati personali tratta Villa Clori quando visiti il sito o ci contatti, e quali sono i tuoi diritti.`;
     }
     return $localize`:@@home.description:Bed & breakfast di charme a Salice Salentino, nel Salento: sette camere, colazione inclusa, giardino e piscina.`;
   }

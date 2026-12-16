@@ -4,7 +4,7 @@ import { NgIcon } from '@ng-icons/core';
 import { simpleFacebook, simpleInstagram } from '@ng-icons/simple-icons';
 import { CIN, FACEBOOK_URL, INSTAGRAM_URL } from '../../data/contacts';
 import { CurrentPage } from '../current-page';
-import { INFO_ROUTE, SECTIONS } from '../pages';
+import { INFO_ROUTE, PRIVACY_ROUTE, SECTIONS } from '../pages';
 import { LanguageSwitch } from './language-switch';
 
 @Component({
@@ -17,6 +17,7 @@ export class Footer {
   protected readonly isHome = inject(CurrentPage).isHome;
   protected readonly cin = CIN;
   protected readonly infoRoute = '/' + INFO_ROUTE;
+  protected readonly privacyRoute = '/' + PRIVACY_ROUTE;
   protected readonly infoLabel = $localize`:@@nav.info:Informazioni`;
   protected readonly socials = [
     { name: 'Instagram', url: INSTAGRAM_URL, icon: simpleInstagram },
