@@ -132,10 +132,13 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 | Selettore lingua    | link "IT" ed "EN", `min-h-11 min-w-11`                          | lingua attiva: peso 600, sottolineata, `aria-current="true"`          |
 | Voce di servizio    | icona Lucide `accent` 28px, titolo in peso 600, testo `fg`      | non interattiva                                                       |
 | Barra contatti      | fissa in basso su telefono, fondo `surface`, bordo `divider`    | vedi [home](pages/home.md) e [camera](pages/camera.md)                 |
+| Menu del telefono   | fino a `lg:`: pulsante burger 44px nella testata; menu a tutto schermo, fondo `canvas`, link in Federo 28px maiuscolo, WhatsApp e Chiama larghi quanto lo schermo in fondo | si chiude con la X, Esc, un link o cambiando pagina; link attuale sottolineato |
 
 Nella card il link è solo il nome della camera, esteso a tutta la superficie: chi usa uno screen reader
 sente "Iris", non l'intero contenuto.
-I comportamenti complessi (per esempio le finestre), se serviranno, vengono da Angular Primitives; l'aspetto da questi token.
+I comportamenti complessi vengono da Angular Primitives, l'aspetto da questi token. Fa eccezione il menu
+del telefono: usa l'elemento `<dialog>` del browser, che con `showModal()` tiene il focus dentro, si
+chiude con Esc e rende inerte la pagina sotto senza bisogno di librerie.
 I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 
 ## Foto
@@ -153,11 +156,12 @@ I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 | Cosa                            | Durata | Curva         |
 | ------------------------------- | ------ | ------------- |
 | Colori di pulsanti e link       | 150ms  | `ease-out`    |
+| Apertura e chiusura del menu    | 200ms  | `ease-out`    |
 
 - Il sito è fermo: niente comparse allo scorrimento. Colore e foto bastano.
 - Caroselli solo su telefono e tablet, e si muovono solo quando li si scorre: le camere in home e
-  le foto (agrumeto in home, galleria delle camere). Da `lg:` diventano griglie; l'agrumeto una
-  galleria con foto grande e miniature, che cambia solo con un clic o con le frecce.
+  le foto (la Galleria in home e le foto delle camere). Da `lg:` diventano griglie; la Galleria in
+  home diventa una foto grande con miniature, che cambia solo con un clic o con le frecce.
 - Unico video: la hero della home, senza audio e in ciclo, con il pulsante Pausa (sopra il video, in basso a destra). Con `prefers-reduced-motion` o con il risparmio dati resta il primo fotogramma, fermo.
 - Nella hero tre parole si alternano in ciclo (2,5s ciascuna; entrano dal basso ed escono in alto con una dissolvenza). Si muovono solo insieme al video: lo stesso pulsante Pausa ferma entrambi, e quando il video resta fermo resta anche la prima parola.
 - Con `prefers-reduced-motion` i cambi sono immediati.

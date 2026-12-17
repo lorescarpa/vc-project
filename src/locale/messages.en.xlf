@@ -106,14 +106,6 @@
         <source>Alberi di agrumi con i tronchi bianchi lungo un vialetto di pietra</source>
         <target>Citrus trees with white trunks along a stone path</target>
       </trans-unit>
-      <trans-unit id="home.grove.title" datatype="html">
-        <source>L’agrumeto</source>
-        <target>The citrus grove</target>
-      </trans-unit>
-      <trans-unit id="home.grove.text" datatype="html">
-        <source> Alberi di agrumi dal tronco imbiancato a calce, un vialetto di pietra e tanta ombra. </source>
-        <target>Citrus trees with whitewashed trunks, a stone path and plenty of shade.</target>
-      </trans-unit>
       <trans-unit id="home.location.title" datatype="html">
         <source>Dove siamo</source>
         <target>Location</target>
@@ -162,9 +154,9 @@
         <source>Comfort</source>
         <target>Comforts</target>
       </trans-unit>
-      <trans-unit id="nav.grove" datatype="html">
-        <source>Agrumeto</source>
-        <target>Citrus grove</target>
+      <trans-unit id="nav.gallery" datatype="html">
+        <source>Galleria</source>
+        <target>Gallery</target>
       </trans-unit>
       <trans-unit id="nav.location" datatype="html">
         <source>Dove siamo</source>
@@ -215,9 +207,9 @@
         <source>colazione</source>
         <target>breakfast</target>
       </trans-unit>
-      <trans-unit id="section.grove" datatype="html">
-        <source>agrumeto</source>
-        <target>citrus-grove</target>
+      <trans-unit id="section.gallery" datatype="html">
+        <source>galleria</source>
+        <target>gallery</target>
       </trans-unit>
       <trans-unit id="section.location" datatype="html">
         <source>dove-siamo</source>
@@ -235,7 +227,7 @@
         <source> Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa. </source>
         <target>The opening video is an animation created with artificial intelligence from a photo of the villa.</target>
       </trans-unit>
-      <trans-unit id="home.grove.photos" datatype="html">
+      <trans-unit id="home.gallery.photos" datatype="html">
         <source>Foto della villa</source>
         <target>Photos of the villa</target>
       </trans-unit>
@@ -1036,6 +1028,18 @@
       <trans-unit id="privacy.updated" datatype="html">
         <source>Ultimo aggiornamento: dicembre 2026</source>
         <target>Last updated: December 2026</target>
+      </trans-unit>
+      <trans-unit id="menu.open" datatype="html">
+        <source>Apri il menu</source>
+        <target>Open the menu</target>
+      </trans-unit>
+      <trans-unit id="menu.close" datatype="html">
+        <source>Chiudi il menu</source>
+        <target>Close the menu</target>
+      </trans-unit>
+      <trans-unit id="menu.label" datatype="html">
+        <source>Menu</source>
+        <target>Menu</target>
       </trans-unit>
     </body>
   </file>

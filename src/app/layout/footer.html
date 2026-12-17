@@ -8,17 +8,14 @@
       aria-label="Sezioni, a fondo pagina"
       i18n-aria-label="@@layout.footerNav"
     >
-      @for (link of links; track link.fragment) {
+      @for (link of links; track link.label) {
         <a
           class="inline-link flex min-h-11 items-center text-canvas"
-          routerLink="/"
+          [routerLink]="link.route"
           [fragment]="link.fragment"
           >{{ link.label }}</a
         >
       }
-      <a class="inline-link flex min-h-11 items-center text-canvas" [routerLink]="infoRoute">{{
-        infoLabel
-      }}</a>
     </nav>
     <div>
       <app-language-switch class="mb-2 -ml-3" />

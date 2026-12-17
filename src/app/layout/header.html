@@ -6,7 +6,9 @@
 >
   Vai al contenuto
 </button>
-<header class="mx-auto flex h-(--header) max-w-6xl items-center gap-6 px-4 sm:px-6">
+<header
+  class="mx-auto flex h-(--header) max-w-6xl items-center gap-2 px-4 sm:gap-4 sm:px-6 lg:gap-6"
+>
   <a routerLink="/" class="mr-auto flex min-h-11 items-center gap-2">
     <img src="logo/logo.png" width="37" height="40" alt="" />
     <span class="font-heading text-2xl leading-none whitespace-nowrap uppercase">Villa Clori</span>
@@ -15,6 +17,9 @@
     <a class="nav-link" routerLink="/" [fragment]="sections.rooms" i18n="@@nav.rooms">Camere</a>
     <a class="nav-link" routerLink="/" [fragment]="sections.comforts" i18n="@@nav.comforts"
       >Comfort</a
+    >
+    <a class="nav-link" routerLink="/" [fragment]="sections.gallery" i18n="@@nav.gallery"
+      >Galleria</a
     >
     <a class="nav-link" routerLink="/" [fragment]="sections.location" i18n="@@nav.location"
       >Dove siamo</a
@@ -30,4 +35,5 @@
   </nav>
   <app-language-switch />
   <div class="hidden lg:block"><app-whatsapp-button compact /></div>
+  <app-mobile-menu />
 </header>

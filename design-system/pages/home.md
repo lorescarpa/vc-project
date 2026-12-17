@@ -18,7 +18,7 @@ La prenotazione online non fa parte di questa versione.
 | 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
 | 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
 | 6   | Colazione  | `#colazione` / `#breakfast`   | prodotti locali, in giardino o in sala             | `Sala-colazioni-scaled.jpg`  |
-| 7   | Agrumeto   | `#agrumeto` / `#citrus-grove` | foto della villa, vedi sotto                       | quindici foto di `generali/` |
+| 7   | Galleria   | `#galleria` / `#gallery`      | foto della villa, vedi sotto                       | quindici foto di `generali/` |
 | 7b  | Da sapere  | `#da-sapere` / `#good-to-know`| cinque informazioni brevi, link a Informazioni     | –                            |
 | 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, mappa, tre punti della zona             | –                            |
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
@@ -32,9 +32,14 @@ Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nell
 ## Testata
 
 - Fissa in alto, fondo `canvas`, bordo inferiore `divider`. Alta 64px, 80px da `lg:`.
-- **Telefono:** icona e "Villa Clori" in Federo 24px a sinistra, "IT" ed "EN" a destra. Nessun menu
-  a scomparsa: la pagina si scorre e il menu è ripetuto nel footer.
-- **Da `lg:`** si aggiungono Camere, Comfort, Dove siamo, Informazioni e il pulsante WhatsApp.
+- **Telefono e tablet:** icona e "Villa Clori" in Federo 24px a sinistra; a destra "IT", "EN" e il
+  pulsante burger ("Apri il menu"). Il selettore di lingua resta sempre visibile (decisione 002).
+- Il burger apre il menu a tutto schermo: in alto la stessa riga della testata con la X ("Chiudi il
+  menu"); poi La villa, Camere, Comfort, Galleria, Dove siamo, Contatti e Informazioni in Federo
+  28px; in fondo "Scrivici su WhatsApp" e "Chiama" larghi quanto lo schermo. Mentre è aperto la
+  pagina sotto non scorre e Tab resta nel menu; chiuso, il focus torna sul burger. Gli stessi link
+  sono nel footer.
+- **Da `lg:`** si aggiungono Camere, Comfort, Galleria, Dove siamo, Informazioni e il pulsante WhatsApp.
   Informazioni è sottolineato quando la pagina è aperta (`aria-current`).
 - Il selettore porta alla stessa pagina nell'altra lingua.
 
@@ -140,11 +145,11 @@ Griglia 5 × 2 da `lg:`, due colonne da `sm:`. Su telefono elenco, con l'icona a
 
 I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non starebbero in cinque colonne.
 
-## Benvenuti, colazione, agrumeto: disposizione
+## Benvenuti, colazione, galleria: disposizione
 
 - Telefono: foto, titolo, testo. Da `lg:` foto e testo affiancati, con la foto a sinistra per
   Benvenuti, a destra per Colazione.
-- Agrumeto: tutte le foto di `resources/generali/` tranne `hero-video.jpg`, nell'ordine piscina,
+- Galleria: tutte le foto di `resources/generali/` tranne `hero-video.jpg`, nell'ordine piscina,
   portico, agrumeto, soggiorno, sala colazioni, primo piano e scala, facciata. Fino a `lg:` carosello
   foto di MASTER.md ("Foto 1 di 15").
 - Le foto con il logo della struttura sono tagliate in basso per toglierlo; gli originali restano in
