@@ -171,6 +171,10 @@
         <source>Lingua</source>
         <target>Language</target>
       </trans-unit>
+      <trans-unit id="layout.language.current" datatype="html">
+        <source>Lingua: italiano</source>
+        <target>Language: English</target>
+      </trans-unit>
       <trans-unit id="notFound.title" datatype="html">
         <source>Pagina non trovata</source>
         <target>Page not found</target>

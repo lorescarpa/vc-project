@@ -440,15 +440,18 @@
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
+      <trans-unit id="layout.language.current" datatype="html">
+        <source>Lingua: italiano</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/language-switch.ts</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+      </trans-unit>
       <trans-unit id="layout.language" datatype="html">
         <source>Lingua</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/language-switch.ts</context>
-          <context context-type="linenumber">7</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/language-switch.ts</context>
-          <context context-type="linenumber">7</context>
+          <context context-type="linenumber">68</context>
         </context-group>
       </trans-unit>
       <trans-unit id="menu.open" datatype="html">
