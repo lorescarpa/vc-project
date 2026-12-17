@@ -39,7 +39,7 @@ Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nell
   28px; in fondo "Scrivici su WhatsApp" e "Chiama" larghi quanto lo schermo. Mentre è aperto la
   pagina sotto non scorre e Tab resta nel menu; chiuso, il focus torna sul burger. Gli stessi link
   sono nel footer.
-- **Da `lg:`** si aggiungono Camere, Comfort, Dove siamo, Informazioni e il pulsante WhatsApp.
+- **Da `lg:`** si aggiungono Camere, Comfort, Galleria, Dove siamo, Informazioni e il pulsante WhatsApp.
   Informazioni è sottolineato quando la pagina è aperta (`aria-current`).
 - Il selettore porta alla stessa pagina nell'altra lingua.
 
