@@ -3,10 +3,11 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 import { WhatsappButton } from '../contact/whatsapp-button';
 import { INFO_ROUTE, SECTIONS } from '../pages';
 import { LanguageSwitch } from './language-switch';
+import { MobileMenu } from './mobile-menu';
 
 @Component({
   host: { class: 'sticky top-0 z-20 block border-b border-divider bg-canvas' },
-  imports: [LanguageSwitch, RouterLink, RouterLinkActive, WhatsappButton],
+  imports: [LanguageSwitch, MobileMenu, RouterLink, RouterLinkActive, WhatsappButton],
   selector: 'app-header',
   templateUrl: './header.html',
 })

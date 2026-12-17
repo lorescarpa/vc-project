@@ -77,8 +77,8 @@
           <context context-type="linenumber">140,141</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">32</context>
+          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
+          <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.ask" datatype="html">
@@ -188,10 +188,10 @@
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.intro" datatype="html">
-        <source> Benvenuti a Villa Clori, il tuo b&amp;b di charme situato nel Salento, a Salice Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente. </source>
+        <source> Benvenuti a <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>Villa Clori<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>, il tuo b&amp;b di charme situato nel Salento, a Salice Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">30,34</context>
+          <context context-type="linenumber">30,33</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.welcome.rooms" datatype="html">
@@ -229,7 +229,7 @@
           <context context-type="linenumber">58,59</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="home.grove.photos" datatype="html">
+      <trans-unit id="home.gallery.photos" datatype="html">
         <source>Foto della villa</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
@@ -378,72 +378,14 @@
         <source>Da fornire: dati legali</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.html</context>
-          <context context-type="linenumber">47,49</context>
+          <context context-type="linenumber">44,46</context>
         </context-group>
       </trans-unit>
       <trans-unit id="layout.aiNotice" datatype="html">
         <source> Il video in apertura è un’animazione creata con l’intelligenza artificiale a partire da una foto della villa. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer.html</context>
-          <context context-type="linenumber">51,53</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.info" datatype="html">
-        <source>Informazioni</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">21</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/header.html</context>
-          <context context-type="linenumber">28,31</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.welcome" datatype="html">
-        <source>La villa</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">27</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.rooms" datatype="html">
-        <source>Camere</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">28</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/header.html</context>
-          <context context-type="linenumber">15,16</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.comforts" datatype="html">
-        <source>Comfort</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">29</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/header.html</context>
-          <context context-type="linenumber">17,19</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.grove" datatype="html">
-        <source>Agrumeto</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">30</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.location" datatype="html">
-        <source>Dove siamo</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/footer.ts</context>
-          <context context-type="linenumber">31</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/header.html</context>
-          <context context-type="linenumber">20,23</context>
+          <context context-type="linenumber">48,50</context>
         </context-group>
       </trans-unit>
       <trans-unit id="layout.skip" datatype="html">
@@ -451,14 +393,62 @@
 </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>
-          <context context-type="linenumber">7,9</context>
+          <context context-type="linenumber">7,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="layout.nav" datatype="html">
         <source>Sezioni</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/header.html</context>
-          <context context-type="linenumber">14</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/mobile-menu.ts</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.rooms" datatype="html">
+        <source>Camere</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header.html</context>
+          <context context-type="linenumber">17,18</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.comforts" datatype="html">
+        <source>Comfort</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header.html</context>
+          <context context-type="linenumber">19,21</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.location" datatype="html">
+        <source>Dove siamo</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header.html</context>
+          <context context-type="linenumber">22,25</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.info" datatype="html">
+        <source>Informazioni</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header.html</context>
+          <context context-type="linenumber">30,33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
+          <context context-type="linenumber">20</context>
         </context-group>
       </trans-unit>
       <trans-unit id="layout.language" datatype="html">
@@ -470,6 +460,41 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/language-switch.ts</context>
           <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="menu.open" datatype="html">
+        <source>Apri il menu</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/mobile-menu.ts</context>
+          <context context-type="linenumber">62,63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="menu.label" datatype="html">
+        <source>Menu</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/mobile-menu.ts</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="menu.close" datatype="html">
+        <source>Chiudi il menu</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/mobile-menu.ts</context>
+          <context context-type="linenumber">91,92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.welcome" datatype="html">
+        <source>La villa</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.gallery" datatype="html">
+        <source>Galleria</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
+          <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.title" datatype="html">
@@ -528,8 +553,8 @@
           <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="section.grove" datatype="html">
-        <source>agrumeto</source>
+      <trans-unit id="section.gallery" datatype="html">
+        <source>galleria</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/pages.ts</context>
           <context context-type="linenumber">24</context>
