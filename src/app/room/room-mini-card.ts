@@ -7,7 +7,7 @@ import { roomPath } from '../pages';
 /** Small link to another room, with photo and name: a row on phones, a card from `sm`. */
 @Component({
   host: {
-    class: 'relative flex min-h-18 items-center rounded-lg sm:block',
+    class: 'relative flex min-h-18 items-center rounded-xl p-1 sm:block',
     '[style.background-color]': 'room().wall',
   },
   imports: [NgOptimizedImage, RouterLink],
@@ -15,7 +15,7 @@ import { roomPath } from '../pages';
   template: `
     @let photo = room().photos[0];
     <div
-      class="relative min-h-18 w-26 shrink-0 self-stretch overflow-hidden rounded-l-lg bg-surface-muted sm:aspect-3/2 sm:min-h-0 sm:w-full sm:rounded-t-lg sm:rounded-b-none"
+      class="relative min-h-18 w-26 shrink-0 self-stretch overflow-hidden rounded-lg bg-surface-muted sm:aspect-3/2 sm:min-h-0 sm:w-full"
     >
       <img
         fill

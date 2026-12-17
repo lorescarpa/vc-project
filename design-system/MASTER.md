@@ -117,7 +117,7 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 
 ## Forme e spaziature
 
-- Angoli `rounded-lg` (8px); badge `rounded-full`. Le foto a tutta larghezza non hanno angoli arrotondati.
+- Angoli `rounded-lg` (8px); pulsanti e badge `rounded-full`. Le foto a tutta larghezza non hanno angoli arrotondati.
 - Scala di spaziatura di Tailwind (multipli di 4px); tra elementi vicini `gap-2`–`gap-4`.
 - Tra le sezioni `py-16`, `lg:py-24`.
 - Bersagli cliccabili alti almeno 44px (`min-h-11`), distanti almeno 8px.
@@ -129,8 +129,9 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 | ------------------- | --------------------------------------------------------------- | --------------------------------------------------------------------- |
 | Pulsante principale | fondo `primary`, testo `on-primary`, peso 600, `min-h-12 px-6`  | hover e premuto: `primary-hover`                                      |
 | Pulsante secondario | bordo 1px `primary`, testo `link`, fondo `surface`              | hover e premuto: fondo `surface-muted`                                |
+| Pulsante parete     | fondo `parete`, testo `fg`, nessun bordo, ombra `shadow-md`; solo nelle card camera | hover: fondo un po' più scuro; premuto: più scuro |
 | Link nel testo      | `accent`, sempre sottolineato; `link` sulle pareti              | hover: sottolineatura più spessa                                      |
-| Card camera         | fondo `parete`, foto 3:2 in alto, nome, tipologia, una riga     | tutta cliccabile; hover: nome sottolineato; focus: contorno della card |
+| Card camera         | fondo `parete`; foto alta quanto la card (almeno 3:2), nome in verticale a sinistra; in alto sulla foto tipologia e una riga su sfocatura e `fg` al 75%, che sfumano in 4rem sotto il testo; alla base il pulsante parete "Info" | si apre solo dal pulsante; focus: contorno del pulsante |
 | Carosello camere    | fino a `lg:` card larghe uguali in fila, la successiva si intravede; da `lg:` griglia | scorre col dito o con Tab                                              |
 | Carosello foto      | fino a `lg:` M3 "hero": una foto grande e una striscia della successiva, tutte alte uguali; "Foto 2 di 7" sotto; da `lg:` colonne o galleria con miniature | scorre col dito o con le frecce della tastiera                         |
 | Selettore lingua    | link "IT" ed "EN", `min-h-11 min-w-11`                          | lingua attiva: peso 600, sottolineata, `aria-current="true"`          |

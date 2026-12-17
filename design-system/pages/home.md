@@ -100,25 +100,35 @@ L'ultima frase tornerà a invitare alla prenotazione quando sarà possibile farl
 ## Camere
 
 ```text
-Telefono e tablet           Da lg:
+Telefono e tablet           Da lg:, tutte le righe alte uguali
                             LE CAMERE
-LE CAMERE                   +-----------+-----------+-----------+
-+-----------------+ +--     | foto      | foto      | foto      |
-| foto            | | f     | GIRASOLE →| GLICINE… →| IRIS     →|
-| GIRASOLE      → | | G     +--------+--+-----+-----+--+--------+
-| una riga        | | u     | foto   | foto   | foto   | foto   |
-+-----------------+ +--     | MARG… →| MIMOSA→| PEONIA→| ZAGARA→|
-                            +--------+--------+--------+--------+
+LE CAMERE                   +-------------+-------------+-------------+
++-+---------------+ +-+--   |G| tipologia |G| tipologia |I| tipologia |
+|G| tipologia     | |G| t   |I| foto      |L| foto      |R| foto      |
+|I| foto          | |L| f   |R| [ Info ]  |I| [ Info ]  |I| [ Info ]  |
+|R| [ Info ]      | |I| [   +-------------+-------------+-------------+
++-+---------------+ +-+--   | MARGHERITA  | MIMOSA      | PEONIA      |
+                            +-------------+-------------+-------------+
+                            | ZAGARA      |
+                            +-------------+
 ```
 
-- Card camera di MASTER.md: ognuna sul colore della propria parete, tutta cliccabile.
+- Card camera di MASTER.md: ognuna sul colore della propria parete. Il nome è in verticale a sinistra
+  della foto, come testo e non come link. La foto riempie tutta l'altezza della card anche quando il
+  nome è lungo.
+- In alto sulla foto tipologia e riassunto in testo `canvas`, su una sfocatura e uno scuro `fg` al
+  75%; sotto il testo sfumano a zero in 4rem. Al 75% il testo resta sopra 5,4:1 anche su una foto
+  bianca.
+- Alla base della foto il pulsante "Info" (variante `wall` del pulsante): largo quanto la foto, fondo
+  del colore della parete, testo `fg` (da 9,4:1 a 10,9:1). È l'unico link della card e apre la
+  camera; per gli screen reader si chiama "Info" più il nome della camera.
 - Fino a `lg:`, carosello M3 "uncontained": card della stessa larghezza in una fila che scorre di
   lato. Si vede l'inizio della card successiva: l'82% della larghezza su telefono, il 45% da `sm:`.
   Ogni card si ferma allineata al margine della pagina; la fila arriva fino al bordo del contenitore.
 - Si scorre col dito, senza barra di scorrimento sugli schermi touch. Con Tab si passa da una card
   all'altra e la fila scorre da sola; con `prefers-reduced-motion` lo scorrimento è immediato.
-- Da `lg:`, griglia con tutte le camere: 3 + 4.
-- La freccia accanto al nome indica che la card si apre; è decorativa.
+- Da `lg:`, griglia a 3 colonne (3 + 3 + 1): tutte le righe hanno l'altezza della card più alta,
+  quindi le card sono tutte uguali.
 - Le foto si caricano quando stanno per entrare nello schermo. Se una non si carica resta il
   riquadro `surface-muted` con il testo alternativo.
 
