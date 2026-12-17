@@ -80,6 +80,15 @@ Ogni voce riporta stato, scelta e motivo. Una decisione superata non si cancella
 - **Motivo:** la home resta breve e sul telefono si arriva presto ai contatti; chi ha già deciso
   trova tutto in un indirizzo che si può condividere.
 
+## 012 – Bandiere disegnate nel codice
+
+- **Stato:** accettata, 2026-12-17
+- **Scelta:** le bandiere del selettore di lingua (Italia per l'italiano, Regno Unito per l'inglese)
+  sono SVG scritti nel componente `Flag`, un'eccezione alla decisione 004. Accanto alla bandiera c'è
+  sempre il nome della lingua, o è nel nome del pulsante per gli screen reader.
+- **Motivo:** Lucide e Simple Icons non hanno bandiere; due SVG piccoli evitano una nuova dipendenza.
+  Le bandiere indicano Paesi e non lingue: per questo non sono mai l'unica indicazione.
+
 ## Decisioni aperte
 
 - **Dominio e hosting.** Servono per gli indirizzi assoluti richiesti dai motori di ricerca

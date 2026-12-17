@@ -27,7 +27,7 @@ import { Photo } from '../../data/rooms';
     <!-- Focusable only while it scrolls, so the arrow keys can move it -->
     <ul
       #track
-      class="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-2 overflow-x-auto px-4 motion-safe:scroll-smooth pointer-coarse:[scrollbar-width:none] sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:m-0 lg:block lg:gap-4 lg:overflow-visible lg:p-0"
+      class="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-2 overflow-x-auto px-4 motion-safe:scroll-smooth pointer-coarse:scrollbar-none sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:m-0 lg:block lg:gap-4 lg:overflow-visible lg:p-0"
       [class.lg:hidden]="desktop() === 'gallery'"
       [class.lg:columns-2]="columns() === 2"
       [class.lg:columns-3]="columns() === 3"
@@ -61,7 +61,7 @@ import { Photo } from '../../data/rooms';
         (keydown.arrowright)="show(selected() + 1)"
       >
         <div
-          class="relative mx-auto aspect-3/2 w-[min(100%,calc((100svh-var(--header)-10rem)*3/2))] overflow-hidden rounded-lg bg-surface-muted"
+          class="relative mx-auto aspect-3/2 w-[min(100%,calc((100svh-var(--header)-10rem)*3/2))] overflow-hidden rounded-2xl bg-surface-muted"
         >
           <!-- 3:2, narrower on low screens so that the thumbnails stay in view -->
           <!-- Cross-fade: the old photo stays below until the new one has loaded and faded in -->
@@ -91,7 +91,7 @@ import { Photo } from '../../data/rooms';
           }
           <button
             type="button"
-            class="absolute top-1/2 left-4 z-1 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-surface text-fg shadow-sm hover:bg-surface-muted"
+            class="absolute top-1/2 left-4 z-1 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-surface text-fg shadow-sm hover:bg-secondary-hover"
             aria-label="Foto precedente"
             i18n-aria-label="@@photos.previous"
             (click)="show(selected() - 1)"
@@ -100,7 +100,7 @@ import { Photo } from '../../data/rooms';
           </button>
           <button
             type="button"
-            class="absolute top-1/2 right-4 z-1 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-surface text-fg shadow-sm hover:bg-surface-muted"
+            class="absolute top-1/2 right-4 z-1 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-surface text-fg shadow-sm hover:bg-secondary-hover"
             aria-label="Foto successiva"
             i18n-aria-label="@@photos.next"
             (click)="show(selected() + 1)"

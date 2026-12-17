@@ -9,7 +9,7 @@ import { NgIcon } from '@ng-icons/core';
   host: {
     '[class]': 'variants[variant()]',
     class:
-      'inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-primary px-6 py-2 text-center leading-tight font-semibold transition-colors',
+      'inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-primary px-6 py-2 text-center leading-tight font-semibold transition-colors motion-safe:duration-300 motion-safe:ease-in-out',
   },
   imports: [NgIcon],
   selector: 'a[appButton], button[appButton]',
@@ -22,13 +22,20 @@ import { NgIcon } from '@ng-icons/core';
 })
 export class Button {
   /** `primary` is only for WhatsApp, the main action of the site. */
-  readonly variant = input<'primary' | 'secondary'>('secondary');
+  /**
+   * `wall` is on the colour of a room's wall, which the element sets as its background and as the
+   * colour of the focus outline.
+   */
+  readonly variant = input<'primary' | 'secondary' | 'wall'>('secondary');
   /** SVG source from ng-icons, shown before the label. */
   readonly icon = input<string>();
 
+  /** The focus outline has the colour of the button; on `secondary` the colour of its border. */
   protected readonly variants = {
     primary:
-      'bg-primary text-on-primary hover:border-primary-hover hover:bg-primary-hover active:border-primary-hover active:bg-primary-hover',
-    secondary: 'bg-surface text-link hover:bg-surface-muted active:bg-surface-muted',
+      'bg-primary text-on-primary focus-visible:outline-primary hover:border-primary-hover hover:bg-primary-hover active:border-primary-hover active:bg-primary-hover',
+    secondary:
+      'bg-surface text-link focus-visible:outline-primary hover:bg-secondary-hover active:bg-secondary-hover hover:brightness-95 active:brightness-90',
+    wall: 'border-transparent text-fg hover:brightness-95 active:brightness-90',
   };
 }

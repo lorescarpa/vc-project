@@ -117,7 +117,7 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 
 ## Forme e spaziature
 
-- Angoli `rounded-lg` (8px); badge `rounded-full`. Le foto a tutta larghezza non hanno angoli arrotondati.
+- Angoli `rounded-lg` (8px); pulsanti e badge `rounded-full`. Le foto a tutta larghezza non hanno angoli arrotondati.
 - Scala di spaziatura di Tailwind (multipli di 4px); tra elementi vicini `gap-2`–`gap-4`.
 - Tra le sezioni `py-16`, `lg:py-24`.
 - Bersagli cliccabili alti almeno 44px (`min-h-11`), distanti almeno 8px.
@@ -129,11 +129,12 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 | ------------------- | --------------------------------------------------------------- | --------------------------------------------------------------------- |
 | Pulsante principale | fondo `primary`, testo `on-primary`, peso 600, `min-h-12 px-6`  | hover e premuto: `primary-hover`                                      |
 | Pulsante secondario | bordo 1px `primary`, testo `link`, fondo `surface`              | hover e premuto: fondo `surface-muted`                                |
+| Pulsante parete     | fondo `parete`, testo `fg`, nessun bordo, ombra `shadow-md`; solo nelle card camera | hover: fondo un po' più scuro; premuto: più scuro |
 | Link nel testo      | `accent`, sempre sottolineato; `link` sulle pareti              | hover: sottolineatura più spessa                                      |
-| Card camera         | fondo `parete`, foto 3:2 in alto, nome, tipologia, una riga     | tutta cliccabile; hover: nome sottolineato; focus: contorno della card |
+| Card camera         | fondo `parete`; foto alta quanto la card (almeno 3:2), nome in verticale a sinistra; in alto sulla foto tipologia e una riga su sfocatura e `fg` al 75%, che sfumano in 4rem sotto il testo; alla base il pulsante parete "Info" | si apre solo dal pulsante; focus: contorno del pulsante |
 | Carosello camere    | fino a `lg:` card larghe uguali in fila, la successiva si intravede; da `lg:` griglia | scorre col dito o con Tab                                              |
 | Carosello foto      | fino a `lg:` M3 "hero": una foto grande e una striscia della successiva, tutte alte uguali; "Foto 2 di 7" sotto; da `lg:` colonne o galleria con miniature | scorre col dito o con le frecce della tastiera                         |
-| Selettore lingua    | link "IT" ed "EN", `min-h-11 min-w-11`                          | lingua attiva: peso 600, sottolineata, `aria-current="true"`          |
+| Selettore lingua    | pulsante rotondo 44px con la bandiera tonda (28px) della lingua attuale; apre un elenco a comparsa (fondo `surface`, bordo `divider`, `shadow-md`) con bandiera e nome di ogni lingua | elenco sotto il pulsante, sopra se manca spazio; si chiude con Esc o toccando fuori; lingua attiva: peso 600, spunta `accent`, `aria-current="true"` |
 | Voce di servizio    | icona Lucide `accent` 28px, titolo in peso 600, testo `fg`      | non interattiva                                                       |
 | Barra contatti      | fissa in basso su telefono, fondo `surface`, bordo `divider`    | vedi [home](pages/home.md) e [camera](pages/camera.md)                 |
 | Menu del telefono   | fino a `lg:`: pulsante burger 44px nella testata; menu a tutto schermo, fondo `canvas`, link in Federo 28px maiuscolo, WhatsApp e Chiama larghi quanto lo schermo in fondo | si chiude con la X, Esc, un link o cambiando pagina; link attuale sottolineato |
@@ -142,7 +143,8 @@ Nella card il link è solo il nome della camera, esteso a tutta la superficie: c
 sente "Iris", non l'intero contenuto.
 I comportamenti complessi vengono da Angular Primitives, l'aspetto da questi token. Fa eccezione il menu
 del telefono: usa l'elemento `<dialog>` del browser, che con `showModal()` tiene il focus dentro, si
-chiude con Esc e rende inerte la pagina sotto senza bisogno di librerie.
+chiude con Esc e rende inerte la pagina sotto senza bisogno di librerie. Anche l'elenco del selettore
+di lingua usa il browser: è un `popover`, posizionato sotto il pulsante con l'ancoraggio CSS.
 I pulsanti che aprono WhatsApp o il telefono sono link (`<a>`), non `button`.
 
 ## Foto
