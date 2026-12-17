@@ -14,18 +14,25 @@
     <span class="font-heading text-2xl leading-none whitespace-nowrap uppercase">Villa Clori</span>
   </a>
   <nav class="hidden gap-6 lg:flex" aria-label="Sezioni" i18n-aria-label="@@layout.nav">
-    <a class="nav-link" routerLink="/" [fragment]="sections.rooms" i18n="@@nav.rooms">Camere</a>
-    <a class="nav-link" routerLink="/" [fragment]="sections.comforts" i18n="@@nav.comforts"
+    <a class="nav-link link-underline" routerLink="/" [fragment]="sections.rooms" i18n="@@nav.rooms"
+      >Camere</a
+    >
+    <a
+      class="nav-link link-underline"
+      routerLink="/"
+      [fragment]="sections.comforts"
+      i18n="@@nav.comforts"
       >Comfort</a
     >
-    <a class="nav-link" routerLink="/" [fragment]="sections.gallery" i18n="@@nav.gallery"
-      >Galleria</a
-    >
-    <a class="nav-link" routerLink="/" [fragment]="sections.location" i18n="@@nav.location"
+    <a
+      class="nav-link link-underline"
+      routerLink="/"
+      [fragment]="sections.location"
+      i18n="@@nav.location"
       >Dove siamo</a
     >
     <a
-      class="nav-link aria-[current]:underline aria-[current]:decoration-2"
+      class="nav-link link-underline aria-[current]:font-bold aria-[current]:text-accent aria-[current]:decoration-2"
       routerLinkActive
       ariaCurrentWhenActive="page"
       i18n="@@nav.info"

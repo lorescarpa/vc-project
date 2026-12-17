@@ -6,22 +6,22 @@
 @theme {
   /* Disable Tailwind's default palette: components can only use these colours */
   --color-*: initial;
-  --color-canvas: #f2e8ea;
-  --color-surface: #f2e8ea;
+  --color-canvas: #f7ede3;
+  --color-surface: #f7ede3;
   --color-surface-muted: #fbf6ec;
   --color-fg: #2e2a25;
   --color-fg-muted: #655c50;
-  --color-primary: #8f5600;
-  --color-primary-hover: #744500;
-  --color-on-primary: #f2e8ea;
-  --color-link: #744500;
+  --color-primary: #9c5b4b;
+  --color-primary-hover: #795148;
+  --color-on-primary: #f7ede3;
+  --color-link: #795148;
   --color-accent: #3f666e;
   --color-ornament: #c0a048;
   --color-danger: #a3261f;
   --color-success: #2f6b3c;
   --color-warning: #8a4a00;
   --color-info: #2f5f8a;
-  --color-ring: #8f5600;
+  --color-ring: #795148;
   --color-input-border: #8c7f6d;
   --color-divider: #e6dccb;
 
@@ -89,12 +89,16 @@
 }
 
 @utility nav-link {
-  @apply inline-flex min-h-11 items-center underline-offset-4 hover:underline;
+  @apply inline-flex min-h-11 items-center hover:text-accent transition-all duration-300 ease-out;
+}
+
+@utility link-underline {
+    @apply relative after:content-[''] after:absolute after:left-0 after:bottom-3 after:w-full after:h-0.5 after:bg-current after:scale-x-0 after:origin-center after:transition-all after:duration-300 after:ease-out hover:after:scale-x-100;
 }
 
 /* Link inside or next to running text */
 @utility inline-link {
-  @apply text-link underline underline-offset-4 hover:decoration-2;
+  @apply text-accent underline underline-offset-2 hover:decoration-2;
 }
 
 /* Extends a link to the whole card, which must be `relative` */

@@ -14,7 +14,6 @@ export const SITE_LINKS: SiteLink[] = [
   { label: $localize`:@@nav.welcome:La villa`, route: '/', fragment: SECTIONS.welcome },
   { label: $localize`:@@nav.rooms:Camere`, route: '/', fragment: SECTIONS.rooms },
   { label: $localize`:@@nav.comforts:Comfort`, route: '/', fragment: SECTIONS.comforts },
-  { label: $localize`:@@nav.gallery:Galleria`, route: '/', fragment: SECTIONS.gallery },
   { label: $localize`:@@nav.location:Dove siamo`, route: '/', fragment: SECTIONS.location },
   { label: $localize`:@@contact.title:Contatti`, route: '/', fragment: SECTIONS.contacts },
   { label: $localize`:@@nav.info:Informazioni`, route: '/' + INFO_ROUTE },

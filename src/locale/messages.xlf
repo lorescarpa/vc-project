@@ -74,11 +74,11 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">140,141</context>
+          <context context-type="linenumber">133,134</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/site-links.ts</context>
-          <context context-type="linenumber">19</context>
+          <context context-type="linenumber">18</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.ask" datatype="html">
@@ -176,92 +176,67 @@
           <context context-type="linenumber">10,12</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="home.welcome.photo" datatype="html">
-        <source>Sala bianca con soffitto a volta, tavoli bianchi e pavimento in cotto</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">25,26</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/data/villa-photos.ts</context>
-          <context context-type="linenumber">70</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="home.welcome.intro" datatype="html">
         <source> Benvenuti a <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>Villa Clori<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>, il tuo b&amp;b di charme situato nel Salento, a Salice Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità, ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">30,33</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="home.welcome.rooms" datatype="html">
-        <source> Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche. </source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">35,40</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="home.welcome.breakfast" datatype="html">
-        <source> Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio privato e la piscina. </source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">41,45</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="home.welcome.salento" datatype="html">
-        <source> Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare, arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno! </source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">46,50</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="home.rooms.title" datatype="html">
-        <source>Le camere</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">53,54</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="home.comforts.title" datatype="html">
-        <source>Comfort</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">58,59</context>
+          <context context-type="linenumber">20,24</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.gallery.photos" datatype="html">
         <source>Foto della villa</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">80,81</context>
+          <context context-type="linenumber">27,28</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="home.facts.title" datatype="html">
-        <source>Da sapere</source>
+      <trans-unit id="home.welcome.rooms" datatype="html">
+        <source> Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">88,89</context>
+          <context context-type="linenumber">35,39</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="home.facts.more" datatype="html">
-        <source>Tutte le informazioni</source>
+      <trans-unit id="home.welcome.breakfast" datatype="html">
+        <source> Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio privato e la piscina. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">98,99</context>
+          <context context-type="linenumber">42,46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.welcome.salento" datatype="html">
+        <source> Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare, arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno! </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">47,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.rooms.title" datatype="html">
+        <source>Le camere</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.comforts.title" datatype="html">
+        <source>Comfort</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">60,61</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.location.title" datatype="html">
         <source>Dove siamo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">104,105</context>
+          <context context-type="linenumber">81,82</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.location.map" datatype="html">
         <source>Apri in Google Maps</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">119,121</context>
+          <context context-type="linenumber">96,98</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/info/info-page.html</context>
@@ -272,14 +247,28 @@
         <source>Dintorni, ristoranti e come arrivare</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">130,131</context>
+          <context context-type="linenumber">107,108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.facts.title" datatype="html">
+        <source>Da sapere</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">113,114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.facts.more" datatype="html">
+        <source>Tutte le informazioni</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/home/home.html</context>
+          <context context-type="linenumber">123,124</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.text" datatype="html">
         <source> Per disponibilità e prezzi scrivici o chiamaci. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">142,144</context>
+          <context context-type="linenumber">135,137</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/info/info-page.html</context>
@@ -290,25 +279,25 @@
         <source>Da fornire: numero</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">153,155</context>
+          <context context-type="linenumber">146,148</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">165,167</context>
+          <context context-type="linenumber">158,160</context>
         </context-group>
       </trans-unit>
       <trans-unit id="contact.phone" datatype="html">
         <source>Telefono</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">158,159</context>
+          <context context-type="linenumber">151,152</context>
         </context-group>
       </trans-unit>
       <trans-unit id="todo.email" datatype="html">
         <source>Da fornire: indirizzo email</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/home/home.html</context>
-          <context context-type="linenumber">175,177</context>
+          <context context-type="linenumber">168,170</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.title" datatype="html">
@@ -437,7 +426,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/site-links.ts</context>
-          <context context-type="linenumber">18</context>
+          <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.info" datatype="html">
@@ -448,7 +437,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/site-links.ts</context>
-          <context context-type="linenumber">20</context>
+          <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="layout.language" datatype="html">
@@ -488,13 +477,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/site-links.ts</context>
           <context context-type="linenumber">14</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.gallery" datatype="html">
-        <source>Galleria</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/site-links.ts</context>
-          <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.title" datatype="html">
@@ -553,32 +535,25 @@
           <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="section.gallery" datatype="html">
-        <source>galleria</source>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/pages.ts</context>
-          <context context-type="linenumber">24</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="section.facts" datatype="html">
         <source>da-sapere</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/pages.ts</context>
-          <context context-type="linenumber">25</context>
+          <context context-type="linenumber">24</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.location" datatype="html">
         <source>dove-siamo</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/pages.ts</context>
-          <context context-type="linenumber">26</context>
+          <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.contacts" datatype="html">
         <source>contatti</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/pages.ts</context>
-          <context context-type="linenumber">27</context>
+          <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photos.counter" datatype="html">
@@ -991,371 +966,378 @@
         <source>Check-in</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">21</context>
+          <context context-type="linenumber">22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.checkIn.value" datatype="html">
         <source>dalle 15:00</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">22</context>
+          <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.checkOut" datatype="html">
         <source>Check-out</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">25</context>
+          <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.checkOut.value" datatype="html">
         <source>entro le 11:00</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">26</context>
+          <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.breakfast" datatype="html">
         <source>Colazione</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">29</context>
+          <context context-type="linenumber">30</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.breakfast.value" datatype="html">
         <source>a buffet, dalle 8:30 alle 10:00</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">30</context>
+          <context context-type="linenumber">31</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pool" datatype="html">
         <source>Piscina</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">33</context>
+          <context context-type="linenumber">34</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pool.value" datatype="html">
         <source>da maggio a ottobre, dalle 10:00 alle 19:00</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">34</context>
+          <context context-type="linenumber">35</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pets" datatype="html">
         <source>Animali</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">37</context>
+          <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pets.value" datatype="html">
         <source>cani e gatti, senza costi aggiuntivi</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">38</context>
+          <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.arrival.title" datatype="html">
         <source>Arrivo e partenza</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">52</context>
+          <context context-type="linenumber">53</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.arrival.checkIn" datatype="html">
         <source>Check-in dalle 15:00, a qualsiasi ora.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">54</context>
+          <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.arrival.checkOut" datatype="html">
         <source>Check-out entro le 11:00.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">55</context>
+          <context context-type="linenumber">56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.arrival.reception" datatype="html">
         <source>La reception è aperta tutti i giorni dalle 8:00 alle 20:00.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">56</context>
+          <context context-type="linenumber">57</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.arrival.documents" datatype="html">
         <source>All’arrivo servono i documenti d’identità di tutti gli ospiti, minori compresi, che devono essere presenti.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">57</context>
+          <context context-type="linenumber">58</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.arrival.deposit" datatype="html">
         <source>Per eventuali spese extra chiediamo una carta di credito o di debito, oppure un deposito in contanti.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">58</context>
+          <context context-type="linenumber">59</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.breakfast.title" datatype="html">
         <source>Colazione</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">63</context>
+          <context context-type="linenumber">64</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.breakfast.time" datatype="html">
         <source>A buffet, inclusa nel prezzo, tutti i giorni dalle 8:30 alle 10:00.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">65</context>
+          <context context-type="linenumber">66</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.breakfast.place" datatype="html">
         <source>Con prodotti tipici locali, da gustare in sala o in giardino.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">66</context>
+          <context context-type="linenumber">67</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pool.title" datatype="html">
         <source>Piscina</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">71</context>
+          <context context-type="linenumber">72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pool.season" datatype="html">
         <source>All’aperto, aperta da maggio a ottobre, dalle 10:00 alle 19:00.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">73</context>
+          <context context-type="linenumber">74</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pool.kids" datatype="html">
         <source>C’è una vasca per bambini.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">74</context>
+          <context context-type="linenumber">75</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pool.loungers" datatype="html">
         <source>Lettini e ombrelloni sono a disposizione degli ospiti.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">75</context>
+          <context context-type="linenumber">76</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.spaces.title" datatype="html">
         <source>Spazi comuni</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">80</context>
+          <context context-type="linenumber">81</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.spaces.garden" datatype="html">
         <source>Giardino con agrumeto, area picnic e terrazza.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">82</context>
+          <context context-type="linenumber">83</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.spaces.hall" datatype="html">
         <source>Hall con camino e TV negli spazi comuni.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">83</context>
+          <context context-type="linenumber">84</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.spaces.smoking" datatype="html">
         <source>Area fumatori.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">84</context>
+          <context context-type="linenumber">85</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.spaces.luggage" datatype="html">
         <source>Deposito bagagli.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">85</context>
+          <context context-type="linenumber">86</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.spaces.stairs" datatype="html">
         <source>La villa non ha ascensore.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">86</context>
+          <context context-type="linenumber">87</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="info.parking.title" datatype="html">
-        <source>Wi-Fi e parcheggio</source>
+      <trans-unit id="info.wifi.title" datatype="html">
+        <source>Wi-Fi</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">91</context>
+          <context context-type="linenumber">92</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="info.parking.wifi" datatype="html">
+      <trans-unit id="info.wifi.text" datatype="html">
         <source>Wi-Fi gratuito in camera e negli spazi comuni, oltre 25 Mbps.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">93</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="info.parking.title" datatype="html">
+        <source>Parcheggio</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/info.ts</context>
+          <context context-type="linenumber">99</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.parking.free" datatype="html">
         <source>Parcheggio gratuito all’aperto dentro la proprietà; c’è posto anche lungo la strada.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">94</context>
+          <context context-type="linenumber">101</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pets.title" datatype="html">
         <source>Animali</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">99</context>
+          <context context-type="linenumber">106</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pets.allowed" datatype="html">
         <source>Cani e gatti sono i benvenuti, senza costi aggiuntivi.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">101</context>
+          <context context-type="linenumber">108</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.pets.service" datatype="html">
         <source>Gli animali di assistenza sono sempre ammessi.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">102</context>
+          <context context-type="linenumber">109</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.payment.title" datatype="html">
         <source>Pagamenti</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">107</context>
+          <context context-type="linenumber">114</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.payment.methods" datatype="html">
         <source>Accettiamo contanti e carte di credito e di debito Visa e Mastercard.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">109</context>
+          <context context-type="linenumber">116</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.extra.title" datatype="html">
         <source>Ospiti in più</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">114</context>
+          <context context-type="linenumber">121</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.extra.guests" datatype="html">
         <source>Per gli ospiti in più può esserci un supplemento: chiedici il prezzo quando scrivi.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">116</context>
+          <context context-type="linenumber">123</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.byCar" datatype="html">
         <source><x id="minutes" equiv-text="minutes"/> min in auto</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">127</context>
+          <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.byCarKm" datatype="html">
         <source><x id="minutes" equiv-text="minutes"/> min in auto, <x id="km" equiv-text="km"/> km</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">129</context>
+          <context context-type="linenumber">136</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.area.sea.title" datatype="html">
         <source>Il mare</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">134</context>
+          <context context-type="linenumber">141</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.area.sea.text" datatype="html">
         <source>La costa ionica è a circa 15 minuti d’auto. Porto Cesareo e Torre Lapillo, con la sabbia chiara e l’acqua bassa, sono da questa parte.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">135</context>
+          <context context-type="linenumber">142</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.area.wine.title" datatype="html">
         <source>Le cantine</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">138</context>
+          <context context-type="linenumber">145</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.area.wine.text" datatype="html">
         <source>Salice Salentino dà il nome a una DOC. Qui il Negroamaro si beve dove nasce.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">139</context>
+          <context context-type="linenumber">146</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.area.lecce.title" datatype="html">
         <source>Lecce</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">142</context>
+          <context context-type="linenumber">149</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.area.lecce.text" datatype="html">
         <source>Il barocco in pietra leccese, da vedere la sera, quando la luce scalda le facciate.</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">143</context>
+          <context context-type="linenumber">150</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.nearby.vincent" datatype="html">
         <source>Vincent City, la casa dell’artista Vincent Brunetti</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">152</context>
+          <context context-type="linenumber">159</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.travel.saliceVeglie" datatype="html">
         <source>Stazione di Salice-Veglie</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">168</context>
+          <context context-type="linenumber">175</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.travel.novoli" datatype="html">
         <source>Stazione di Novoli</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">169</context>
+          <context context-type="linenumber">176</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.travel.campi" datatype="html">
         <source>Stazione di Campi Salentina</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">171</context>
+          <context context-type="linenumber">178</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.travel.campi.time" datatype="html">
         <source>27 min a piedi</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">172</context>
+          <context context-type="linenumber">179</context>
         </context-group>
       </trans-unit>
       <trans-unit id="info.travel.airport" datatype="html">
         <source>Aeroporto di Brindisi (BDS)</source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/info.ts</context>
-          <context context-type="linenumber">174</context>
+          <context context-type="linenumber">181</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.airConditioning" datatype="html">
@@ -1834,6 +1816,13 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/data/villa-photos.ts</context>
           <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="home.welcome.photo" datatype="html">
+        <source>Sala bianca con soffitto a volta, tavoli bianchi e pavimento in cotto</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/data/villa-photos.ts</context>
+          <context context-type="linenumber">70</context>
         </context-group>
       </trans-unit>
       <trans-unit id="photo.PrimoPiano" datatype="html">

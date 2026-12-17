@@ -13,39 +13,43 @@
 </section>
 
 <section
-  class="mx-auto grid max-w-6xl gap-6 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-start lg:gap-16 lg:py-24"
+  class="flex flex-col mx-auto max-w-6xl gap-8 px-4 py-16 sm:px-6 lg:items-start lg:gap-16 lg:py-24"
   [id]="sections.welcome"
 >
-  <img
-    class="aspect-3/2 h-auto w-full rounded-lg bg-surface-muted object-cover"
-    ngSrc="generali/Sala-colazioni3-scaled"
-    width="2560"
-    height="1707"
-    sizes="(min-width: 72rem) 33rem, (min-width: 64rem) 50vw, 100vw"
-    alt="Sala bianca con soffitto a volta, tavoli bianchi e pavimento in cotto"
-    i18n-alt="@@home.welcome.photo"
-  />
-  <div class="max-w-prose space-y-4">
-    <p class="text-lg lg:text-xl" i18n="@@home.welcome.intro">
+  <div class="w-full flex justify-center items-center">
+    <p class="text-lg lg:text-xl text-center max-w-prose" i18n="@@home.welcome.intro">
       Benvenuti a <strong>Villa Clori</strong>, il tuo b&b di charme situato nel Salento, a Salice
       Salentino. Qui potrai vivere un’esperienza unica, immerso nella natura e nella tranquillità,
       ma senza rinunciare a tutti i comfort di una struttura moderna e accogliente.
     </p>
-    <p i18n="@@home.welcome.rooms">
-      Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di aria
-      condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali per
-      coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o gruppi
-      di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e romantiche.
-    </p>
-    <p i18n="@@home.welcome.breakfast">
-      Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel
-      giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio
-      privato e la piscina.
-    </p>
-    <p i18n="@@home.welcome.salento">
-      Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare,
-      arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno!
-    </p>
+  </div>
+  <div class="w-full flex flex-col gap-6 lg:flex-row lg:gap-8">
+    <div class="w-full flex-2">
+      <app-photo-carousel
+        label="Foto della villa"
+        i18n-label="@@home.gallery.photos"
+        desktop="gallery"
+        [photos]="villaPhotos"
+      />
+    </div>
+    <div class="flex-1 space-y-4 max-w-prose">
+      <p i18n="@@home.welcome.rooms">
+        Villa Clori dispone di quattro tipologie di camere, tutte arredate con gusto e dotate di
+        aria condizionata, wi-fi, tv e bagno privato. Potrai scegliere tra le Classic Room, ideali
+        per coppie o viaggiatori solitari, le Suite Family, spaziose e confortevoli per famiglie o
+        gruppi di amici, le Superior Room, eleganti e raffinate, e le Deluxe Suite, lussuose e
+        romantiche.
+      </p>
+      <p i18n="@@home.welcome.breakfast">
+        Ogni mattina ti aspetta una ricca colazione a base di prodotti tipici locali, da gustare nel
+        giardino o in sala. Inoltre, potrai usufruire dei servizi aggiuntivi come il parcheggio
+        privato e la piscina.
+      </p>
+      <p i18n="@@home.welcome.salento">
+        Villa Clori è il punto di partenza ideale per scoprire le bellezze del Salento, tra mare,
+        arte, cultura e gastronomia. Scrivici e organizza la tua vacanza da sogno!
+      </p>
+    </div>
   </div>
 </section>
 
@@ -73,31 +77,6 @@
       </li>
     }
   </ul>
-</section>
-
-<section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:pb-24" [id]="sections.gallery">
-  <app-photo-carousel
-    label="Foto della villa"
-    i18n-label="@@home.gallery.photos"
-    desktop="gallery"
-    [photos]="villaPhotos"
-  />
-</section>
-
-<section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24" [id]="sections.facts">
-  <h2 class="mb-6" i18n="@@home.facts.title">Da sapere</h2>
-  <dl class="grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-5">
-    @for (fact of facts; track fact.label) {
-      <div class="border-t border-divider pt-3">
-        <dt class="font-semibold">{{ fact.label }}</dt>
-        <dd class="mt-1">{{ fact.value }}</dd>
-      </div>
-    }
-  </dl>
-  <a class="inline-link mt-6 inline-flex min-h-11 items-center gap-2" [routerLink]="infoRoute">
-    <span i18n="@@home.facts.more">Tutte le informazioni</span>
-    <ng-icon size="1.25em" aria-hidden="true" [svg]="arrow" />
-  </a>
 </section>
 
 <section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 lg:pt-24" [id]="sections.location">
@@ -128,6 +107,22 @@
   </div>
   <a class="inline-link mt-6 inline-flex min-h-11 items-center gap-2" [routerLink]="infoRoute">
     <span i18n="@@home.location.more">Dintorni, ristoranti e come arrivare</span>
+    <ng-icon size="1.25em" aria-hidden="true" [svg]="arrow" />
+  </a>
+</section>
+
+<section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 lg:pt-24" [id]="sections.facts">
+  <h2 class="mb-6" i18n="@@home.facts.title">Da sapere</h2>
+  <dl class="grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-5">
+    @for (fact of facts; track fact.label) {
+      <div class="border-t border-divider pt-3">
+        <dt class="font-semibold">{{ fact.label }}</dt>
+        <dd class="mt-1">{{ fact.value }}</dd>
+      </div>
+    }
+  </dl>
+  <a class="inline-link mt-6 inline-flex min-h-11 items-center gap-2" [routerLink]="infoRoute">
+    <span i18n="@@home.facts.more">Tutte le informazioni</span>
     <ng-icon size="1.25em" aria-hidden="true" [svg]="arrow" />
   </a>
 </section>
