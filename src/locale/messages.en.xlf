@@ -154,10 +154,6 @@
         <source>Comfort</source>
         <target>Comforts</target>
       </trans-unit>
-      <trans-unit id="nav.gallery" datatype="html">
-        <source>Galleria</source>
-        <target>Gallery</target>
-      </trans-unit>
       <trans-unit id="nav.location" datatype="html">
         <source>Dove siamo</source>
         <target>Location</target>
@@ -206,10 +202,6 @@
       <trans-unit id="section.breakfast" datatype="html">
         <source>colazione</source>
         <target>breakfast</target>
-      </trans-unit>
-      <trans-unit id="section.gallery" datatype="html">
-        <source>galleria</source>
-        <target>gallery</target>
       </trans-unit>
       <trans-unit id="section.location" datatype="html">
         <source>dove-siamo</source>
@@ -784,10 +776,14 @@
         <target>The villa has no lift.</target>
       </trans-unit>
       <trans-unit id="info.parking.title" datatype="html">
-        <source>Wi-Fi e parcheggio</source>
-        <target>Wi-Fi and parking</target>
+        <source>Parcheggio</source>
+        <target>Parking</target>
       </trans-unit>
-      <trans-unit id="info.parking.wifi" datatype="html">
+      <trans-unit id="info.wifi.title" datatype="html">
+        <source>Wi-Fi</source>
+        <target>Wi-Fi</target>
+      </trans-unit>
+      <trans-unit id="info.wifi.text" datatype="html">
         <source>Wi-Fi gratuito in camera e negli spazi comuni, oltre 25 Mbps.</source>
         <target>Free Wi-Fi in the rooms and shared spaces, over 25 Mbps.</target>
       </trans-unit>

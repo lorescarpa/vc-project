@@ -1,4 +1,3 @@
-import { NgOptimizedImage } from '@angular/common';
 import { Component } from '@angular/core';
 import { NgIcon } from '@ng-icons/core';
 import { RouterLink } from '@angular/router';
@@ -28,7 +27,6 @@ import { RoomCarousel } from '../room/room-carousel';
     HeroVideo,
     HeroWords,
     NgIcon,
-    NgOptimizedImage,
     PhotoCarousel,
     RoomCarousel,
     RouterLink,

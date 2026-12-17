@@ -14,15 +14,14 @@ La prenotazione online non fa parte di questa versione.
 | --- | ---------- | ----------------------------- | -------------------------------------------------- | ---------------------------- |
 | 1   | Testata    | –                             | logo, menu (da `lg:`), lingua, WhatsApp (da `lg:`) | `Icona.png`                  |
 | 2   | Hero       | –                             | nome, sottotitolo, tre parole animate              | video, vedi sotto            |
-| 3   | Benvenuti  | `#benvenuti` / `#welcome`     | testo di presentazione                             | `Sala-colazioni3-scaled.jpg` |
+| 3   | Benvenuti  | `#benvenuti` / `#welcome`     | presentazione e foto della villa, vedi sotto       | quindici foto di `generali/` |
 | 4   | Camere     | `#camere` / `#rooms`          | sette card                                         | `resources/camere/`          |
 | 5   | Comfort    | `#comfort` / `#comforts`      | dieci voci con icona                               | –                            |
 | 6   | Colazione  | `#colazione` / `#breakfast`   | prodotti locali, in giardino o in sala             | `Sala-colazioni-scaled.jpg`  |
-| 7   | Galleria   | `#galleria` / `#gallery`      | foto della villa, vedi sotto                       | quindici foto di `generali/` |
-| 7b  | Da sapere  | `#da-sapere` / `#good-to-know`| cinque informazioni brevi, link a Informazioni     | –                            |
-| 8   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, mappa, tre punti della zona             | –                            |
+| 7   | Dove siamo | `#dove-siamo` / `#location`   | indirizzo, mappa, tre punti della zona             | –                            |
+| 8   | Da sapere  | `#da-sapere` / `#good-to-know`| cinque informazioni brevi, link a Informazioni     | –                            |
 | 9   | Contatti   | `#contatti` / `#contact`      | WhatsApp, telefono, email                          | –                            |
-| 10  | Footer     | –                             | menu, lingua, social, CIN, Privacy, nota sull'IA   | `Logo-colored.png`           |
+| 10  | Footer     | –                             | fondo `primary-hover`; menu, lingua, social, CIN, Privacy, nota sull'IA | `logo-w.png` |
 
 La sezione Colazione è nascosta per ora, quindi non compare nei menu. Gli orari della colazione sono
 nei Comfort, in Da sapere e nella pagina [Informazioni](informazioni.md).
@@ -35,11 +34,12 @@ Un solo `h1` (hero); ogni sezione da 3 a 9 ha un `h2`; il nome della camera nell
 - **Telefono e tablet:** icona e "Villa Clori" in Federo 24px a sinistra; a destra "IT", "EN" e il
   pulsante burger ("Apri il menu"). Il selettore di lingua resta sempre visibile (decisione 002).
 - Il burger apre il menu a tutto schermo: in alto la stessa riga della testata con la X ("Chiudi il
-  menu"); poi La villa, Camere, Comfort, Galleria, Dove siamo, Contatti e Informazioni in Federo
+  menu"); poi La villa, Camere, Comfort, Dove siamo, Contatti e Informazioni in Federo
   28px; in fondo "Scrivici su WhatsApp" e "Chiama" larghi quanto lo schermo. Mentre è aperto la
   pagina sotto non scorre e Tab resta nel menu; chiuso, il focus torna sul burger. Gli stessi link
   sono nel footer.
-- **Da `lg:`** si aggiungono Camere, Comfort, Galleria, Dove siamo, Informazioni e il pulsante WhatsApp.
+- **Da `lg:`** si aggiungono Camere, Comfort, Dove siamo, Informazioni e il pulsante WhatsApp.
+  Le foto della villa sono dentro Benvenuti, quindi non hanno un link proprio.
   Informazioni è sottolineato quando la pagina è aperta (`aria-current`).
 - Il selettore porta alla stessa pagina nell'altra lingua.
 
@@ -147,15 +147,17 @@ I titoli sono etichette (Source Sans 3, peso 600), non `h3`: in Federo non stare
 
 ## Benvenuti, colazione, galleria: disposizione
 
-- Telefono: foto, titolo, testo. Da `lg:` foto e testo affiancati, con la foto a sinistra per
-  Benvenuti, a destra per Colazione.
+- Benvenuti: in alto il primo paragrafo, centrato. Sotto la galleria della villa e gli altri tre
+  paragrafi: uno sopra l'altro sul telefono; da `lg:` affiancati, con la galleria larga il doppio del
+  testo.
+- Colazione: foto, titolo, testo; da `lg:` foto a destra del testo.
 - Galleria: tutte le foto di `resources/generali/` tranne `hero-video.jpg`, nell'ordine piscina,
   portico, agrumeto, soggiorno, sala colazioni, primo piano e scala, facciata. Fino a `lg:` carosello
   foto di MASTER.md ("Foto 1 di 15").
 - Le foto con il logo della struttura sono tagliate in basso per toglierlo; gli originali restano in
   `resources/generali/originali/`, fuori dal sito e da git. Alcune foto sono larghe solo 1200px.
-- Da `lg:` galleria: una foto grande in 3:2, larga quanto la pagina ma più stretta sugli schermi
-  bassi, così le miniature restano in vista; le foto di altra forma sono intere su fondo
+- Da `lg:` galleria: una foto grande in 3:2, larga quanto la sua colonna ma più stretta sugli
+  schermi bassi, così le miniature restano in vista; le foto di altra forma sono intere su fondo
   `surface-muted`. Ai lati due pulsanti rotondi da 48px, fondo `surface` ("Foto precedente",
   "Foto successiva"); dopo l'ultima si torna alla prima. Sotto "Foto 1 di 7" e una fila con le
   miniature di tutte le foto: quella mostrata è piena con un contorno `primary`, le altre più

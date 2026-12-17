@@ -40,29 +40,32 @@ Il contrasto è misurato su `canvas`, salvo dove indicato.
 
 | Token           | Valore    | Uso                                            | Contrasto           |
 | --------------- | --------- | ---------------------------------------------- | ------------------- |
-| `canvas`        | `#F2E8EA` | sfondo della pagina                            | –                   |
-| `surface`       | `#F2E8EA` | pulsante secondario, barra contatti            | –                   |
+| `canvas`        | `#F7EDE3` | sfondo della pagina                            | –                   |
+| `surface`       | `#F7EDE3` | pulsante secondario, barra contatti            | –                   |
 | `surface-muted` | `#FBF6EC` | hover, riquadri interni, attesa delle foto     | –                   |
-| `fg`            | `#2E2A25` | testo principale                               | 11,9:1              |
-| `fg-muted`      | `#655C50` | testo secondario, didascalie                   | 5,5:1               |
-| `primary`       | `#8F5600` | azione principale                              | 5,0:1               |
-| `primary-hover` | `#744500` | hover dell'azione principale                   | 6,7:1               |
-| `on-primary`    | `#F2E8EA` | testo su `primary`                             | 5,0:1 (`primary`)   |
-| `link`          | `#744500` | link nel testo, anche sulle pareti             | 6,7:1               |
-| `accent`        | `#3F666E` | icone dei servizi, dettagli informativi        | 5,2:1               |
-| `ornament`      | `#C0A048` | fregi decorativi, mai testo o comandi          | 2,1:1               |
-| `danger`        | `#A3261F` | testi e bordi di errore                        | 6,1:1               |
-| `success`       | `#2F6B3C` | conferme                                       | 5,3:1               |
-| `warning`       | `#8A4A00` | avvisi                                         | 5,7:1               |
-| `info`          | `#2F5F8A` | informazioni                                   | 5,6:1               |
-| `ring`          | `#8F5600` | contorno del focus                             | 5,0:1               |
-| `input-border`  | `#8C7F6D` | bordo dei campi (non testo, min. 3:1)          | 3,3:1               |
-| `divider`       | `#E6DCCB` | divisori decorativi                            | 1,1:1               |
+| `fg`            | `#2E2A25` | testo principale                               | 12,3:1              |
+| `fg-muted`      | `#655C50` | testo secondario, didascalie                   | 5,7:1               |
+| `primary`       | `#9C5B4B` | azione principale                              | 4,5:1               |
+| `primary-hover` | `#795148` | hover dell'azione principale, fondo del footer | 5,9:1               |
+| `on-primary`    | `#F7EDE3` | testo su `primary` e nel footer                | 4,5:1 (`primary`)   |
+| `link`          | `#795148` | pulsante secondario, link sulle pareti         | 5,9:1               |
+| `accent`        | `#3F666E` | link nel testo, icone dei servizi              | 5,4:1               |
+| `ornament`      | `#C0A048` | fregi decorativi, mai testo o comandi          | 2,2:1               |
+| `danger`        | `#A3261F` | testi e bordi di errore                        | 6,4:1               |
+| `success`       | `#2F6B3C` | conferme                                       | 5,5:1               |
+| `warning`       | `#8A4A00` | avvisi                                         | 5,9:1               |
+| `info`          | `#2F5F8A` | informazioni                                   | 5,8:1               |
+| `ring`          | `#795148` | contorno del focus (`canvas` nel footer)       | 5,9:1               |
+| `input-border`  | `#8C7F6D` | bordo dei campi (non testo, min. 3:1)          | 3,4:1               |
+| `divider`       | `#E6DCCB` | divisori decorativi                            | 1,2:1               |
 
-L'ocra (`primary`) e il blu (`accent`) sono quelli del logo, scuriti per renderli leggibili. `ornament` è l'oro del logo.
+Il terracotta (`primary`) è al limite del 4,5:1 con il testo crema: non va schiarito. Il blu
+(`accent`) è quello del logo, scurito per renderlo leggibile. `ornament` è l'oro del logo.
 
-Il fondo della pagina e delle superfici è un rosa cipria chiaro, `#F2E8EA`. `surface-muted` è più chiaro del
+Il fondo della pagina e delle superfici è un crema chiaro, `#F7EDE3`. `surface-muted` è più chiaro del
 fondo: nell'hover i pulsanti secondari si schiariscono invece di scurirsi.
+
+Il footer ha il fondo `primary-hover` con testo, link e contorno del focus `canvas` (5,9:1).
 
 I badge pastello usano il testo del colore di stato su un fondo dello stesso colore al 14%.
 
@@ -70,16 +73,17 @@ I badge pastello usano il testo del colore di stato su un fondo dello stesso col
 
 | Camera             | `parete`  | Origine                                  | `fg`   | `link` |
 | ------------------ | --------- | ---------------------------------------- | ------ | ------ |
-| Girasole           | `#CFE0D3` | arredi verdi (pareti bianche)            | 10,4:1 | 5,9:1  |
-| Glicine e Papavero | `#CCD5E3` | parete blu-grigia di Glicine             | 9,6:1  | 5,5:1  |
-| Iris               | `#EADCC3` | parete sabbia                            | 10,5:1 | 6,0:1  |
-| Margherita         | `#F9CDB5` | parete arancio                           | 9,8:1  | 5,6:1  |
-| Mimosa             | `#F1E2A0` | parete gialla                            | 10,9:1 | 6,2:1  |
-| Peonia             | `#C3D4EA` | parete blu                               | 9,5:1  | 5,4:1  |
-| Zagara             | `#F3D3B3` | parete albicocca                         | 10,0:1 | 5,7:1  |
+| Girasole           | `#CFE0D3` | arredi verdi (pareti bianche)            | 10,4:1 | 4,9:1  |
+| Glicine e Papavero | `#CCD5E3` | parete blu-grigia di Glicine             | 9,6:1  | 4,6:1  |
+| Iris               | `#EADCC3` | parete sabbia                            | 10,5:1 | 5,0:1  |
+| Margherita         | `#F9CDB5` | parete arancio                           | 9,8:1  | 4,7:1  |
+| Mimosa             | `#F1E2A0` | parete gialla                            | 10,9:1 | 5,2:1  |
+| Peonia             | `#C3D4EA` | parete blu                               | 9,5:1  | 4,5:1  |
+| Zagara             | `#F3D3B3` | parete albicocca                         | 10,0:1 | 4,8:1  |
 
-Sulle pareti si usano solo `fg` per i testi e `link` per i collegamenti: `fg-muted`, `primary` e
-`accent` come testo scendono sotto 4.5:1 su alcune. `ring` e le icone `accent` restano sopra 3:1 su tutte.
+Sulle pareti si usano solo `fg` per i testi e `link` per i collegamenti (nelle pagine delle camere
+`inline-link` prende `text-link`): `fg-muted`, `primary` e `accent` come testo scendono sotto 4.5:1
+su alcune. `ring` e le icone `accent` restano sopra 3:1 su tutte.
 
 ## Tipografia
 
@@ -125,7 +129,7 @@ I paragrafi non superano i 65 caratteri per riga (`max-w-prose`). Titoli con `te
 | ------------------- | --------------------------------------------------------------- | --------------------------------------------------------------------- |
 | Pulsante principale | fondo `primary`, testo `on-primary`, peso 600, `min-h-12 px-6`  | hover e premuto: `primary-hover`                                      |
 | Pulsante secondario | bordo 1px `primary`, testo `link`, fondo `surface`              | hover e premuto: fondo `surface-muted`                                |
-| Link nel testo      | `link`, sempre sottolineato                                     | hover: sottolineatura più spessa                                      |
+| Link nel testo      | `accent`, sempre sottolineato; `link` sulle pareti              | hover: sottolineatura più spessa                                      |
 | Card camera         | fondo `parete`, foto 3:2 in alto, nome, tipologia, una riga     | tutta cliccabile; hover: nome sottolineato; focus: contorno della card |
 | Carosello camere    | fino a `lg:` card larghe uguali in fila, la successiva si intravede; da `lg:` griglia | scorre col dito o con Tab                                              |
 | Carosello foto      | fino a `lg:` M3 "hero": una foto grande e una striscia della successiva, tutte alte uguali; "Foto 2 di 7" sotto; da `lg:` colonne o galleria con miniature | scorre col dito o con le frecce della tastiera                         |

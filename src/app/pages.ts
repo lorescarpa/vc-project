@@ -21,7 +21,6 @@ export const SECTIONS = {
   rooms: $localize`:@@section.rooms:camere`,
   comforts: $localize`:@@section.comforts:comfort`,
   breakfast: $localize`:@@section.breakfast:colazione`,
-  gallery: $localize`:@@section.gallery:galleria`,
   facts: $localize`:@@section.facts:da-sapere`,
   location: $localize`:@@section.location:dove-siamo`,
   contacts: $localize`:@@section.contacts:contatti`,

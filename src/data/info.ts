@@ -7,6 +7,7 @@ import {
   lucidePawPrint,
   lucideSofa,
   lucideWavesLadder,
+  lucideWifi,
 } from '@ng-icons/lucide';
 
 /** A short fact with its label, for the summaries in the home and in the information page. */
@@ -87,10 +88,16 @@ export const INFO_GROUPS: InfoGroup[] = [
     ],
   },
   {
-    icon: lucideCircleParking,
-    title: $localize`:@@info.parking.title:Wi-Fi e parcheggio`,
+    icon: lucideWifi,
+    title: $localize`:@@info.wifi.title:Wi-Fi`,
     items: [
-      $localize`:@@info.parking.wifi:Wi-Fi gratuito in camera e negli spazi comuni, oltre 25 Mbps.`,
+      $localize`:@@info.wifi.text:Wi-Fi gratuito in camera e negli spazi comuni, oltre 25 Mbps.`,
+    ],
+  },
+  {
+    icon: lucideCircleParking,
+    title: $localize`:@@info.parking.title:Parcheggio`,
+    items: [
       $localize`:@@info.parking.free:Parcheggio gratuito all’aperto dentro la proprietà; c’è posto anche lungo la strada.`,
     ],
   },

@@ -44,7 +44,6 @@ describe('MobileMenu', () => {
       'La villa',
       'Camere',
       'Comfort',
-      'Galleria',
       'Dove siamo',
       'Contatti',
       'Informazioni',
